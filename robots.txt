@@ -39,3 +39,6 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://www.connectedcommons.co/sitemap.xml
+
+# For AI agents: site summary at /llms.txt, full site text at /llms-full.txt,
+# and a Markdown copy of each page at /index.md, /ron-foo.md, /faq.md, /scorecard.md
