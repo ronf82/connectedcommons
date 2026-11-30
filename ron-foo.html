@@ -19,10 +19,12 @@
 <meta name="twitter:title" content="Ron Foo | Connected Commons">
 <meta name="twitter:description" content="Singapore-based go-to-market and business development consultant. 20+ years in BD and operations across Southeast Asia.">
 <meta name="twitter:image" content="https://www.connectedcommons.co/images/og-image.jpg">
-<link rel="icon" type="image/png" href="images/favicon-512.png">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@800&family=Lora:ital,wght@0,400;0,600;1,400&family=Dancing+Script:wght@700&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Dancing+Script:wght@700&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -108,10 +110,17 @@ a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:2px solid var(-
 /* header / footer */
 .site-nav{position:sticky;top:0;z-index:50;background:rgba(47,50,53,0.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--raised)}
 .site-nav .wrap{max-width:1200px;height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{display:flex;align-items:center;gap:10px;font-family:Figtree,system-ui,sans-serif;font-weight:800;font-size:clamp(18px,5vw,22px);letter-spacing:-0.01em;color:var(--alabaster)}
+.brand{display:flex;align-items:center;gap:12px;color:var(--alabaster)}
+@font-face{font-family:'Sofia Sans Semi Condensed';src:url('css/fonts/sofia-sans-semi-condensed-800.woff2') format('woff2');font-weight:800;font-display:swap}
+/* Wordmark: stacked small caps; "commons" is spaced so both lines end at the same edge */
+.cc-wm{display:inline-flex;flex-direction:column;align-items:flex-start;gap:.14em;font-family:'Sofia Sans Semi Condensed','Arial Narrow',sans-serif;font-weight:800;font-size:16px;line-height:.9;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;color:#DCDCDD}
+.cc-wm>span{display:block;margin-right:-.08em}
+.cc-wm>span+span{letter-spacing:.2325em;margin-right:-.2325em;color:#F8D36E}
+.cc-logo{width:40px;height:40px;display:block;flex:none}
+@media (max-width:480px){.cc-wm{font-size:14px}.cc-logo{width:36px;height:36px}}
+.cc-wm-lg{font-size:18px}
+.cc-logo-lg{width:44px;height:44px}
 .brand:hover{color:var(--alabaster)}
-.brand img{width:36px;height:36px;display:block}
-.brand span span{color:var(--yellow)}
 .nav-links{display:flex;align-items:center;gap:20px}
 .nav-link{font-size:14px;font-weight:600;color:var(--mist)}
 @media (max-width:560px){.nav-link.optional{display:none}}
@@ -193,7 +202,7 @@ footer a{color:var(--alabaster)}
 
 <header class="site-nav">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="Connected Commons home"><img src="images/icon-color-256.png" alt="" width="36" height="36"><span>connected<span>commons</span></span></a>
+    <a class="brand" href="/" aria-label="Connected Commons home"><img src="images/logo-3d-on-dark.svg" alt="" width="40" height="40" class="cc-logo"><span class="cc-wm"><span>connected</span><span>commons</span></span></a>
     <nav class="nav-links" aria-label="Main">
       <a class="nav-link optional" href="/#services">Services</a>
       <a class="nav-link optional" href="faq.html">FAQ</a>

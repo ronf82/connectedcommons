@@ -7,6 +7,15 @@
   font-weight: 100 900;
   font-display: swap;
 }
+@font-face{font-family:'Sofia Sans Semi Condensed';src:url('/css/fonts/sofia-sans-semi-condensed-800.woff2') format('woff2');font-weight:800;font-display:swap}
+/* Wordmark: stacked small caps; "commons" is spaced so both lines end at the same edge */
+.cc-wm{display:inline-flex;flex-direction:column;align-items:flex-start;gap:.14em;font-family:'Sofia Sans Semi Condensed','Arial Narrow',sans-serif;font-weight:800;font-size:16px;line-height:.9;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;color:#DCDCDD}
+.cc-wm>span{display:block;margin-right:-.08em}
+.cc-wm>span+span{letter-spacing:.2325em;margin-right:-.2325em;color:#F8D36E}
+.cc-logo{width:40px;height:40px;display:block;flex:none}
+@media (max-width:480px){.cc-wm{font-size:14px}.cc-logo{width:36px;height:36px}}
+.cc-wm-lg{font-size:18px}
+.cc-logo-lg{width:44px;height:44px}
 
 :root {
   --ink: #2F3235;
@@ -56,10 +65,7 @@ footer.site a:focus-visible, footer.site button:focus-visible { outline-color: v
 /* ---------- Header (dark) ---------- */
 header.site { background: var(--ink); border-bottom: 1px solid var(--graphite); }
 header.site .wrap { height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-.brand { display: inline-flex; align-items: center; gap: 10px; min-width: 0; text-decoration: none; color: var(--mist); }
-.brand img { width: 36px; height: 36px; display: block; flex: none; }
-.wordmark { display: flex; font-weight: 800; font-size: clamp(18px, 5vw, 22px); line-height: 1.2; letter-spacing: -0.01em; color: var(--mist); }
-.wordmark span { color: var(--jasmine); }
+.brand { display: inline-flex; align-items: center; gap: 12px; min-width: 0; text-decoration: none; color: var(--mist); }
 .back { font-size: 14px; font-weight: 500; color: var(--fog); text-decoration: none; white-space: nowrap; }
 .back:hover { color: var(--jasmine); }
 
@@ -108,7 +114,6 @@ button.linklike:hover { color: var(--ink); }
 footer.site { background: var(--graphite); color: var(--mist); border-top: 1px solid var(--slate); padding: 72px 0 40px; }
 .foot-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.8fr) minmax(0, 0.8fr) minmax(0, 1.3fr); gap: 40px 32px; }
 .foot-brand { min-width: 0; display: flex; flex-direction: column; gap: 16px; max-width: 420px; }
-.foot-brand .wordmark { font-size: 22px; }
 .foot-brand p { margin: 0; }
 .foot-brand .tagline { font-size: 16px; line-height: 1.6; color: var(--mist); }
 .foot-brand .fine { font-size: 14px; line-height: 1.7; color: var(--fog); }
