@@ -7,6 +7,8 @@
 <title>Connected Commons | Go-to-Market &amp; Business Development for B2B Tech</title>
 <meta name="description" content="Go-to-market and business development advisory for B2B software and tech companies in Singapore and Southeast Asia. GTM strategy, pipeline build and fractional BD support.">
 <link rel="canonical" href="https://www.connectedcommons.co/">
+<link rel="alternate" type="text/markdown" href="/index.md" title="Home page as Markdown, for AI agents">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="Site summary for AI agents (llms.txt)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Connected Commons">
 <meta property="og:title" content="Connected Commons | Go-to-Market &amp; Business Development for B2B Tech">
@@ -47,7 +49,12 @@
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fractional BD Support", "description": "Part-time business development: ongoing outreach and follow-up, partner and channel conversations, pipeline reviews and reporting to leadership. Monthly, ongoing." } }
         ]
       },
-      "contactPoint": { "@type": "ContactPoint", "contactType": "sales", "email": "hello@connectedcommons.co", "telephone": "+65-8034-9668", "availableLanguage": [ "English", "Chinese" ] }
+      "contactPoint": { "@type": "ContactPoint", "contactType": "sales", "email": "hello@connectedcommons.co", "telephone": "+65-8034-9668", "url": "https://wa.me/6580349668", "availableLanguage": [ "English", "Chinese" ] },
+      "potentialAction": [
+        { "@type": "ReserveAction", "name": "Book a call", "description": "Book a short call at no cost to talk through your product, customers and where sales is stuck. Every engagement is scoped on this call.", "target": { "@type": "EntryPoint", "urlTemplate": "https://calendar.app.google/2oHBsRx1rrcdJVNP6", "actionPlatform": [ "https://schema.org/DesktopWebPlatform", "https://schema.org/MobileWebPlatform" ] } },
+        { "@type": "CommunicateAction", "name": "Chat on WhatsApp", "description": "The quickest way to reach Ron Foo. Send a line about your product and where you sell.", "target": { "@type": "EntryPoint", "urlTemplate": "https://wa.me/6580349668" } },
+        { "@type": "AssessAction", "name": "Take the GTM Readiness Scorecard", "description": "Free 12-question go-to-market readiness check, about 3 minutes, instant results. Full questions and scoring in Markdown at https://www.connectedcommons.co/scorecard.md", "target": { "@type": "EntryPoint", "urlTemplate": "https://www.connectedcommons.co/scorecard" } }
+      ]
     },
     {
       "@type": "Person",
@@ -115,6 +122,7 @@ section[id]{scroll-margin-top:64px}
 .cc-3d-sage{text-decoration-color:#A9BCAF;text-shadow:0.012em 0.012em 0 #CFDBD5,0.024em 0.024em 0 #A9BCAF,0.036em 0.036em 0 #879C8D,0.048em 0.048em 0 #6C7D70,0.08em 0.1em 0.14em rgba(0,0,0,0.5)}
 .cc-deck-card{grid-area:1/1;display:flex;flex-wrap:wrap;align-items:center;background:#242423;border:1px solid #3A3F3B;border-radius:24px;overflow:hidden;box-shadow:0 18px 40px rgba(36,36,35,0.28);transform-origin:50% 0;transition:transform .8s cubic-bezier(.22,.61,.36,1), filter .8s ease}
 .cc-dots-light{background-color:#FAF8F2;background-image:radial-gradient(circle,rgba(36,36,35,0.18) 1.1px,transparent 1.4px);background-size:26px 26px;background-position:13px 13px}
+.cc-count::before{content:attr(data-count)}.cc-count[data-count^="{"]::before{content:"01 / 03"}
 .cc-dots-dark{background-color:#2F3235;background-image:radial-gradient(circle,rgba(220,220,221,0.11) 1.1px,transparent 1.4px);background-size:26px 26px;background-position:13px 13px}
 .cc-dots-raised{background-color:#46494C;background-image:radial-gradient(circle,rgba(220,220,221,0.13) 1.1px,transparent 1.4px)}
 .cc-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;position:relative}
@@ -362,7 +370,7 @@ html.cc-reveal-on .cc-fit-vs.cc-rv.is-in{transform:none}
               <button type="button" aria-label="{{ d.label }}" aria-current="{{ d.current }}" onClick="{{ d.go }}" style="all:unset;cursor:pointer;width:{{ d.w }};height:8px;border-radius:4px;background:{{ d.bg }};transition:width 0.3s ease, background 0.3s ease" style-focus="outline:2px solid #17819C;outline-offset:3px"></button>
             </sc-for>
           </div>
-          <span aria-hidden="true" style="font-size:13px;font-weight:700;letter-spacing:0.14em;color:#4C5C68">{{ probCount }}</span>
+          <span aria-hidden="true" class="cc-count" data-count="{{ probCount }}" style="font-size:13px;font-weight:700;letter-spacing:0.14em;color:#4C5C68"></span>
         </div>
         <div style="display:flex;gap:8px">
           <button type="button" aria-label="Previous problem" onClick="{{ probPrev }}" style="all:unset;cursor:pointer;width:44px;height:44px;border-radius:22px;border:1px solid #B8BDC2;display:flex;align-items:center;justify-content:center;color:#2F3235;font-size:18px" style-hover="border-color:#17819C;color:#17819C" style-focus="outline:2px solid #17819C;outline-offset:2px">←</button>
@@ -607,7 +615,7 @@ html.cc-reveal-on .cc-fit-vs.cc-rv.is-in{transform:none}
               <button type="button" aria-label="{{ d.label }}" aria-current="{{ d.current }}" onClick="{{ d.go }}" style="all:unset;cursor:pointer;width:{{ d.w }};height:8px;border-radius:4px;background:{{ d.bg }};transition:width 0.3s ease, background 0.3s ease" style-focus="outline:2px solid #F5CB5C;outline-offset:3px"></button>
             </sc-for>
           </div>
-          <span aria-hidden="true" style="font-size:13px;font-weight:700;letter-spacing:0.14em;color:#B8BDC2">{{ engCount }}</span>
+          <span aria-hidden="true" class="cc-count" data-count="{{ engCount }}" style="font-size:13px;font-weight:700;letter-spacing:0.14em;color:#B8BDC2"></span>
         </div>
         <div style="display:flex;gap:8px">
           <button type="button" aria-label="Previous step" onClick="{{ engPrev }}" style="all:unset;cursor:pointer;width:44px;height:44px;border-radius:22px;border:1px solid #4C5C68;display:flex;align-items:center;justify-content:center;color:#DCDCDD;font-size:18px" style-hover="border-color:#F5CB5C;color:#F5CB5C" style-focus="outline:2px solid #F5CB5C;outline-offset:2px">←</button>

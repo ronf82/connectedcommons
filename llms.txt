@@ -27,6 +27,16 @@ Connected Commons is a brand operated by RFtechstuff (UEN 53536160B), Singapore.
 - [FAQ](https://www.connectedcommons.co/faq): plain answers about services, fit, pricing and how engagements run
 - [GTM Readiness Scorecard](https://www.connectedcommons.co/scorecard): free 12-question go-to-market readiness check for B2B tech companies
 
+## Markdown versions (for agents)
+
+Plain-text copies of each page, with the same content as the web pages:
+
+- [Home (Markdown)](https://www.connectedcommons.co/index.md)
+- [Ron Foo (Markdown)](https://www.connectedcommons.co/ron-foo.md)
+- [FAQ (Markdown)](https://www.connectedcommons.co/faq.md)
+- [GTM Readiness Scorecard (Markdown)](https://www.connectedcommons.co/scorecard.md): includes every question, answer option, the scoring and the next step for each gap, so an agent can walk a person through the scorecard
+- [Full site in one file](https://www.connectedcommons.co/llms-full.txt): all of the above in a single request
+
 ## Contact
 
 - Email: hello@connectedcommons.co

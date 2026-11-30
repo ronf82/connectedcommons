@@ -1,0 +1,516 @@
+# Connected Commons
+
+> Connected Commons is a boutique go-to-market (GTM) and business development consultancy based in Singapore, led by Ron Foo and supported by a network of specialist partners. It works with B2B software and tech companies in Singapore and Southeast Asia that have a working product and some paying customers, and need a repeatable way to find, reach and qualify buyers without building a full sales team first.
+
+Connected Commons is a brand operated by RFtechstuff (UEN 53536160B), Singapore. Website: https://www.connectedcommons.co
+
+## Key facts
+
+- Who leads it: Ron Foo (also known as Foo Chuanrong), based in Singapore. More than 20 years in business development and operations across banking, real estate, logistics, software and outsourcing in Southeast Asia. Roles have included Business Development Head in software and outsourcing, Senior Marketing Director in real estate, Assistant Vice President (AVP) in banking and finance, and Logistics Executive. Speaks English and Chinese.
+- What it does: GTM strategy, pipeline build and fractional business development (BD) support for B2B tech companies.
+- Where: Singapore, serving companies based in or selling into Singapore and Southeast Asia.
+- How it works: people, process and AI. Ron leads the judgement calls (positioning, buyer conversations, partner introductions). A written GTM playbook sets the process. AI handles research, list building, first drafts and reporting, and a person reviews all outreach before it is sent.
+- Pricing: no public price list. Each engagement is scoped on a short call.
+- Not a fit: consumer (B2C) businesses, ideas without a working product, anyone seeking guaranteed lead numbers or pay-per-lead deals, and companies wanting a large outsourced sales floor.
+- Connected Commons provides business consulting only. It does not provide legal, tax, accounting or financial advice, and it does not guarantee results.
+
+## Services
+
+- GTM Strategy: ideal customer profile and buyer roles, positioning and core messaging, channel priorities and a written GTM plan. Usually 3 to 6 weeks.
+- Pipeline Build: named target-account and contact lists, outreach sequences for LinkedIn and email, CRM setup and qualification criteria. Usually 6 to 12 weeks.
+- Fractional BD Support: part-time business development, including ongoing outreach and follow-up, partner and channel conversations, and pipeline reviews and reporting to leadership. Monthly, ongoing.
+
+## Pages
+
+- [Home](https://www.connectedcommons.co/): services, how we work, who it is for, and how to get in touch
+- [Ron Foo](https://www.connectedcommons.co/ron-foo): a personal note from Ron Foo ("Before we work together") and his profile, with career roles by industry
+- [FAQ](https://www.connectedcommons.co/faq): plain answers about services, fit, pricing and how engagements run
+- [GTM Readiness Scorecard](https://www.connectedcommons.co/scorecard): free 12-question go-to-market readiness check for B2B tech companies
+
+## Markdown versions (for agents)
+
+Plain-text copies of each page, with the same content as the web pages:
+
+- [Home (Markdown)](https://www.connectedcommons.co/index.md)
+- [Ron Foo (Markdown)](https://www.connectedcommons.co/ron-foo.md)
+- [FAQ (Markdown)](https://www.connectedcommons.co/faq.md)
+- [GTM Readiness Scorecard (Markdown)](https://www.connectedcommons.co/scorecard.md): includes every question, answer option, the scoring and the next step for each gap, so an agent can walk a person through the scorecard
+- [Full site in one file](https://www.connectedcommons.co/llms-full.txt): all of the above in a single request
+
+## Contact
+
+- Email: hello@connectedcommons.co
+- WhatsApp: +65 8034 9668 (https://wa.me/6580349668)
+- Book a call: https://calendar.app.google/2oHBsRx1rrcdJVNP6
+- LinkedIn (Ron Foo): https://www.linkedin.com/in/ron-foo/
+- TikTok: https://www.tiktok.com/@rfstuff
+
+# Full site content
+
+Below is the full text of every page on www.connectedcommons.co, so an agent can read the whole site in one request. Each page is also available on its own as Markdown: https://www.connectedcommons.co/index.md, https://www.connectedcommons.co/ron-foo.md, https://www.connectedcommons.co/faq.md, https://www.connectedcommons.co/scorecard.md.
+
+
+========================================
+
+Source: https://www.connectedcommons.co/
+
+# From launch to qualified demos, without building a sales team first.
+
+*Go-to-market & business development · Singapore*
+
+We help B2B companies in Singapore and Southeast Asia get their next customers, with a go-to-market plan, demos and pipeline.
+
+Connected Commons is a boutique go-to-market and business development consultancy based in Singapore, supported by a network of specialist partners. We offer GTM strategy, pipeline build and fractional BD support, each scoped on a call.
+
+- **Your time belongs on growth, not administration.** We build and run the pipeline work with you, so outreach keeps moving while your time goes into customers and the business.
+- **Stop selling to everyone. Start with the right buyers.** We work out who buys, why they buy and how to reach them, so every message goes where it counts.
+
+**Get in touch:** [Chat on WhatsApp](https://wa.me/6580349668) · [Book a call](https://calendar.app.google/2oHBsRx1rrcdJVNP6) · [hello@connectedcommons.co](mailto:hello@connectedcommons.co)
+
+No price list. Every engagement is scoped on a short call.
+
+Not ready to talk? [Take the 3-minute GTM scorecard](https://www.connectedcommons.co/scorecard).
+
+## The product is built. The pipeline isn't.
+
+1. **Sales still sits with the leadership team.** Deals depend on a few people's networks and spare hours. When they get busy with product or fundraising, the pipeline goes quiet.
+2. **No clear buyer to aim at.** The product could serve many industries, so the messaging stays broad and no buyer feels it was written for them.
+3. **A sales team is a big commitment.** Adding salespeople before the message and target market are proven is expensive, slow to set up and hard to undo.
+
+## Three ways we work with you
+
+Three stages that build on each other: plan, build, run. Each is scoped on a call around your market and team. Start at any stage, or combine them.
+
+### Stage 1 · Plan: GTM Strategy
+
+*If this sounds familiar: "No clear buyer to aim at"*
+
+Decide who to sell to and what to say, before spending on sales and marketing.
+
+- Ideal customer profile and buyer roles
+- Positioning and core messaging
+- Channel priorities and a written GTM plan
+
+Typical length: usually 3 to 6 weeks.
+
+### Stage 2 · Build: Pipeline Build
+
+*If this sounds familiar: "Sales still sits with the leadership team"*
+
+Turn the plan into a working pipeline, and run the first campaigns with you.
+
+- Named target-account and contact lists
+- Outreach sequences for LinkedIn and email
+- CRM setup and qualification criteria
+
+Typical length: usually 6 to 12 weeks.
+
+### Stage 3 · Run: Fractional BD Support
+
+*If this sounds familiar: "A sales team is a big commitment"*
+
+Part-time business development for teams that are not ready for a full-time sales lead.
+
+- Ongoing outreach and follow-up
+- Partner and channel conversations
+- Pipeline reviews and reporting to leadership
+
+Typical length: monthly, ongoing.
+
+## People, process and AI, built around your pipeline
+
+- **People (the top):** Judgement: positioning calls, buyer conversations and partner introductions, led by Ron with our network of specialist partners.
+- **Process (the middle):** A GTM playbook: ideal customer profile, messaging, outreach sequences, CRM stages and clear ownership, so your team and the tools work from the same plan.
+- **AI (the foundation):** Carries the volume: market and account research, list building, first drafts of outreach and pipeline reporting. A person reviews everything before it goes out.
+- **The shadow (your problem):** A quiet pipeline is usually a symptom. We find the root cause, whether it is the buyer, the message or the follow-up, and fix that first.
+
+How an engagement runs:
+
+1. **Diagnose.** Review your product, customers and sales data to find where the pipeline is stuck.
+2. **Build.** Put the plan, lists, messaging and tools in place, and test them small first.
+3. **Run and adjust.** Run outreach with your team, review weekly, then hand over or stay on as fractional support.
+
+## A working product and a quiet pipeline
+
+*Illustrative scenario · not a client case study*
+
+**The situation:** A Singapore B2B software company has a dozen paying customers, all from the leadership team's own networks. After a new funding round, the board wants to know where the next fifty will come from.
+
+1. **Diagnose.** Interview existing customers to find the problem they have in common and the role that signs off on the purchase.
+2. **Build.** Narrow the focus to two industries, rewrite the messaging around that problem, and build a list of named target accounts.
+3. **Run.** Run LinkedIn and email outreach, qualify the replies, and book demos for the leadership team with the buyers who fit.
+
+**What the team would have at the end:** A tested way to find and qualify buyers, messaging that has been tried in market, and a clear view of which segment to back before adding sales headcount.
+
+## Who this is for, and who it isn't
+
+### You are likely a good fit if you are
+
+- B2B software and tech companies with a working product and some paying customers
+- Teams where sales still depends on the leadership team's time and networks
+- Companies based in, or selling into, Singapore and Southeast Asia
+- Leaders who want a plan and hands-on help, not only a report
+
+### We are probably not right for
+
+- Consumer (B2C) businesses
+- Ideas that are still before a working product
+- Anyone looking for guaranteed lead numbers or pay-per-lead deals
+- Companies that want a large outsourced sales floor
+
+## Who we are
+
+Connected Commons is a boutique go-to-market and business development consultancy based in Singapore, supported by a network of specialist partners. We work with B2B software and tech companies that have a product in market and need a repeatable way to find, reach and qualify buyers.
+
+I'm Ron Foo. I have spent more than 20 years in business development and operations across banking, real estate, logistics, software and outsourcing in Southeast Asia. I set up Connected Commons to give B2B tech teams that experience, applied to their own pipeline, without the cost of a full sales team.
+
+- **Experience:** 20+ years in business development and operations
+- **Sectors:** Banking, real estate, logistics, software, outsourcing
+- **Languages:** English and Chinese
+
+[A note from Ron, before we work together](https://www.connectedcommons.co/ron-foo)
+
+## Let's look at your pipeline
+
+Tell us where sales is stuck. On a short call we will work out together whether an engagement makes sense, and what it would cover.
+
+- **[GTM Readiness Scorecard](https://www.connectedcommons.co/scorecard)** (free, start here): Not ready to talk yet? Answer 12 quick questions and see your score, your weakest area and your top 3 gaps, with a next step for each. 12 questions, about 3 minutes, instant results.
+- **[Chat on WhatsApp](https://wa.me/6580349668):** The quickest way to reach Ron. Send a line about your product and where you sell.
+- **[Book a call](https://calendar.app.google/2oHBsRx1rrcdJVNP6):** Pick a time that suits you from the calendar.
+- **Email:** [hello@connectedcommons.co](mailto:hello@connectedcommons.co)
+
+---
+
+Connected Commons is a brand operated by RFtechstuff (UEN 53536160B), Singapore. © 2026 Connected Commons.
+
+Connected Commons provides business consulting. We do not provide legal, tax, accounting or financial advice. Scenarios on this site are illustrative and are not client case studies.
+
+
+========================================
+
+Source: https://www.connectedcommons.co/ron-foo
+
+# Ron Foo
+
+*Go-to-market and business development · Connected Commons · Singapore*
+
+Ron Foo is a Singapore-based go-to-market and business development consultant who leads Connected Commons. He works with B2B software and tech companies that have a working product and need a repeatable way to find, reach and qualify buyers.
+
+- **Based in:** Singapore
+- **Experience:** 20+ years in business development and operations
+- **Sectors:** Banking, real estate, logistics, software, outsourcing
+- **Languages:** English and Chinese
+- **Also known as:** Foo Chuanrong
+- **Profiles:** [LinkedIn](https://www.linkedin.com/in/ron-foo/) · [TikTok](https://www.tiktok.com/@rfstuff)
+
+## Career
+
+### Software and outsourcing: Business Development Head
+
+Business development and operations for software development and outsourcing teams, run from Singapore with delivery across the region, including Indonesia and the Philippines.
+
+### Banking and finance: Assistant Vice President (AVP)
+
+Housing mortgages and commercial lending: selling a considered, high-value product to buyers who compare carefully.
+
+### Real estate: Senior Marketing Director
+
+Advising property buyers and sellers, where trust and follow-through decide the deal.
+
+### Logistics: Logistics Executive
+
+How businesses move physical goods across Southeast Asian borders, and what slows them down.
+
+## What I work on now: go-to-market and business development for B2B tech
+
+Through Connected Commons, I help B2B tech companies in Singapore and Southeast Asia turn a working product into a predictable pipeline. Backed by a network of specialist partners, I combine AI-accelerated research and drafting with senior commercial judgment—ensuring every message is human-reviewed before it goes out.
+
+- **GTM Strategy:** Who to sell to, what to say and which channels to use, in a written plan.
+- **Pipeline Build:** Target-account lists, LinkedIn and email outreach, CRM setup and qualification.
+- **Fractional BD Support:** Part-time business development for teams not ready for a full-time sales lead.
+
+## Before we work together
+
+Hi there,
+
+If you have gotten this far, I am assuming you're either serious about working with us, or you are doing deep research on a competitor.
+
+You may also be someone who knows me personally and are rooting for me. Regardless of your intentions, thank you for coming.
+
+My 20-odd years of meandering careers have mostly been spent in business development, growth and relationship management, with customer service never far behind. I've never been one to shy away from a career worth exploring. I would rather try it than spend years wondering "what if I did that?"
+
+From banking and finance to real estate, then logistics, and most recently software development and outsourcing, I've mostly taken on roles centred on building a business from the ground up.
+
+Over the years, I've learned that regardless of your industry or your position in a company, one trait matters most: the ability to build relationships, networks and TRUST with business partners.
+
+That starts with being of value to those you serve. Hence, we are committed to always looking after your needs and solving your problems first. We will be honest about what we can and cannot do, and we will work towards helping you grow your business, and grow with you in the process.
+
+Thank you for visiting our business page and reviewing our services. We welcome any feedback you may have.
+
+Yours sincerely,
+Ron Foo
+
+## Contact
+
+[Chat on WhatsApp](https://wa.me/6580349668) · [Book a call](https://calendar.app.google/2oHBsRx1rrcdJVNP6) · [hello@connectedcommons.co](mailto:hello@connectedcommons.co)
+
+---
+
+Connected Commons is a brand operated by RFtechstuff (UEN 53536160B), Singapore. © 2026 Connected Commons.
+
+Connected Commons provides business consulting. We do not provide legal, tax, accounting or financial advice, and we do not guarantee results.
+
+
+========================================
+
+Source: https://www.connectedcommons.co/faq
+
+# Questions, answered plainly.
+
+What Connected Commons does, who it suits, how the work runs and how it is priced. If your question is not here, ask Ron directly.
+
+## About Connected Commons
+
+### What does Connected Commons do?
+
+Connected Commons is a boutique go-to-market (GTM) and business development consultancy based in Singapore. We help B2B software and tech companies that already have a working product find, reach and qualify the right buyers, through three services: GTM Strategy, Pipeline Build and Fractional BD Support. We are supported by a network of specialist partners.
+
+### Who is behind Connected Commons?
+
+Connected Commons is led by Ron Foo, based in Singapore. Ron has more than 20 years in business development and operations across banking, real estate, logistics, software and outsourcing in Southeast Asia. Connected Commons is a brand operated by RFtechstuff (UEN 53536160B). You can read more on [Ron Foo's profile](https://www.connectedcommons.co/ron-foo).
+
+### Who do you work with?
+
+B2B software and tech companies with a working product and some paying customers, where sales still depends on the leadership team's time and networks. Most are based in, or selling into, Singapore and Southeast Asia, and want a plan plus hands-on help rather than only a report.
+
+### Who are you not a good fit for?
+
+Consumer (B2C) businesses, ideas that do not yet have a working product, anyone looking for guaranteed lead numbers or pay-per-lead deals, and companies that want a large outsourced sales floor.
+
+### Do you only work with companies in Singapore?
+
+No. We work with companies based in Singapore and with companies elsewhere that are selling into Singapore and Southeast Asia. Work can be done remotely or in person, in English or Chinese.
+
+## Services
+
+### What is included in GTM Strategy?
+
+GTM Strategy decides who to sell to and what to say before you spend more on sales and marketing. It covers your ideal customer profile and buyer roles, positioning and core messaging, channel priorities and a written GTM plan. It usually takes 3 to 6 weeks.
+
+### What is included in Pipeline Build?
+
+Pipeline Build turns the plan into a working pipeline and runs the first campaigns with you. It covers named target-account and contact lists, outreach sequences for LinkedIn and email, CRM setup and qualification criteria. It usually takes 6 to 12 weeks.
+
+### What is Fractional BD Support?
+
+Fractional BD Support is part-time business development for teams that are not ready for a full-time sales lead. It covers ongoing outreach and follow-up, partner and channel conversations, and pipeline reviews and reporting to leadership. It runs monthly.
+
+### Is fractional business development a replacement for a sales team?
+
+Not permanently. It suits the stage before a sales team makes sense: it lets you test your message and target market in the field first, so any later decision about sales headcount rests on what has actually worked.
+
+### Can I start with just one service?
+
+Yes. The three services build on each other (plan, build, run), but you can start at any stage or combine them. We agree the starting point on a call.
+
+## How we work
+
+### How do you use AI in the work?
+
+AI carries the volume: market and account research, list building, first drafts of outreach and pipeline reporting. People make the judgement calls on positioning, buyer conversations and partner introductions, and a person reviews everything before it goes out.
+
+### What happens on the first call?
+
+It is a short call at no cost. We talk through your product, your current customers and where sales is stuck, then work out together whether an engagement makes sense and what it would cover. If we are not the right fit, we will say so.
+
+### How long does an engagement take?
+
+GTM Strategy usually takes 3 to 6 weeks and Pipeline Build usually takes 6 to 12 weeks. Fractional BD Support is monthly and ongoing. The exact length depends on your market and team, and is agreed before we start.
+
+### Is there a way to check our readiness before talking?
+
+Yes. The free [GTM Readiness Scorecard](https://www.connectedcommons.co/scorecard) is 12 questions and takes about 3 minutes. It shows your score, your weakest area and your top 3 gaps, with a next step for each.
+
+## Pricing and commitments
+
+### How much does it cost?
+
+We do not publish a price list, because the work depends on your market, team and starting point. Each engagement is scoped on a call, and you see the scope and fee in writing before any work begins.
+
+### Do you guarantee leads or results?
+
+No. We do not sell guaranteed lead numbers or pay-per-lead arrangements. We stand behind our advice and the work we agree in writing, but sales results also depend on your product, market and team.
+
+## Practical questions
+
+### Is what I share with you confidential?
+
+Yes. What you share stays between us. We only share information with a specialist partner where it is needed to deliver the work, and only with your agreement.
+
+### Do you give legal, tax or accounting advice?
+
+No. Connected Commons provides business consulting only. For legal, tax, accounting or financial matters, please speak to a licensed professional.
+
+### How do I get in touch?
+
+Message Ron on [WhatsApp](https://wa.me/6580349668), [book a call](https://calendar.app.google/2oHBsRx1rrcdJVNP6) from the calendar, or email [hello@connectedcommons.co](mailto:hello@connectedcommons.co).
+
+---
+
+Connected Commons is a brand operated by RFtechstuff (UEN 53536160B), Singapore. © 2026 Connected Commons.
+
+Connected Commons provides business consulting. We do not provide legal, tax, accounting or financial advice, and we do not guarantee results. Scenarios on this site are illustrative and are not client case studies.
+
+
+========================================
+
+Source: https://www.connectedcommons.co/scorecard
+
+# How ready is your pipeline to grow?
+
+*GTM Readiness Scorecard · Free · About 3 minutes*
+
+How effective is your go-to-market strategy? Answer 12 quick questions about how your business identifies, reaches and qualifies potential buyers. Get your score instantly, uncover your top three gaps, and receive practical recommendations on what to do next.
+
+No sign-up required. Take it at [connectedcommons.co/scorecard](https://www.connectedcommons.co/scorecard).
+
+Pick the answer that best describes your company today. Go with your first instinct.
+
+## How scoring works
+
+Each question has four answers, scored 0, 1, 2 and 3 in the order listed. The total (out of 36) is turned into a score out of 100. Each area has three questions (out of 9), also shown as a percentage. The area with the lowest percentage is your weakest area. Your top 3 gaps are the questions with the lowest answers.
+
+## 01 Market
+
+Who you sell to and what you say to them. Without a clear buyer, outreach stays broad and nobody feels it was written for them.
+
+**1. How clearly can you describe your ideal customer?**
+- 0: We sell to anyone who will buy
+- 1: We have a rough idea
+- 2: We know the industry and size, not who signs
+- 3: Industry, size and the person who signs off
+
+Next step: Write a one-paragraph profile of your three best customers: industry, size, what triggered the purchase and who signed. That is your first ideal customer profile.
+
+**2. Do you know the problem your customers had in common when they bought?**
+- 0: Not really
+- 1: We have a guess
+- 2: We have heard it from a few customers
+- 3: Confirmed with most of our customers
+
+Next step: Call five recent customers and ask what was going wrong just before they bought. Use their exact words in your messaging.
+
+**3. How do your website and outreach describe who you are for?**
+- 0: They describe what the product does
+- 1: Broadly: it could be anyone
+- 2: Clear on the website, not in outreach
+- 3: Clear everywhere, in one sentence
+
+Next step: Rewrite your homepage headline to say who you are for and the problem you solve, in under 15 words.
+
+## 02 People
+
+Who owns new business and how much time they have for it. When sales sits with the leadership team, the pipeline goes quiet whenever they get busy.
+
+**4. Who works on new business each week?**
+- 0: Only the leadership team, when they have time
+- 1: Someone helps now and then
+- 2: Someone part-time, with no set hours
+- 3: A clear owner with set hours every week
+
+Next step: Block a fixed weekly slot for new business and give one person clear ownership of it, even part-time.
+
+**5. Where do most new deals come from?**
+- 0: Almost all from one or two people's networks
+- 1: Mostly networks, a few from elsewhere
+- 2: About half from other channels
+- 3: Mostly from channels that do not rely on one person
+
+Next step: List where your last ten deals came from. If most trace back to one or two people, start one channel that does not.
+
+**6. Do you know when you would add sales headcount?**
+- 0: We have not thought about it
+- 1: When it feels too busy
+- 2: We have a rough idea
+- 3: We have agreed the signals, such as demos per month
+
+Next step: Agree the signal for adding sales headcount, for example a proven message and a steady number of qualified demos each month.
+
+## 03 Process
+
+Your pipeline, CRM and follow-up, and whether you know your numbers. A simple, shared process is what makes results repeatable.
+
+**7. Where do your leads and deals live?**
+- 0: Spreadsheets, inboxes and memory
+- 1: A CRM, but few people use it
+- 2: One CRM, but stages are used differently
+- 3: One CRM with clear stages that everyone uses
+
+Next step: Move every open lead and deal into one CRM, with four or five stages that everyone uses the same way.
+
+**8. How fast do new leads get a personal reply?**
+- 0: When we get to it
+- 1: Within a few days
+- 2: Usually within a day
+- 3: Always within one working day
+
+Next step: Set a rule and a reminder: every new lead gets a personal reply within one working day.
+
+**9. How well do you know your sales numbers?**
+- 0: No idea
+- 1: A gut feel
+- 2: We track some of them
+- 3: We know the conversion rate at each stage
+
+Next step: Track three numbers for one month: conversations started, demos booked and deals won.
+
+## 04 AI & tools
+
+How much of the research, list building, drafting and reporting is done by tools, with a person checking the output.
+
+**10. How do you research accounts and build lists?**
+- 0: All by hand
+- 1: We have tried AI a few times
+- 2: We use AI regularly, with no set process
+- 3: AI is built into how we research, and a person checks it
+
+Next step: Use AI to research ten target accounts this week, then check the output yourself before you use it.
+
+**11. How do you write outreach messages?**
+- 0: One message, sent as it is
+- 1: We tweak it now and then
+- 2: We sometimes test versions
+- 3: We test versions, and a person checks each one
+
+Next step: Write two versions of your next outreach message, send each to a small group, and keep the one that gets more replies.
+
+**12. How do you get your weekly pipeline report?**
+- 0: We do not have one
+- 1: Built by hand when someone asks
+- 2: Built by hand every week
+- 3: It comes from the CRM automatically
+
+Next step: Set up a saved weekly pipeline view in your CRM so nobody has to build the report by hand.
+
+## Score bands
+
+- **0 to 40: Sales runs on the leadership team's time.** Deals are happening, but they depend on a few people's hours and networks. The quickest gains usually come from naming your buyer clearly and putting a simple routine around follow-up.
+- **41 to 70: The foundations are there, the engine isn't.** You have some of the pieces in place. The next step is joining them into one repeatable way to find, reach and qualify buyers.
+- **71 to 100: Ready to scale outreach.** The basics are working. The work now is testing new segments and channels, and adding capacity without losing quality.
+
+## Where we would start, by weakest area
+
+- **Market:** We would start with GTM Strategy: define your ideal customer and buyer roles, sharpen the message, and pick the channels worth testing first.
+- **People:** We would start with Fractional BD Support: part-time business development so new business keeps moving without relying on the leadership team.
+- **Process:** We would start with Pipeline Build: one CRM with clear stages, a follow-up routine and the few numbers worth tracking.
+- **AI & tools:** We would start with Pipeline Build: set up research, list building, drafting and reporting with tools, with a person checking everything.
+
+## Next step
+
+To talk it through, [book a call](https://calendar.app.google/2oHBsRx1rrcdJVNP6) or [chat on WhatsApp](https://wa.me/6580349668). To get the full report by email, complete the scorecard on the [web page](https://www.connectedcommons.co/scorecard).
+
+This scorecard gives a general view based on your own answers. It is not a guarantee of results or professional advice for your specific situation.
+
+---
+
+Connected Commons is a brand operated by RFtechstuff (UEN 53536160B), Singapore. © 2026 Connected Commons.

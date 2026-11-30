@@ -6,5 +6,49 @@
       "destination": "/ron-foo#note",
       "permanent": true
     }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)\\.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" }
+      ]
+    },
+    {
+      "source": "/(llms|llms-full)\\.txt",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" }
+      ]
+    },
+    {
+      "source": "/index.md",
+      "headers": [
+        { "key": "Link", "value": "<https://www.connectedcommons.co/>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/ron-foo.md",
+      "headers": [
+        { "key": "Link", "value": "<https://www.connectedcommons.co/ron-foo>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/faq.md",
+      "headers": [
+        { "key": "Link", "value": "<https://www.connectedcommons.co/faq>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/scorecard.md",
+      "headers": [
+        { "key": "Link", "value": "<https://www.connectedcommons.co/scorecard>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/llms-full.txt",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex" }
+      ]
+    }
   ]
 }
