@@ -32,7 +32,7 @@
       "legalName": "RFtechstuff",
       "identifier": { "@type": "PropertyValue", "propertyID": "UEN", "value": "53536160B" },
       "url": "https://www.connectedcommons.co/",
-      "logo": "https://www.connectedcommons.co/images/icon-color-512.png",
+      "logo": "https://www.connectedcommons.co/images/logo-3d-on-light-512.png",
       "image": "https://www.connectedcommons.co/images/og-image.jpg",
       "description": "Boutique go-to-market and business development consultancy in Singapore, supported by a network of specialist partners. Works with B2B software and tech companies that have a product in market and need a repeatable way to find, reach and qualify buyers.",
       "email": "hello@connectedcommons.co",
@@ -96,14 +96,25 @@
 <x-dc>
 <helmet>
 <meta name="keywords" content="go-to-market Singapore, B2B business development, GTM strategy, B2B SaaS sales, pipeline build, fractional business development, Southeast Asia">
-<link rel="icon" type="image/png" href="images/favicon-512.png">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="css/styles.css">
 <script src="js/ds-bundle.js"></script>
 <style>
 @font-face{font-family:'Inter';src:url('css/fonts/inter.woff2') format('woff2');font-weight:100 900;font-display:swap}
 @font-face{font-family:'DM Serif Display';src:url('css/fonts/dm-serif-display.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:'DM Serif Display';src:url('css/fonts/dm-serif-display-italic.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
-:root{--cc-font-display:'Inter',system-ui,sans-serif;--cc-font-body:'Inter',system-ui,sans-serif;--cc-font-serif:'DM Serif Display',Georgia,serif;--cc-font-wordmark:Figtree,system-ui,sans-serif}
+:root{--cc-font-display:'Inter',system-ui,sans-serif;--cc-font-body:'Inter',system-ui,sans-serif;--cc-font-serif:'DM Serif Display',Georgia,serif;--cc-font-wordmark:'Sofia Sans Semi Condensed','Arial Narrow',sans-serif}
+@font-face{font-family:'Sofia Sans Semi Condensed';src:url('css/fonts/sofia-sans-semi-condensed-800.woff2') format('woff2');font-weight:800;font-display:swap}
+/* Wordmark: stacked small caps; "commons" is spaced so both lines end at the same edge */
+.cc-wm{display:inline-flex;flex-direction:column;align-items:flex-start;gap:.14em;font-family:'Sofia Sans Semi Condensed','Arial Narrow',sans-serif;font-weight:800;font-size:16px;line-height:.9;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;color:#DCDCDD}
+.cc-wm>span{display:block;margin-right:-.08em}
+.cc-wm>span+span{letter-spacing:.2325em;margin-right:-.2325em;color:#F8D36E}
+.cc-logo{width:40px;height:40px;display:block;flex:none}
+@media (max-width:480px){.cc-wm{font-size:14px}.cc-logo{width:36px;height:36px}}
+.cc-wm-lg{font-size:18px}
+.cc-logo-lg{width:44px;height:44px}
 html{scroll-behavior:smooth}
 body{margin:0;background:#2F3235;color:#DCDCDD;font-family:var(--cc-font-body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 *{box-sizing:border-box}
@@ -233,7 +244,7 @@ html.cc-reveal-on .cc-fit-vs.cc-rv.is-in{transform:none}
 
 <nav style="position:sticky;top:0;z-index:50;background:rgba(47,50,53,0.92);backdrop-filter:blur(10px);border-bottom:1px solid #46494C">
   <div style="max-width:1200px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;justify-content:space-between;gap:24px">
-    <a href="#hero" aria-label="Connected Commons home" style="display:flex;align-items:center;gap:10px;font-family:var(--cc-font-wordmark);font-weight:800;font-size:clamp(18px,5vw,22px);letter-spacing:-0.01em;color:#DCDCDD;min-width:0" style-hover="color:#DCDCDD"><img src="images/icon-color-256.png" alt="" style="width:36px;height:36px;display:block"><span style="display:flex">connected<span style="color:#F8D36E">commons</span></span></a>
+    <a href="#hero" aria-label="Connected Commons home" style="display:flex;align-items:center;gap:12px;color:#DCDCDD;min-width:0" style-hover="color:#DCDCDD"><img src="images/logo-3d-on-dark.svg" alt="" width="40" height="40" class="cc-logo"><span class="cc-wm"><span>connected</span><span>commons</span></span></a>
     <sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ true }}">
     <div style="display:flex;gap:28px;align-items:center;flex-wrap:wrap;justify-content:flex-end">
       <a href="#services" style="font-size:14px;font-weight:500;color:#B8BDC2" style-hover="color:#F8D36E">Services</a>
@@ -754,7 +765,7 @@ html.cc-reveal-on .cc-fit-vs.cc-rv.is-in{transform:none}
   <div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
     <div style="display:grid;grid-template-columns:{{ footerCols }};gap:40px 32px">
       <div style="min-width:0;display:flex;flex-direction:column;gap:16px;max-width:420px">
-        <a href="#hero" aria-label="Connected Commons home" style="display:flex;align-items:center;gap:10px;font-family:var(--cc-font-wordmark);font-weight:800;font-size:22px;letter-spacing:-0.01em;color:#DCDCDD" style-hover="color:#DCDCDD"><img src="images/icon-color-256.png" alt="" style="width:36px;height:36px;display:block"><span style="display:flex">connected<span style="color:#F8D36E">commons</span></span></a>
+        <a href="#hero" aria-label="Connected Commons home" style="display:flex;align-items:center;gap:12px;color:#DCDCDD" style-hover="color:#DCDCDD"><img src="images/logo-3d-on-dark.svg" alt="" width="44" height="44" class="cc-logo cc-logo-lg"><span class="cc-wm cc-wm-lg"><span>connected</span><span>commons</span></span></a>
         <p style="margin:0;font-size:16px;line-height:1.6;color:#DCDCDD">Go-to-market and business development for B2B tech</p>
         <p style="margin:0;font-size:14px;line-height:1.7;color:#B8BDC2;text-wrap:pretty">Connected Commons is a brand operated by RFtechstuff (UEN 53536160B), Singapore</p>
         <p style="margin:0;font-size:14px;color:#B8BDC2">© 2026 Connected Commons. All rights reserved.</p>
