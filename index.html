@@ -883,7 +883,7 @@ class Component extends DCLogic {
       showAnimSlot: this.props.showAnimSlot ?? true,
       ...(() => {
         const idx = this.state?.heroIdx ?? 0, out = {};
-        [0, 1, 2].forEach(i => { const on = i === idx; out['hs' + i] = { op: on ? 1 : 0, y: on ? '0' : '12px', pe: on ? 'auto' : 'none', hidden: on ? 'false' : 'true' }; });
+        [0, 1, 2].forEach(i => { const on = i === idx; out['hs' + i] = { op: on ? 1 : 0, y: on ? '0' : '12px', pe: on ? 'auto' : 'none', hidden: 'false' }; });
         out.heroDots = [0, 1, 2].map(i => ({ label: 'Show message ' + (i + 1), current: i === idx ? 'true' : 'false', w: i === idx ? '24px' : '8px', bg: i === idx ? ['#7CC4DA', '#F8D36E', '#A9BCAF'][i] : '#4C5C68', go: () => this.setState({ heroIdx: i }) }));
         return out;
       })(),
@@ -899,7 +899,7 @@ class Component extends DCLogic {
         const r = {
           probRef: this.probRef,
           // pos 0 = front card; 1 and 2 sit behind, peeking out above
-          painPoints: P.map((p, i) => { const pos = (i - idx + 3) % 3; return { ...p, slideLabel: (i + 1) + " of 3", z: 3 - pos, y: ["0px", "-22px", "-44px"][pos], scale: [1, 0.95, 0.9][pos], dim: [1, 0.72, 0.5][pos], cursor: pos ? "pointer" : "default", hidden: pos ? "true" : "false", go: () => { if (pos) this.probGo(i); } }; }),
+          painPoints: P.map((p, i) => { const pos = (i - idx + 3) % 3; return { ...p, slideLabel: (i + 1) + " of 3", z: 3 - pos, y: ["0px", "-22px", "-44px"][pos], scale: [1, 0.95, 0.9][pos], dim: [1, 0.72, 0.5][pos], cursor: pos ? "pointer" : "default", hidden: "false", go: () => { if (pos) this.probGo(i); } }; }),
           probDots: P.map((p, i) => ({ label: "Show problem " + (i + 1), current: i === idx ? "true" : "false", w: i === idx ? "24px" : "8px", bg: i === idx ? "#242423" : "#B8BDC2", go: () => this.probGo(i) })),
           probCount: "0" + (idx + 1) + " / 03",
           probPrev: () => this.probGo(idx - 1),
@@ -919,7 +919,7 @@ class Component extends DCLogic {
         ];
         const r = {
           engRef: this.engRef,
-          engSteps: E.map((p, i) => { const pos = (i - idx + 3) % 3; return { ...p, slideLabel: "Step " + (i + 1) + " of 3", z: 3 - pos, y: ["0px", "-22px", "-44px"][pos], scale: [1, 0.95, 0.9][pos], dim: [1, 0.72, 0.5][pos], cursor: pos ? "pointer" : "default", hidden: pos ? "true" : "false", go: () => { if (pos) this.engGo(i); } }; }),
+          engSteps: E.map((p, i) => { const pos = (i - idx + 3) % 3; return { ...p, slideLabel: "Step " + (i + 1) + " of 3", z: 3 - pos, y: ["0px", "-22px", "-44px"][pos], scale: [1, 0.95, 0.9][pos], dim: [1, 0.72, 0.5][pos], cursor: pos ? "pointer" : "default", hidden: "false", go: () => { if (pos) this.engGo(i); } }; }),
           engDots: E.map((p, i) => ({ label: "Show step " + (i + 1), current: i === idx ? "true" : "false", w: i === idx ? "24px" : "8px", bg: i === idx ? "#F5CB5C" : "#4C5C68", go: () => this.engGo(i) })),
           engCount: "0" + (idx + 1) + " / 03",
           engPrev: () => this.engGo(idx - 1),
