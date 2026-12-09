@@ -1,23 +1,23 @@
 # Connected Commons
 
-> Connected Commons is a boutique go-to-market (GTM) and business development consultancy based in Singapore, led by Ron Foo and supported by a network of specialist partners. It works with B2B software and tech companies in Singapore and Southeast Asia that have a working product and some paying customers, and need a repeatable way to find, reach and qualify buyers without building a full sales team first.
+> Connected Commons is a boutique go-to-market (GTM) and business development consultancy based in Singapore, led by Ron Foo and supported by a network of specialist partners. It works with small and growing businesses (B2B or B2C) in Singapore and Southeast Asia that already have paying customers, and need a repeatable way to find, reach and qualify buyers without building a full sales team first.
 
 Connected Commons is a brand operated by RFtechstuff (UEN 53536160B), Singapore. Website: https://www.connectedcommons.co
 
 ## Key facts
 
 - Who leads it: Ron Foo (also known as Foo Chuanrong), based in Singapore. More than 20 years in business development and operations across banking, real estate, logistics, software and outsourcing in Southeast Asia. Roles have included Business Development Head in software and outsourcing, Senior Marketing Director in real estate, Assistant Vice President (AVP) in banking and finance, and Logistics Executive. Speaks English and Chinese.
-- What it does: GTM strategy, pipeline build and a monthly Fractional Partner (go-to-market, pipeline or operations) for B2B tech companies and other small businesses.
+- What it does: GTM strategy, pipeline and workflow builds, and a monthly Fractional Partner (go-to-market, pipeline or operations) for small and growing businesses, B2B or B2C.
 - Where: Singapore, serving companies based in or selling into Singapore and Southeast Asia.
-- How it works: people, process and AI. Ron leads the judgement calls (positioning, buyer conversations, partner introductions). A written GTM playbook sets the process. AI handles research, list building, first drafts and reporting, and a person reviews all outreach before it is sent.
+- How it works: people, process and AI. Ron leads the judgement calls (positioning, customer conversations, partner introductions). A written GTM playbook sets the process. AI handles research, list building, first drafts and reporting, and a person reviews all outreach before it is sent.
 - Pricing: published at https://www.connectedcommons.co/pricing. S$500 diagnostic (credited if you go ahead); GTM Plan S$3,500–7,000; Workflow Build S$3,000–6,000 each; Fractional Partner S$4,500/month (3-month minimum); Workflow Maintenance S$350/month per workflow. Project fees are fixed after the diagnostic. No GST charged.
-- Not a fit: consumer (B2C) businesses, ideas without a working product, anyone seeking guaranteed lead numbers or pay-per-lead deals, and companies wanting a large outsourced sales floor.
+- Not a fit: anyone seeking free advice or equity-only deals, ideas with nothing to sell yet, anyone seeking guaranteed lead numbers or pay-per-lead deals, and companies wanting a large outsourced sales floor.
 - Connected Commons provides business consulting only. It does not provide legal, tax, accounting or financial advice, and it does not guarantee results.
 
 ## Services
 
-- GTM Strategy: ideal customer profile and buyer roles, positioning and core messaging, channel priorities and a written GTM plan. Usually 3 to 6 weeks.
-- Pipeline Build: named target-account and contact lists, outreach sequences for LinkedIn and email, CRM setup and qualification criteria. Usually 6 to 12 weeks.
+- GTM Strategy: ideal customer profile and who decides to buy, positioning and core messaging, channel priorities and a written GTM plan. Usually 3 to 6 weeks.
+- Pipeline and Workflow Build: two kinds of build. Pipeline (lead generation): target lists, outreach, CRM and follow-up, usually 6 to 12 weeks, part of the first three months of Fractional Partner. Workflows (operational readiness): enquiries, bookings, invoices, reports or an AI assistant, 2 to 3 weeks and S$3,000 to S$6,000 each.
 - Fractional Partner: one day a week inside the business on go-to-market, pipeline or operations, including outreach and follow-up, partner and channel conversations, workflows and reporting. S$4,500/month, 3-month minimum.
 - Workflow Build: an AI-assisted workflow built in the tools a business already uses. Usually 2 to 3 weeks.
 
@@ -27,7 +27,7 @@ Connected Commons is a brand operated by RFtechstuff (UEN 53536160B), Singapore.
 - [Ron Foo](https://www.connectedcommons.co/ron-foo): a personal note from Ron Foo ("Before we work together") and his profile, with career roles by industry
 - [Pricing](https://www.connectedcommons.co/pricing): price list, billing rules, worked examples and an investment calculator
 - [FAQ](https://www.connectedcommons.co/faq): plain answers about services, fit, pricing and how engagements run
-- [GTM Readiness Scorecard](https://www.connectedcommons.co/scorecard): free 12-question go-to-market readiness check for B2B tech companies
+- [GTM Readiness Scorecard](https://www.connectedcommons.co/scorecard): free 12-question go-to-market readiness check for small and growing businesses
 
 ## Markdown versions (for agents)
 
@@ -57,56 +57,56 @@ Below is the full text of every page on www.connectedcommons.co, so an agent can
 
 Source: https://www.connectedcommons.co/
 
-# From launch to qualified demos, without building a sales team first.
+# Your next customers, without building a sales team first.
 
 *Go-to-market & business development · Singapore*
 
-We help B2B companies in Singapore and Southeast Asia get their next customers, with a go-to-market plan, demos and pipeline.
+We help small and growing businesses in Singapore and Southeast Asia, B2B or B2C, win their next customers with a go-to-market plan, a working pipeline and the operations to keep up.
 
-Connected Commons is a boutique go-to-market and business development consultancy based in Singapore, supported by a network of specialist partners. We offer GTM strategy, pipeline build and a monthly Fractional Partner, with published prices.
+Connected Commons is a boutique go-to-market and business development consultancy based in Singapore, supported by a network of specialist partners. We offer GTM plans, pipeline and workflow builds, and a monthly Fractional Partner, with published prices.
 
 - **Your time belongs on growth, not administration.** We build and run the pipeline work with you, so outreach keeps moving while your time goes into customers and the business.
-- **Stop selling to everyone. Start with the right buyers.** We work out who buys, why they buy and how to reach them, so every message goes where it counts.
+- **Stop selling to everyone. Start with the right customers.** We work out who buys, why they buy and how to reach them, so every message goes where it counts.
 
 **Get in touch:** [Chat on WhatsApp](https://wa.me/6580349668) · [Book a call](https://calendar.app.google/2oHBsRx1rrcdJVNP6) · [hello@connectedcommons.co](mailto:hello@connectedcommons.co)
 
-Clear prices, no GST. [See pricing and estimate your investment](https://www.connectedcommons.co/pricing).
+Start with a S$500 diagnostic. Clear prices, no GST. [See pricing and estimate your investment](https://www.connectedcommons.co/pricing).
 
 Not ready to talk? [Take the 3-minute GTM scorecard](https://www.connectedcommons.co/scorecard).
 
-## The product is built. The pipeline isn't.
+## The business works. The pipeline doesn't.
 
-1. **Sales still sits with the leadership team.** Deals depend on a few people's networks and spare hours. When they get busy with product or fundraising, the pipeline goes quiet.
-2. **No clear buyer to aim at.** The product could serve many industries, so the messaging stays broad and no buyer feels it was written for them.
-3. **A sales team is a big commitment.** Adding salespeople before the message and target market are proven is expensive, slow to set up and hard to undo.
+1. **New business still depends on the owner.** Sales come from the owner's network and spare hours. When the day fills up with running the business, new customers stop coming in.
+2. **No clear customer to aim at.** What you sell could suit many people, so the message stays broad and no customer feels it was written for them.
+3. **A sales team is a big commitment.** Hiring salespeople or marketers before the message and target market are proven is expensive, slow to set up and hard to undo.
 
 ## Three ways we work with you
 
-Three stages that build on each other: plan, build, run. Each is scoped on a call around your market and team. Start at any stage, or combine them.
+Three stages that build on each other: plan, build, run. Start at any stage, or combine them. Prices are published, and every project gets a fixed quote after the diagnostic.
 
 ### Stage 1 · Plan: GTM Strategy
 
-*If this sounds familiar: "No clear buyer to aim at"*
+*If this sounds familiar: "No clear customer to aim at"*
 
 Decide who to sell to and what to say, before spending on sales and marketing.
 
-- Ideal customer profile and buyer roles
+- Ideal customer profile and who decides to buy
 - Positioning and core messaging
 - Channel priorities and a written GTM plan
 
 Typical length: usually 3 to 6 weeks.
 
-### Stage 2 · Build: Pipeline Build
+### Stage 2 · Build: Pipeline and Workflow Build
 
-*If this sounds familiar: "Sales still sits with the leadership team"*
+*If this sounds familiar: "New business still depends on the owner"*
 
-Turn the plan into a working pipeline, and run the first campaigns with you.
+Two kinds of build, often run together: one brings customers in, the other gets your business ready to serve them.
 
-- Named target-account and contact lists
-- Outreach sequences for LinkedIn and email
-- CRM setup and qualification criteria
+**Pipeline (lead generation):** named target lists and contacts; outreach by email, LinkedIn, WhatsApp or social; CRM set-up and a follow-up routine. Part of the first three months of Fractional Partner.
 
-Typical length: usually 6 to 12 weeks.
+**Workflows (operational readiness):** enquiries to bookings, invoices into your accounts, weekly reports, an AI assistant for your team. S$3,000 to S$6,000 per workflow.
+
+Typical length: pipeline 6 to 12 weeks; workflows 2 to 3 weeks each.
 
 ### Stage 3 · Run: Fractional Partner
 
@@ -116,56 +116,56 @@ One day a week inside your business, on go-to-market, pipeline or operations, fo
 
 - Ongoing outreach and follow-up
 - Partner and channel conversations
-- Pipeline reviews and reporting to leadership
+- Pipeline reviews and reporting
 
 Typical length: monthly, ongoing.
 
 ## People, process and AI, built around your pipeline
 
-- **People (the top):** Judgement: positioning calls, buyer conversations and partner introductions, led by Ron with our network of specialist partners.
+- **People (the top):** Judgement: positioning calls, customer conversations and partner introductions, led by Ron with our network of specialist partners.
 - **Process (the middle):** A GTM playbook: ideal customer profile, messaging, outreach sequences, CRM stages and clear ownership, so your team and the tools work from the same plan.
 - **AI (the foundation):** Carries the volume: market and account research, list building, first drafts of outreach and pipeline reporting. A person reviews everything before it goes out.
-- **The shadow (your problem):** A quiet pipeline is usually a symptom. We find the root cause, whether it is the buyer, the message or the follow-up, and fix that first.
+- **The shadow (your problem):** A quiet pipeline is usually a symptom. We find the root cause, whether it is the customer, the message or the follow-up, and fix that first.
 
 How an engagement runs:
 
-1. **Diagnose.** Review your product, customers and sales data to find where the pipeline is stuck.
+1. **Diagnose.** Review your business, customers and sales data to find where the pipeline is stuck.
 2. **Build.** Put the plan, lists, messaging and tools in place, and test them small first.
 3. **Run and adjust.** Run outreach with your team, review weekly, then hand over or stay on as fractional support.
 
-## A working product and a quiet pipeline
+## A good business and a quiet pipeline
 
 *Illustrative scenario · not a client case study*
 
-**The situation:** A Singapore B2B software company has a dozen paying customers, all from the leadership team's own networks. After a new funding round, the board wants to know where the next fifty will come from.
+**The situation:** A Singapore business has a dozen loyal customers, almost all from the owner's own network. The owner is ready to grow, and wants to know where the next fifty will come from.
 
-1. **Diagnose.** Interview existing customers to find the problem they have in common and the role that signs off on the purchase.
-2. **Build.** Narrow the focus to two industries, rewrite the messaging around that problem, and build a list of named target accounts.
-3. **Run.** Run LinkedIn and email outreach, qualify the replies, and book demos for the leadership team with the buyers who fit.
+1. **Diagnose.** Talk to existing customers to find the problem they have in common and who makes the decision to buy.
+2. **Build.** Narrow the focus to two customer groups, rewrite the message around that problem, and build a list of named targets.
+3. **Run.** Run outreach with the owner, follow up every reply, and book meetings with the customers who fit.
 
-**What the team would have at the end:** A tested way to find and qualify buyers, messaging that has been tried in market, and a clear view of which segment to back before adding sales headcount.
+**What the team would have at the end:** A tested way to find and win customers, a message that has been tried in market, and a clear view of which customer group to back before hiring.
 
 ## Who this is for, and who it isn't
 
 ### You are likely a good fit if you are
 
-- B2B software and tech companies with a working product and some paying customers
-- Teams where sales still depends on the leadership team's time and networks
-- Companies based in, or selling into, Singapore and Southeast Asia
-- Leaders who want a plan and hands-on help, not only a report
+- Businesses, B2B or B2C, that already have paying customers
+- Owners whose new business still depends on their own time and network
+- Based in, or selling into, Singapore and Southeast Asia
+- Ready to invest in hands-on help, starting with a S$500 diagnostic
 
 ### We are probably not right for
 
-- Consumer (B2C) businesses
-- Ideas that are still before a working product
+- Anyone looking for free advice or equity-only deals
+- Ideas with nothing to sell yet
 - Anyone looking for guaranteed lead numbers or pay-per-lead deals
 - Companies that want a large outsourced sales floor
 
 ## Who we are
 
-Connected Commons is a boutique go-to-market and business development consultancy based in Singapore, supported by a network of specialist partners. We work with B2B software and tech companies that have a product in market and need a repeatable way to find, reach and qualify buyers.
+Connected Commons is a boutique go-to-market and business development consultancy based in Singapore, supported by a network of specialist partners. We work with small and growing businesses, B2B or B2C, that already sell something and need a repeatable way to find, reach and win customers.
 
-I'm Ron Foo. I have spent more than 20 years in business development and operations across banking, real estate, logistics, software and outsourcing in Southeast Asia. I set up Connected Commons to give B2B tech teams that experience, applied to their own pipeline, without the cost of a full sales team.
+I'm Ron Foo. I have spent more than 20 years in business development and operations across banking, real estate, logistics, software and outsourcing in Southeast Asia. I set up Connected Commons to give growing businesses that experience, applied to their own pipeline and operations, without the cost of a full sales team.
 
 - **Experience:** 20+ years in business development and operations
 - **Sectors:** Banking, real estate, logistics, software, outsourcing
@@ -178,7 +178,7 @@ I'm Ron Foo. I have spent more than 20 years in business development and operati
 Tell us where sales is stuck. On a short call we will work out together whether an engagement makes sense, and what it would cover.
 
 - **[GTM Readiness Scorecard](https://www.connectedcommons.co/scorecard)** (free, start here): Not ready to talk yet? Answer 12 quick questions and see your score, your weakest area and your top 3 gaps, with a next step for each. 12 questions, about 3 minutes, instant results.
-- **[Chat on WhatsApp](https://wa.me/6580349668):** The quickest way to reach Ron. Send a line about your product and where you sell.
+- **[Chat on WhatsApp](https://wa.me/6580349668):** The quickest way to reach Ron. Send a line about your business and your customers.
 - **[Book a call](https://calendar.app.google/2oHBsRx1rrcdJVNP6):** Pick a time that suits you from the calendar.
 - **Email:** [hello@connectedcommons.co](mailto:hello@connectedcommons.co)
 
@@ -263,9 +263,10 @@ For comparison, hiring a business development manager for 6 months costs about S
 
 | | Hire full-time | Send staff on courses | Fractional Partner |
 | --- | --- | --- | --- |
-| Cost | About S$5,300–10,000+ a month in salary, plus CPF and a recruiter fee | S$600–2,200 per person, often much less after SkillsFuture subsidies | A S$4,500 monthly investment, nothing extra |
+| Cost | About S$4,000–10,000+ a month in salary, plus CPF and a recruiter fee | S$600–2,200 per person, often much less after SkillsFuture subsidies | A S$4,500 monthly investment, nothing extra |
 | Who does the work | The new hire | Your staff, on top of their day jobs | Ron, working with your team |
-| Experience | Depends on who your budget can hire | General skills, not built around your business | 20+ years in business development and operations across Southeast Asia |
+| Who you get | Whoever your budget can attract | General lessons, not built around your business | 20+ years in business development and operations across Southeast Asia |
+| What it covers | Usually one job: sales, marketing or operations | One topic per course | Go-to-market, sales pipeline and operations, whichever needs it most that month |
 | Time to start | 2–4 months to hire, then ramp-up | The next course date | Within the first month |
 | Time given | 5 days a week | 1–2 days of class | 1 day a week, plus AI-assisted work in between |
 | What stays with you | Much of the know-how leaves when they do | Skills and course notes | Plans, lists, CRM set-up and workflows |
@@ -302,7 +303,7 @@ Source: https://www.connectedcommons.co/ron-foo
 
 *Go-to-market and business development · Connected Commons · Singapore*
 
-Ron Foo is a Singapore-based go-to-market and business development consultant who leads Connected Commons. He works with B2B software and tech companies that have a working product and need a repeatable way to find, reach and qualify buyers.
+Ron Foo is a Singapore-based go-to-market and business development consultant who leads Connected Commons. He works with small and growing businesses, B2B or B2C, that already sell something and need a repeatable way to find, reach and win customers.
 
 - **Based in:** Singapore
 - **Experience:** 20+ years in business development and operations
@@ -329,12 +330,12 @@ Advising property buyers and sellers, where trust and follow-through decide the 
 
 How businesses move physical goods across Southeast Asian borders, and what slows them down.
 
-## What I work on now: go-to-market and business development for B2B tech
+## What I work on now: go-to-market and business development for growing businesses
 
-Through Connected Commons, I help B2B tech companies in Singapore and Southeast Asia turn a working product into a predictable pipeline. Backed by a network of specialist partners, I combine AI-accelerated research and drafting with senior commercial judgment—ensuring every message is human-reviewed before it goes out.
+Through Connected Commons, I help growing businesses in Singapore and Southeast Asia, B2B or B2C, turn a business that already sells into one with a predictable pipeline. Backed by a network of specialist partners, I combine AI-accelerated research and drafting with senior commercial judgment—ensuring every message is human-reviewed before it goes out.
 
 - **GTM Strategy:** Who to sell to, what to say and which channels to use, in a written plan.
-- **Pipeline Build:** Target-account lists, LinkedIn and email outreach, CRM setup and qualification.
+- **Pipeline and Workflow Build:** Target lists, outreach and CRM to bring customers in, and workflows that get your operations ready for them.
 - **Fractional Partner:** One day a week inside your business, on go-to-market, pipeline or operations.
 
 ## Before we work together
@@ -381,7 +382,7 @@ What Connected Commons does, who it suits, how the work runs and how it is price
 
 ### What does Connected Commons do?
 
-Connected Commons is a boutique go-to-market (GTM) and business development consultancy based in Singapore. We help B2B software and tech companies that already have a working product find, reach and qualify the right buyers, through three services: GTM Strategy, Pipeline Build and Fractional Partner. We are supported by a network of specialist partners.
+Connected Commons is a boutique go-to-market (GTM) and business development consultancy based in Singapore. We help small and growing businesses, B2B or B2C, that already sell something find, reach and win the right customers, through three services: GTM Strategy, Pipeline and Workflow Build, and Fractional Partner. We are supported by a network of specialist partners.
 
 ### Who is behind Connected Commons?
 
@@ -389,11 +390,11 @@ Connected Commons is led by Ron Foo, based in Singapore. Ron has more than 20 ye
 
 ### Who do you work with?
 
-B2B software and tech companies with a working product and some paying customers, where sales still depends on the leadership team's time and networks. Most are based in, or selling into, Singapore and Southeast Asia, and want a plan plus hands-on help rather than only a report.
+Small and growing businesses, B2B or B2C, that already have paying customers, where new business still depends on the owner's time and network. Most are based in, or selling into, Singapore and Southeast Asia, and are ready to invest in hands-on help, starting with a S$500 diagnostic.
 
 ### Who are you not a good fit for?
 
-Consumer (B2C) businesses, ideas that do not yet have a working product, anyone looking for guaranteed lead numbers or pay-per-lead deals, and companies that want a large outsourced sales floor.
+Anyone looking for free advice or equity-only deals, ideas with nothing to sell yet, anyone looking for guaranteed lead numbers or pay-per-lead deals, and companies that want a large outsourced sales floor.
 
 ### Do you only work with companies in Singapore?
 
@@ -403,11 +404,11 @@ No. We work with companies based in Singapore and with companies elsewhere that 
 
 ### What is included in GTM Strategy?
 
-GTM Strategy decides who to sell to and what to say before you spend more on sales and marketing. It covers your ideal customer profile and buyer roles, positioning and core messaging, channel priorities and a written GTM plan. It usually takes 3 to 6 weeks.
+GTM Strategy decides who to sell to and what to say before you spend more on sales and marketing. It covers your ideal customer profile and who decides to buy, positioning and core messaging, channel priorities and a written GTM plan. It usually takes 3 to 6 weeks.
 
-### What is included in Pipeline Build?
+### What is included in Pipeline and Workflow Build?
 
-Pipeline Build turns the plan into a working pipeline and runs the first campaigns with you. It covers named target-account and contact lists, outreach sequences for LinkedIn and email, CRM setup and qualification criteria. It usually takes 6 to 12 weeks.
+Two kinds of build that often run together. Pipeline is lead generation: named target lists, outreach by email, LinkedIn, WhatsApp or social, CRM set-up and follow-up. It usually takes 6 to 12 weeks and is part of the first three months of Fractional Partner. Workflows are operational readiness: tools that handle enquiries, bookings, invoices, reports or an AI assistant, built in the apps you already use. Each takes 2 to 3 weeks and is S$3,000 to S$6,000.
 
 ### What is Fractional Partner?
 
@@ -425,7 +426,7 @@ Yes. The three services build on each other (plan, build, run), but you can star
 
 ### How do you use AI in the work?
 
-AI carries the volume: market and account research, list building, first drafts of outreach and pipeline reporting. People make the judgement calls on positioning, buyer conversations and partner introductions, and a person reviews everything before it goes out.
+AI carries the volume: market and account research, list building, first drafts of outreach and pipeline reporting. People make the judgement calls on positioning, customer conversations and partner introductions, and a person reviews everything before it goes out.
 
 ### What happens on the first call?
 
@@ -433,7 +434,7 @@ It is a short call at no cost. We talk through your product, your current custom
 
 ### How long does an engagement take?
 
-GTM Strategy usually takes 3 to 6 weeks and Pipeline Build usually takes 6 to 12 weeks. Fractional Partner is monthly, with a 3-month minimum. The exact length depends on your market and team, and is agreed before we start.
+GTM Strategy usually takes 3 to 6 weeks, a pipeline build 6 to 12 weeks and each workflow 2 to 3 weeks. Fractional Partner is monthly, with a 3-month minimum. The exact length depends on your market and team, and is agreed before we start.
 
 ### Is there a way to check our readiness before talking?
 
@@ -478,7 +479,7 @@ Source: https://www.connectedcommons.co/scorecard
 
 *GTM Readiness Scorecard · Free · About 3 minutes*
 
-How effective is your go-to-market strategy? Answer 12 quick questions about how your business identifies, reaches and qualifies potential buyers. Get your score instantly, uncover your top three gaps, and receive practical recommendations on what to do next.
+How effective is your go-to-market strategy? Answer 12 quick questions about how your business identifies, reaches and wins potential customers. Get your score instantly, uncover your top three gaps, and receive practical recommendations on what to do next.
 
 No sign-up required. Take it at [connectedcommons.co/scorecard](https://www.connectedcommons.co/scorecard).
 
@@ -490,13 +491,13 @@ Each question has four answers, scored 0, 1, 2 and 3 in the order listed. The to
 
 ## 01 Market
 
-Who you sell to and what you say to them. Without a clear buyer, outreach stays broad and nobody feels it was written for them.
+Who you sell to and what you say to them. Without a clear customer, outreach stays broad and nobody feels it was written for them.
 
 **1. How clearly can you describe your ideal customer?**
 - 0: We sell to anyone who will buy
 - 1: We have a rough idea
-- 2: We know the industry and size, not who signs
-- 3: Industry, size and the person who signs off
+- 2: We know the type of customer, not who decides
+- 3: The type of customer and who decides to buy
 
 Next step: Write a one-paragraph profile of your three best customers: industry, size, what triggered the purchase and who signed. That is your first ideal customer profile.
 
@@ -509,7 +510,7 @@ Next step: Write a one-paragraph profile of your three best customers: industry,
 Next step: Call five recent customers and ask what was going wrong just before they bought. Use their exact words in your messaging.
 
 **3. How do your website and outreach describe who you are for?**
-- 0: They describe what the product does
+- 0: They describe what we sell
 - 1: Broadly: it could be anyone
 - 2: Clear on the website, not in outreach
 - 3: Clear everywhere, in one sentence
@@ -518,10 +519,10 @@ Next step: Rewrite your homepage headline to say who you are for and the problem
 
 ## 02 People
 
-Who owns new business and how much time they have for it. When sales sits with the leadership team, the pipeline goes quiet whenever they get busy.
+Who owns new business and how much time they have for it. When new business sits with the owner, the pipeline goes quiet whenever they get busy.
 
 **4. Who works on new business each week?**
-- 0: Only the leadership team, when they have time
+- 0: Only the owner or founders, when they have time
 - 1: Someone helps now and then
 - 2: Someone part-time, with no set hours
 - 3: A clear owner with set hours every week
@@ -540,9 +541,9 @@ Next step: List where your last ten deals came from. If most trace back to one o
 - 0: We have not thought about it
 - 1: When it feels too busy
 - 2: We have a rough idea
-- 3: We have agreed the signals, such as demos per month
+- 3: We have agreed the signals, such as enquiries or meetings per month
 
-Next step: Agree the signal for adding sales headcount, for example a proven message and a steady number of qualified demos each month.
+Next step: Agree the signal for adding sales headcount, for example a proven message and a steady number of enquiries or meetings each month.
 
 ## 03 Process
 
@@ -570,7 +571,7 @@ Next step: Set a rule and a reminder: every new lead gets a personal reply withi
 - 2: We track some of them
 - 3: We know the conversion rate at each stage
 
-Next step: Track three numbers for one month: conversations started, demos booked and deals won.
+Next step: Track three numbers for one month: conversations started, meetings or bookings made, and sales won.
 
 ## 04 AI & tools
 
@@ -602,16 +603,16 @@ Next step: Set up a saved weekly pipeline view in your CRM so nobody has to buil
 
 ## Score bands
 
-- **0 to 40: Sales runs on the leadership team's time.** Deals are happening, but they depend on a few people's hours and networks. The quickest gains usually come from naming your buyer clearly and putting a simple routine around follow-up.
-- **41 to 70: The foundations are there, the engine isn't.** You have some of the pieces in place. The next step is joining them into one repeatable way to find, reach and qualify buyers.
+- **0 to 40: Sales runs on the owner's time.** Deals are happening, but they depend on a few people's hours and networks. The quickest gains usually come from naming your customer clearly and putting a simple routine around follow-up.
+- **41 to 70: The foundations are there, the engine isn't.** You have some of the pieces in place. The next step is joining them into one repeatable way to find, reach and win customers.
 - **71 to 100: Ready to scale outreach.** The basics are working. The work now is testing new segments and channels, and adding capacity without losing quality.
 
 ## Where we would start, by weakest area
 
-- **Market:** We would start with GTM Strategy: define your ideal customer and buyer roles, sharpen the message, and pick the channels worth testing first.
-- **People:** We would start with Fractional Partner: one day a week of hands-on help so new business keeps moving without relying on the leadership team.
-- **Process:** We would start with Pipeline Build: one CRM with clear stages, a follow-up routine and the few numbers worth tracking.
-- **AI & tools:** We would start with Pipeline Build: set up research, list building, drafting and reporting with tools, with a person checking everything.
+- **Market:** We would start with GTM Strategy: define your ideal customer and who decides to buy, sharpen the message, and pick the channels worth testing first.
+- **People:** We would start with Fractional Partner: one day a week of hands-on help so new business keeps moving without relying on the owner.
+- **Process:** We would start with Pipeline and Workflow Build: one CRM with clear stages, a follow-up routine and the few numbers worth tracking.
+- **AI & tools:** We would start with Pipeline and Workflow Build: set up research, list building, drafting and reporting with tools, with a person checking everything.
 
 ## Next step
 

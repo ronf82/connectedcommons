@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#2F3235">
-<title>GTM Readiness Scorecard for B2B Tech | Connected Commons</title>
-<meta name="description" content="A free 3-minute go-to-market readiness check for B2B software and tech companies. Score your Market, People, Process and AI and tools, and see your top 3 gaps with next steps.">
+<title>GTM Readiness Scorecard | Connected Commons</title>
+<meta name="description" content="A free 3-minute go-to-market readiness check for small and growing businesses. Score your Market, People, Process and AI and tools, and see your top 3 gaps with next steps.">
 <link rel="canonical" href="https://www.connectedcommons.co/scorecard">
 <link rel="alternate" type="text/markdown" href="/scorecard.md" title="GTM Readiness Scorecard as Markdown, for AI agents">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="Site summary for AI agents (llms.txt)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Connected Commons">
-<meta property="og:title" content="GTM Readiness Scorecard for B2B Tech">
+<meta property="og:title" content="GTM Readiness Scorecard">
 <meta property="og:description" content="12 questions, about 3 minutes. See how ready your pipeline is to grow, and your top 3 gaps.">
 <meta property="og:url" content="https://www.connectedcommons.co/scorecard">
 <meta property="og:image" content="https://www.connectedcommons.co/images/og-image-v2.jpg">
@@ -24,9 +24,9 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "GTM Readiness Scorecard for B2B Tech",
+  "name": "GTM Readiness Scorecard",
   "url": "https://www.connectedcommons.co/scorecard",
-  "description": "A free go-to-market readiness check for B2B software and tech companies, scoring Market, People, Process and AI and tools.",
+  "description": "A free go-to-market readiness check for small and growing businesses, scoring Market, People, Process and AI and tools.",
   "publisher": { "@id": "https://www.connectedcommons.co/#org" },
   "isPartOf": { "@id": "https://www.connectedcommons.co/#website" }
 }
@@ -178,7 +178,7 @@ select,input[type=text],input[type=email]{font:500 16px/1.4 'Inter',system-ui,sa
 <header class="site-nav">
   <div class="wrap">
     <a class="brand" href="/" aria-label="Connected Commons home"><img src="images/logo-3d-on-dark.svg" alt="" width="40" height="40" class="cc-logo"><span class="cc-wm"><span>connected</span><span>commons</span></span></a>
-    <a class="nav-link" href="/">← Back to the main site</a>
+    <span style="display:flex;align-items:center;gap:20px"><a class="nav-link" href="/pricing">Pricing</a><a class="nav-link" href="/">← Back to the main site</a></span>
   </div>
 </header>
 
@@ -188,7 +188,7 @@ select,input[type=text],input[type=email]{font:500 16px/1.4 'Inter',system-ui,sa
     <div class="intro-text">
     <p class="eyebrow">GTM Readiness Scorecard · Free · About 3 minutes</p>
     <h1 style="margin-top:16px">How ready is your pipeline to <span class="mark">grow</span>?</h1>
-    <p class="lead">How effective is your go-to-market strategy? Answer 12 quick questions about how your business identifies, reaches and qualifies potential buyers. Get your score instantly, uncover your top three gaps, and receive practical recommendations on what to do next.</p>
+    <p class="lead">How effective is your go-to-market strategy? Answer 12 quick questions about how your business identifies, reaches and wins potential customers. Get your score instantly, uncover your top three gaps, and receive practical recommendations on what to do next.</p>
     <p class="lead" style="margin-top:12px">No sign-up required.</p>
     <div class="chips" aria-label="The four areas scored">
       <span class="chip">01 Market</span><span class="chip">02 People</span><span class="chip">03 Process</span><span class="chip">04 AI &amp; tools</span>
@@ -208,14 +208,14 @@ select,input[type=text],input[type=email]{font:500 16px/1.4 'Inter',system-ui,sa
     <form id="scorecard" novalidate>
 
       <div class="area" data-area="market">
-        <div class="area-head"><span class="area-num">01</span><div><h3>Market</h3><p>Who you sell to and what you say to them. Without a clear buyer, outreach stays broad and nobody feels it was written for them.</p></div></div>
+        <div class="area-head"><span class="area-num">01</span><div><h3>Market</h3><p>Who you sell to and what you say to them. Without a clear customer, outreach stays broad and nobody feels it was written for them.</p></div></div>
         <fieldset class="q" data-q="1"><legend><b>1.</b> How clearly can you describe your ideal customer?</legend></fieldset>
         <fieldset class="q" data-q="2"><legend><b>2.</b> Do you know the problem your customers had in common when they bought?</legend></fieldset>
         <fieldset class="q" data-q="3"><legend><b>3.</b> How do your website and outreach describe who you are for?</legend></fieldset>
       </div>
 
       <div class="area" data-area="people">
-        <div class="area-head"><span class="area-num">02</span><div><h3>People</h3><p>Who owns new business and how much time they have for it. When sales sits with the leadership team, the pipeline goes quiet whenever they get busy.</p></div></div>
+        <div class="area-head"><span class="area-num">02</span><div><h3>People</h3><p>Who owns new business and how much time they have for it. When new business sits with the owner, the pipeline goes quiet whenever they get busy.</p></div></div>
         <fieldset class="q" data-q="4"><legend><b>4.</b> Who works on new business each week?</legend></fieldset>
         <fieldset class="q" data-q="5"><legend><b>5.</b> Where do most new deals come from?</legend></fieldset>
         <fieldset class="q" data-q="6"><legend><b>6.</b> Do you know when you would add sales headcount?</legend></fieldset>
@@ -326,12 +326,12 @@ select,input[type=text],input[type=email]{font:500 16px/1.4 'Inter',system-ui,sa
 
   var ANS = [
     null,
-    ['We sell to anyone who will buy', 'We have a rough idea', 'We know the industry and size, not who signs', 'Industry, size and the person who signs off'],
+    ['We sell to anyone who will buy', 'We have a rough idea', 'We know the type of customer, not who decides', 'The type of customer and who decides to buy'],
     ['Not really', 'We have a guess', 'We have heard it from a few customers', 'Confirmed with most of our customers'],
-    ['They describe what the product does', 'Broadly: it could be anyone', 'Clear on the website, not in outreach', 'Clear everywhere, in one sentence'],
-    ['Only the leadership team, when they have time', 'Someone helps now and then', 'Someone part-time, with no set hours', 'A clear owner with set hours every week'],
+    ['They describe what we sell', 'Broadly: it could be anyone', 'Clear on the website, not in outreach', 'Clear everywhere, in one sentence'],
+    ['Only the owner or founders, when they have time', 'Someone helps now and then', 'Someone part-time, with no set hours', 'A clear owner with set hours every week'],
     ['Almost all from one or two people’s networks', 'Mostly networks, a few from elsewhere', 'About half from other channels', 'Mostly from channels that do not rely on one person'],
-    ['We have not thought about it', 'When it feels too busy', 'We have a rough idea', 'We have agreed the signals, such as demos per month'],
+    ['We have not thought about it', 'When it feels too busy', 'We have a rough idea', 'We have agreed the signals, such as enquiries or meetings per month'],
     ['Spreadsheets, inboxes and memory', 'A CRM, but few people use it', 'One CRM, but stages are used differently', 'One CRM with clear stages that everyone uses'],
     ['When we get to it', 'Within a few days', 'Usually within a day', 'Always within one working day'],
     ['No idea', 'A gut feel', 'We track some of them', 'We know the conversion rate at each stage'],
@@ -340,10 +340,10 @@ select,input[type=text],input[type=email]{font:500 16px/1.4 'Inter',system-ui,sa
     ['We do not have one', 'Built by hand when someone asks', 'Built by hand every week', 'It comes from the CRM automatically'],
   ];
   var AREAS = {
-    market:  { name: 'Market',     service: 'GTM Strategy',          why: 'Your weakest area is Market. We would start with GTM Strategy: define your ideal customer and buyer roles, sharpen the message, and pick the channels worth testing first.' },
-    people:  { name: 'People',     service: 'Fractional Partner', why: 'Your weakest area is People. We would start with Fractional Partner: one day a week of hands-on help so new business keeps moving without relying on the leadership team.' },
-    process: { name: 'Process',    service: 'Pipeline Build',        why: 'Your weakest area is Process. We would start with Pipeline Build: one CRM with clear stages, a follow-up routine and the few numbers worth tracking.' },
-    ai:      { name: 'AI & tools', service: 'Pipeline Build',        why: 'Your weakest area is AI and tools. We would start with Pipeline Build: set up research, list building, drafting and reporting with tools, with a person checking everything.' }
+    market:  { name: 'Market',     service: 'GTM Strategy',          why: 'Your weakest area is Market. We would start with GTM Strategy: define your ideal customer and who decides to buy, sharpen the message, and pick the channels worth testing first.' },
+    people:  { name: 'People',     service: 'Fractional Partner', why: 'Your weakest area is People. We would start with Fractional Partner: one day a week of hands-on help so new business keeps moving without relying on the owner.' },
+    process: { name: 'Process',    service: 'Pipeline and Workflow Build', why: 'Your weakest area is Process. We would start with Pipeline and Workflow Build: one CRM with clear stages, a follow-up routine and the few numbers worth tracking.' },
+    ai:      { name: 'AI & tools', service: 'Pipeline and Workflow Build', why: 'Your weakest area is AI and tools. We would start with Pipeline and Workflow Build: set up research, list building, drafting and reporting with tools, with a person checking everything.' }
   };
   var Q = [
     null,
@@ -352,17 +352,17 @@ select,input[type=text],input[type=email]{font:500 16px/1.4 'Inter',system-ui,sa
     { area: 'market',  text: 'How do your website and outreach describe who you are for?', next: 'Rewrite your homepage headline to say who you are for and the problem you solve, in under 15 words.' },
     { area: 'people',  text: 'Who works on new business each week?', next: 'Block a fixed weekly slot for new business and give one person clear ownership of it, even part-time.' },
     { area: 'people',  text: 'Where do most new deals come from?', next: 'List where your last ten deals came from. If most trace back to one or two people, start one channel that does not.' },
-    { area: 'people',  text: 'Do you know when you would add sales headcount?', next: 'Agree the signal for adding sales headcount, for example a proven message and a steady number of qualified demos each month.' },
+    { area: 'people',  text: 'Do you know when you would add sales headcount?', next: 'Agree the signal for adding sales headcount, for example a proven message and a steady number of enquiries or meetings each month.' },
     { area: 'process', text: 'Where do your leads and deals live?', next: 'Move every open lead and deal into one CRM, with four or five stages that everyone uses the same way.' },
     { area: 'process', text: 'How fast do new leads get a personal reply?', next: 'Set a rule and a reminder: every new lead gets a personal reply within one working day.' },
-    { area: 'process', text: 'How well do you know your sales numbers?', next: 'Track three numbers for one month: conversations started, demos booked and deals won.' },
+    { area: 'process', text: 'How well do you know your sales numbers?', next: 'Track three numbers for one month: conversations started, meetings or bookings made, and sales won.' },
     { area: 'ai',      text: 'How do you research accounts and build lists?', next: 'Use AI to research ten target accounts this week, then check the output yourself before you use it.' },
     { area: 'ai',      text: 'How do you write outreach messages?', next: 'Write two versions of your next outreach message, send each to a small group, and keep the one that gets more replies.' },
     { area: 'ai',      text: 'How do you get your weekly pipeline report?', next: 'Set up a saved weekly pipeline view in your CRM so nobody has to build the report by hand.' }
   ];
   var BANDS = [
-    { max: 40,  title: 'Sales runs on the leadership team’s time', text: 'Deals are happening, but they depend on a few people’s hours and networks. The quickest gains usually come from naming your buyer clearly and putting a simple routine around follow-up.' },
-    { max: 70,  title: 'The foundations are there, the engine isn’t', text: 'You have some of the pieces in place. The next step is joining them into one repeatable way to find, reach and qualify buyers.' },
+    { max: 40,  title: 'Sales runs on the owner’s time', text: 'Deals are happening, but they depend on a few people’s hours and networks. The quickest gains usually come from naming your customer clearly and putting a simple routine around follow-up.' },
+    { max: 70,  title: 'The foundations are there, the engine isn’t', text: 'You have some of the pieces in place. The next step is joining them into one repeatable way to find, reach and win customers.' },
     { max: 100, title: 'Ready to scale outreach', text: 'The basics are working. The work now is testing new segments and channels, and adding capacity without losing quality.' }
   ];
 

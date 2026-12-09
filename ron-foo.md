@@ -2,14 +2,14 @@
 title: Ron Foo | Connected Commons
 url: https://www.connectedcommons.co/ron-foo
 description: Ron Foo is a Singapore-based go-to-market and business development consultant who leads Connected Commons, with 20+ years across banking, real estate, logistics, software and outsourcing.
-updated: 2026-11-30
+updated: 2026-12-09
 ---
 
 # Ron Foo
 
 *Go-to-market and business development · Connected Commons · Singapore*
 
-Ron Foo is a Singapore-based go-to-market and business development consultant who leads Connected Commons. He works with B2B software and tech companies that have a working product and need a repeatable way to find, reach and qualify buyers.
+Ron Foo is a Singapore-based go-to-market and business development consultant who leads Connected Commons. He works with small and growing businesses, B2B or B2C, that already sell something and need a repeatable way to find, reach and win customers.
 
 - **Based in:** Singapore
 - **Experience:** 20+ years in business development and operations
@@ -36,12 +36,12 @@ Advising property buyers and sellers, where trust and follow-through decide the 
 
 How businesses move physical goods across Southeast Asian borders, and what slows them down.
 
-## What I work on now: go-to-market and business development for B2B tech
+## What I work on now: go-to-market and business development for growing businesses
 
-Through Connected Commons, I help B2B tech companies in Singapore and Southeast Asia turn a working product into a predictable pipeline. Backed by a network of specialist partners, I combine AI-accelerated research and drafting with senior commercial judgment—ensuring every message is human-reviewed before it goes out.
+Through Connected Commons, I help growing businesses in Singapore and Southeast Asia, B2B or B2C, turn a business that already sells into one with a predictable pipeline. Backed by a network of specialist partners, I combine AI-accelerated research and drafting with senior commercial judgment—ensuring every message is human-reviewed before it goes out.
 
 - **GTM Strategy:** Who to sell to, what to say and which channels to use, in a written plan.
-- **Pipeline Build:** Target-account lists, LinkedIn and email outreach, CRM setup and qualification.
+- **Pipeline and Workflow Build:** Target lists, outreach and CRM to bring customers in, and workflows that get your operations ready for them.
 - **Fractional Partner:** One day a week inside your business, on go-to-market, pipeline or operations.
 
 ## Before we work together

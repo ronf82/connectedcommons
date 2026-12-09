@@ -75,9 +75,10 @@ For comparison, hiring a business development manager for 6 months costs about S
 
 | | Hire full-time | Send staff on courses | Fractional Partner |
 | --- | --- | --- | --- |
-| Cost | About S$5,300–10,000+ a month in salary, plus CPF and a recruiter fee | S$600–2,200 per person, often much less after SkillsFuture subsidies | A S$4,500 monthly investment, nothing extra |
+| Cost | About S$4,000–10,000+ a month in salary, plus CPF and a recruiter fee | S$600–2,200 per person, often much less after SkillsFuture subsidies | A S$4,500 monthly investment, nothing extra |
 | Who does the work | The new hire | Your staff, on top of their day jobs | Ron, working with your team |
-| Experience | Depends on who your budget can hire | General skills, not built around your business | 20+ years in business development and operations across Southeast Asia |
+| Who you get | Whoever your budget can attract | General lessons, not built around your business | 20+ years in business development and operations across Southeast Asia |
+| What it covers | Usually one job: sales, marketing or operations | One topic per course | Go-to-market, sales pipeline and operations, whichever needs it most that month |
 | Time to start | 2–4 months to hire, then ramp-up | The next course date | Within the first month |
 | Time given | 5 days a week | 1–2 days of class | 1 day a week, plus AI-assisted work in between |
 | What stays with you | Much of the know-how leaves when they do | Skills and course notes | Plans, lists, CRM set-up and workflows |

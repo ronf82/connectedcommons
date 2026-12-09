@@ -2,7 +2,7 @@
 title: FAQ | Connected Commons
 url: https://www.connectedcommons.co/faq
 description: Plain answers about Connected Commons' go-to-market and business development services, who they suit, how the work runs and how it is priced.
-updated: 2026-11-30
+updated: 2026-12-09
 ---
 
 # Questions, answered plainly.
@@ -13,7 +13,7 @@ What Connected Commons does, who it suits, how the work runs and how it is price
 
 ### What does Connected Commons do?
 
-Connected Commons is a boutique go-to-market (GTM) and business development consultancy based in Singapore. We help B2B software and tech companies that already have a working product find, reach and qualify the right buyers, through three services: GTM Strategy, Pipeline Build and Fractional Partner. We are supported by a network of specialist partners.
+Connected Commons is a boutique go-to-market (GTM) and business development consultancy based in Singapore. We help small and growing businesses, B2B or B2C, that already sell something find, reach and win the right customers, through three services: GTM Strategy, Pipeline and Workflow Build, and Fractional Partner. We are supported by a network of specialist partners.
 
 ### Who is behind Connected Commons?
 
@@ -21,11 +21,11 @@ Connected Commons is led by Ron Foo, based in Singapore. Ron has more than 20 ye
 
 ### Who do you work with?
 
-B2B software and tech companies with a working product and some paying customers, where sales still depends on the leadership team's time and networks. Most are based in, or selling into, Singapore and Southeast Asia, and want a plan plus hands-on help rather than only a report.
+Small and growing businesses, B2B or B2C, that already have paying customers, where new business still depends on the owner's time and network. Most are based in, or selling into, Singapore and Southeast Asia, and are ready to invest in hands-on help, starting with a S$500 diagnostic.
 
 ### Who are you not a good fit for?
 
-Consumer (B2C) businesses, ideas that do not yet have a working product, anyone looking for guaranteed lead numbers or pay-per-lead deals, and companies that want a large outsourced sales floor.
+Anyone looking for free advice or equity-only deals, ideas with nothing to sell yet, anyone looking for guaranteed lead numbers or pay-per-lead deals, and companies that want a large outsourced sales floor.
 
 ### Do you only work with companies in Singapore?
 
@@ -35,11 +35,11 @@ No. We work with companies based in Singapore and with companies elsewhere that 
 
 ### What is included in GTM Strategy?
 
-GTM Strategy decides who to sell to and what to say before you spend more on sales and marketing. It covers your ideal customer profile and buyer roles, positioning and core messaging, channel priorities and a written GTM plan. It usually takes 3 to 6 weeks.
+GTM Strategy decides who to sell to and what to say before you spend more on sales and marketing. It covers your ideal customer profile and who decides to buy, positioning and core messaging, channel priorities and a written GTM plan. It usually takes 3 to 6 weeks.
 
-### What is included in Pipeline Build?
+### What is included in Pipeline and Workflow Build?
 
-Pipeline Build turns the plan into a working pipeline and runs the first campaigns with you. It covers named target-account and contact lists, outreach sequences for LinkedIn and email, CRM setup and qualification criteria. It usually takes 6 to 12 weeks.
+Two kinds of build that often run together. Pipeline is lead generation: named target lists, outreach by email, LinkedIn, WhatsApp or social, CRM set-up and follow-up. It usually takes 6 to 12 weeks and is part of the first three months of Fractional Partner. Workflows are operational readiness: tools that handle enquiries, bookings, invoices, reports or an AI assistant, built in the apps you already use. Each takes 2 to 3 weeks and is S$3,000 to S$6,000.
 
 ### What is Fractional Partner?
 
@@ -57,7 +57,7 @@ Yes. The three services build on each other (plan, build, run), but you can star
 
 ### How do you use AI in the work?
 
-AI carries the volume: market and account research, list building, first drafts of outreach and pipeline reporting. People make the judgement calls on positioning, buyer conversations and partner introductions, and a person reviews everything before it goes out.
+AI carries the volume: market and account research, list building, first drafts of outreach and pipeline reporting. People make the judgement calls on positioning, customer conversations and partner introductions, and a person reviews everything before it goes out.
 
 ### What happens on the first call?
 
@@ -65,7 +65,7 @@ It is a short call at no cost. We talk through your product, your current custom
 
 ### How long does an engagement take?
 
-GTM Strategy usually takes 3 to 6 weeks and Pipeline Build usually takes 6 to 12 weeks. Fractional Partner is monthly, with a 3-month minimum. The exact length depends on your market and team, and is agreed before we start.
+GTM Strategy usually takes 3 to 6 weeks, a pipeline build 6 to 12 weeks and each workflow 2 to 3 weeks. Fractional Partner is monthly, with a 3-month minimum. The exact length depends on your market and team, and is agreed before we start.
 
 ### Is there a way to check our readiness before talking?
 

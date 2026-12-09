@@ -1,15 +1,15 @@
 ---
 title: GTM Readiness Scorecard | Connected Commons
 url: https://www.connectedcommons.co/scorecard
-description: Free 12-question go-to-market readiness check for B2B tech companies. Score out of 100, weakest area, top 3 gaps and a next step for each.
-updated: 2026-11-30
+description: Free 12-question go-to-market readiness check for small and growing businesses. Score out of 100, weakest area, top 3 gaps and a next step for each.
+updated: 2026-12-09
 ---
 
 # How ready is your pipeline to grow?
 
 *GTM Readiness Scorecard · Free · About 3 minutes*
 
-How effective is your go-to-market strategy? Answer 12 quick questions about how your business identifies, reaches and qualifies potential buyers. Get your score instantly, uncover your top three gaps, and receive practical recommendations on what to do next.
+How effective is your go-to-market strategy? Answer 12 quick questions about how your business identifies, reaches and wins potential customers. Get your score instantly, uncover your top three gaps, and receive practical recommendations on what to do next.
 
 No sign-up required. Take it at [connectedcommons.co/scorecard](https://www.connectedcommons.co/scorecard).
 
@@ -21,13 +21,13 @@ Each question has four answers, scored 0, 1, 2 and 3 in the order listed. The to
 
 ## 01 Market
 
-Who you sell to and what you say to them. Without a clear buyer, outreach stays broad and nobody feels it was written for them.
+Who you sell to and what you say to them. Without a clear customer, outreach stays broad and nobody feels it was written for them.
 
 **1. How clearly can you describe your ideal customer?**
 - 0: We sell to anyone who will buy
 - 1: We have a rough idea
-- 2: We know the industry and size, not who signs
-- 3: Industry, size and the person who signs off
+- 2: We know the type of customer, not who decides
+- 3: The type of customer and who decides to buy
 
 Next step: Write a one-paragraph profile of your three best customers: industry, size, what triggered the purchase and who signed. That is your first ideal customer profile.
 
@@ -40,7 +40,7 @@ Next step: Write a one-paragraph profile of your three best customers: industry,
 Next step: Call five recent customers and ask what was going wrong just before they bought. Use their exact words in your messaging.
 
 **3. How do your website and outreach describe who you are for?**
-- 0: They describe what the product does
+- 0: They describe what we sell
 - 1: Broadly: it could be anyone
 - 2: Clear on the website, not in outreach
 - 3: Clear everywhere, in one sentence
@@ -49,10 +49,10 @@ Next step: Rewrite your homepage headline to say who you are for and the problem
 
 ## 02 People
 
-Who owns new business and how much time they have for it. When sales sits with the leadership team, the pipeline goes quiet whenever they get busy.
+Who owns new business and how much time they have for it. When new business sits with the owner, the pipeline goes quiet whenever they get busy.
 
 **4. Who works on new business each week?**
-- 0: Only the leadership team, when they have time
+- 0: Only the owner or founders, when they have time
 - 1: Someone helps now and then
 - 2: Someone part-time, with no set hours
 - 3: A clear owner with set hours every week
@@ -71,9 +71,9 @@ Next step: List where your last ten deals came from. If most trace back to one o
 - 0: We have not thought about it
 - 1: When it feels too busy
 - 2: We have a rough idea
-- 3: We have agreed the signals, such as demos per month
+- 3: We have agreed the signals, such as enquiries or meetings per month
 
-Next step: Agree the signal for adding sales headcount, for example a proven message and a steady number of qualified demos each month.
+Next step: Agree the signal for adding sales headcount, for example a proven message and a steady number of enquiries or meetings each month.
 
 ## 03 Process
 
@@ -101,7 +101,7 @@ Next step: Set a rule and a reminder: every new lead gets a personal reply withi
 - 2: We track some of them
 - 3: We know the conversion rate at each stage
 
-Next step: Track three numbers for one month: conversations started, demos booked and deals won.
+Next step: Track three numbers for one month: conversations started, meetings or bookings made, and sales won.
 
 ## 04 AI & tools
 
@@ -133,16 +133,16 @@ Next step: Set up a saved weekly pipeline view in your CRM so nobody has to buil
 
 ## Score bands
 
-- **0 to 40: Sales runs on the leadership team's time.** Deals are happening, but they depend on a few people's hours and networks. The quickest gains usually come from naming your buyer clearly and putting a simple routine around follow-up.
-- **41 to 70: The foundations are there, the engine isn't.** You have some of the pieces in place. The next step is joining them into one repeatable way to find, reach and qualify buyers.
+- **0 to 40: Sales runs on the owner's time.** Deals are happening, but they depend on a few people's hours and networks. The quickest gains usually come from naming your customer clearly and putting a simple routine around follow-up.
+- **41 to 70: The foundations are there, the engine isn't.** You have some of the pieces in place. The next step is joining them into one repeatable way to find, reach and win customers.
 - **71 to 100: Ready to scale outreach.** The basics are working. The work now is testing new segments and channels, and adding capacity without losing quality.
 
 ## Where we would start, by weakest area
 
-- **Market:** We would start with GTM Strategy: define your ideal customer and buyer roles, sharpen the message, and pick the channels worth testing first.
-- **People:** We would start with Fractional Partner: one day a week of hands-on help so new business keeps moving without relying on the leadership team.
-- **Process:** We would start with Pipeline Build: one CRM with clear stages, a follow-up routine and the few numbers worth tracking.
-- **AI & tools:** We would start with Pipeline Build: set up research, list building, drafting and reporting with tools, with a person checking everything.
+- **Market:** We would start with GTM Strategy: define your ideal customer and who decides to buy, sharpen the message, and pick the channels worth testing first.
+- **People:** We would start with Fractional Partner: one day a week of hands-on help so new business keeps moving without relying on the owner.
+- **Process:** We would start with Pipeline and Workflow Build: one CRM with clear stages, a follow-up routine and the few numbers worth tracking.
+- **AI & tools:** We would start with Pipeline and Workflow Build: set up research, list building, drafting and reporting with tools, with a person checking everything.
 
 ## Next step
 

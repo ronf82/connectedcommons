@@ -1,60 +1,60 @@
 ---
-title: Connected Commons | Go-to-Market & Business Development for B2B Tech
+title: Connected Commons | Go-to-Market & Business Development for Growing Businesses
 url: https://www.connectedcommons.co/
-description: Go-to-market and business development advisory for B2B software and tech companies in Singapore and Southeast Asia. GTM strategy, pipeline build and a monthly Fractional Partner.
-updated: 2026-11-30
+description: Go-to-market, business development and operations help for small and growing businesses in Singapore and Southeast Asia, B2B or B2C. GTM plans, pipeline and workflow builds, and a monthly Fractional Partner, with published prices.
+updated: 2026-12-09
 ---
 
-# From launch to qualified demos, without building a sales team first.
+# Your next customers, without building a sales team first.
 
 *Go-to-market & business development · Singapore*
 
-We help B2B companies in Singapore and Southeast Asia get their next customers, with a go-to-market plan, demos and pipeline.
+We help small and growing businesses in Singapore and Southeast Asia, B2B or B2C, win their next customers with a go-to-market plan, a working pipeline and the operations to keep up.
 
-Connected Commons is a boutique go-to-market and business development consultancy based in Singapore, supported by a network of specialist partners. We offer GTM strategy, pipeline build and a monthly Fractional Partner, with published prices.
+Connected Commons is a boutique go-to-market and business development consultancy based in Singapore, supported by a network of specialist partners. We offer GTM plans, pipeline and workflow builds, and a monthly Fractional Partner, with published prices.
 
 - **Your time belongs on growth, not administration.** We build and run the pipeline work with you, so outreach keeps moving while your time goes into customers and the business.
-- **Stop selling to everyone. Start with the right buyers.** We work out who buys, why they buy and how to reach them, so every message goes where it counts.
+- **Stop selling to everyone. Start with the right customers.** We work out who buys, why they buy and how to reach them, so every message goes where it counts.
 
 **Get in touch:** [Chat on WhatsApp](https://wa.me/6580349668) · [Book a call](https://calendar.app.google/2oHBsRx1rrcdJVNP6) · [hello@connectedcommons.co](mailto:hello@connectedcommons.co)
 
-Clear prices, no GST. [See pricing and estimate your investment](https://www.connectedcommons.co/pricing).
+Start with a S$500 diagnostic. Clear prices, no GST. [See pricing and estimate your investment](https://www.connectedcommons.co/pricing).
 
 Not ready to talk? [Take the 3-minute GTM scorecard](https://www.connectedcommons.co/scorecard).
 
-## The product is built. The pipeline isn't.
+## The business works. The pipeline doesn't.
 
-1. **Sales still sits with the leadership team.** Deals depend on a few people's networks and spare hours. When they get busy with product or fundraising, the pipeline goes quiet.
-2. **No clear buyer to aim at.** The product could serve many industries, so the messaging stays broad and no buyer feels it was written for them.
-3. **A sales team is a big commitment.** Adding salespeople before the message and target market are proven is expensive, slow to set up and hard to undo.
+1. **New business still depends on the owner.** Sales come from the owner's network and spare hours. When the day fills up with running the business, new customers stop coming in.
+2. **No clear customer to aim at.** What you sell could suit many people, so the message stays broad and no customer feels it was written for them.
+3. **A sales team is a big commitment.** Hiring salespeople or marketers before the message and target market are proven is expensive, slow to set up and hard to undo.
 
 ## Three ways we work with you
 
-Three stages that build on each other: plan, build, run. Each is scoped on a call around your market and team. Start at any stage, or combine them.
+Three stages that build on each other: plan, build, run. Start at any stage, or combine them. Prices are published, and every project gets a fixed quote after the diagnostic.
 
 ### Stage 1 · Plan: GTM Strategy
 
-*If this sounds familiar: "No clear buyer to aim at"*
+*If this sounds familiar: "No clear customer to aim at"*
 
 Decide who to sell to and what to say, before spending on sales and marketing.
 
-- Ideal customer profile and buyer roles
+- Ideal customer profile and who decides to buy
 - Positioning and core messaging
 - Channel priorities and a written GTM plan
 
 Typical length: usually 3 to 6 weeks.
 
-### Stage 2 · Build: Pipeline Build
+### Stage 2 · Build: Pipeline and Workflow Build
 
-*If this sounds familiar: "Sales still sits with the leadership team"*
+*If this sounds familiar: "New business still depends on the owner"*
 
-Turn the plan into a working pipeline, and run the first campaigns with you.
+Two kinds of build, often run together: one brings customers in, the other gets your business ready to serve them.
 
-- Named target-account and contact lists
-- Outreach sequences for LinkedIn and email
-- CRM setup and qualification criteria
+**Pipeline (lead generation):** named target lists and contacts; outreach by email, LinkedIn, WhatsApp or social; CRM set-up and a follow-up routine. Part of the first three months of Fractional Partner.
 
-Typical length: usually 6 to 12 weeks.
+**Workflows (operational readiness):** enquiries to bookings, invoices into your accounts, weekly reports, an AI assistant for your team. S$3,000 to S$6,000 per workflow.
+
+Typical length: pipeline 6 to 12 weeks; workflows 2 to 3 weeks each.
 
 ### Stage 3 · Run: Fractional Partner
 
@@ -64,56 +64,56 @@ One day a week inside your business, on go-to-market, pipeline or operations, fo
 
 - Ongoing outreach and follow-up
 - Partner and channel conversations
-- Pipeline reviews and reporting to leadership
+- Pipeline reviews and reporting
 
 Typical length: monthly, ongoing.
 
 ## People, process and AI, built around your pipeline
 
-- **People (the top):** Judgement: positioning calls, buyer conversations and partner introductions, led by Ron with our network of specialist partners.
+- **People (the top):** Judgement: positioning calls, customer conversations and partner introductions, led by Ron with our network of specialist partners.
 - **Process (the middle):** A GTM playbook: ideal customer profile, messaging, outreach sequences, CRM stages and clear ownership, so your team and the tools work from the same plan.
 - **AI (the foundation):** Carries the volume: market and account research, list building, first drafts of outreach and pipeline reporting. A person reviews everything before it goes out.
-- **The shadow (your problem):** A quiet pipeline is usually a symptom. We find the root cause, whether it is the buyer, the message or the follow-up, and fix that first.
+- **The shadow (your problem):** A quiet pipeline is usually a symptom. We find the root cause, whether it is the customer, the message or the follow-up, and fix that first.
 
 How an engagement runs:
 
-1. **Diagnose.** Review your product, customers and sales data to find where the pipeline is stuck.
+1. **Diagnose.** Review your business, customers and sales data to find where the pipeline is stuck.
 2. **Build.** Put the plan, lists, messaging and tools in place, and test them small first.
 3. **Run and adjust.** Run outreach with your team, review weekly, then hand over or stay on as fractional support.
 
-## A working product and a quiet pipeline
+## A good business and a quiet pipeline
 
 *Illustrative scenario · not a client case study*
 
-**The situation:** A Singapore B2B software company has a dozen paying customers, all from the leadership team's own networks. After a new funding round, the board wants to know where the next fifty will come from.
+**The situation:** A Singapore business has a dozen loyal customers, almost all from the owner's own network. The owner is ready to grow, and wants to know where the next fifty will come from.
 
-1. **Diagnose.** Interview existing customers to find the problem they have in common and the role that signs off on the purchase.
-2. **Build.** Narrow the focus to two industries, rewrite the messaging around that problem, and build a list of named target accounts.
-3. **Run.** Run LinkedIn and email outreach, qualify the replies, and book demos for the leadership team with the buyers who fit.
+1. **Diagnose.** Talk to existing customers to find the problem they have in common and who makes the decision to buy.
+2. **Build.** Narrow the focus to two customer groups, rewrite the message around that problem, and build a list of named targets.
+3. **Run.** Run outreach with the owner, follow up every reply, and book meetings with the customers who fit.
 
-**What the team would have at the end:** A tested way to find and qualify buyers, messaging that has been tried in market, and a clear view of which segment to back before adding sales headcount.
+**What the team would have at the end:** A tested way to find and win customers, a message that has been tried in market, and a clear view of which customer group to back before hiring.
 
 ## Who this is for, and who it isn't
 
 ### You are likely a good fit if you are
 
-- B2B software and tech companies with a working product and some paying customers
-- Teams where sales still depends on the leadership team's time and networks
-- Companies based in, or selling into, Singapore and Southeast Asia
-- Leaders who want a plan and hands-on help, not only a report
+- Businesses, B2B or B2C, that already have paying customers
+- Owners whose new business still depends on their own time and network
+- Based in, or selling into, Singapore and Southeast Asia
+- Ready to invest in hands-on help, starting with a S$500 diagnostic
 
 ### We are probably not right for
 
-- Consumer (B2C) businesses
-- Ideas that are still before a working product
+- Anyone looking for free advice or equity-only deals
+- Ideas with nothing to sell yet
 - Anyone looking for guaranteed lead numbers or pay-per-lead deals
 - Companies that want a large outsourced sales floor
 
 ## Who we are
 
-Connected Commons is a boutique go-to-market and business development consultancy based in Singapore, supported by a network of specialist partners. We work with B2B software and tech companies that have a product in market and need a repeatable way to find, reach and qualify buyers.
+Connected Commons is a boutique go-to-market and business development consultancy based in Singapore, supported by a network of specialist partners. We work with small and growing businesses, B2B or B2C, that already sell something and need a repeatable way to find, reach and win customers.
 
-I'm Ron Foo. I have spent more than 20 years in business development and operations across banking, real estate, logistics, software and outsourcing in Southeast Asia. I set up Connected Commons to give B2B tech teams that experience, applied to their own pipeline, without the cost of a full sales team.
+I'm Ron Foo. I have spent more than 20 years in business development and operations across banking, real estate, logistics, software and outsourcing in Southeast Asia. I set up Connected Commons to give growing businesses that experience, applied to their own pipeline and operations, without the cost of a full sales team.
 
 - **Experience:** 20+ years in business development and operations
 - **Sectors:** Banking, real estate, logistics, software, outsourcing
@@ -126,7 +126,7 @@ I'm Ron Foo. I have spent more than 20 years in business development and operati
 Tell us where sales is stuck. On a short call we will work out together whether an engagement makes sense, and what it would cover.
 
 - **[GTM Readiness Scorecard](https://www.connectedcommons.co/scorecard)** (free, start here): Not ready to talk yet? Answer 12 quick questions and see your score, your weakest area and your top 3 gaps, with a next step for each. 12 questions, about 3 minutes, instant results.
-- **[Chat on WhatsApp](https://wa.me/6580349668):** The quickest way to reach Ron. Send a line about your product and where you sell.
+- **[Chat on WhatsApp](https://wa.me/6580349668):** The quickest way to reach Ron. Send a line about your business and your customers.
 - **[Book a call](https://calendar.app.google/2oHBsRx1rrcdJVNP6):** Pick a time that suits you from the calendar.
 - **Email:** [hello@connectedcommons.co](mailto:hello@connectedcommons.co)
 
