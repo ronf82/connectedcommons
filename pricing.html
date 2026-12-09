@@ -163,11 +163,14 @@ footer a{color:var(--alabaster)}
 }
 
 /* billing rules */
-.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:32px}
-.rule{background:var(--ink);border:1px solid #3A3F3B;border-radius:20px;padding:22px}
-.rule .k{font-size:12px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--sage)}
-.rule p{margin:8px 0 0;font-size:15px;line-height:1.6;color:var(--alabaster)}
-.rule p b{color:#F5CB5C}
+.checks{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;max-width:960px}
+@media (max-width:760px){.checks{grid-template-columns:minmax(0,1fr)}}
+.checks li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:16px;align-items:start;padding:20px 0;border-bottom:1px solid #46494C}
+.checks .box{width:34px;height:34px;border-radius:9px;border:2px solid #A5C8AC;background:rgba(165,200,172,0.16);display:flex;align-items:center;justify-content:center;box-shadow:2px 3px 0 rgba(0,0,0,0.25)}
+.checks .box svg{width:20px;height:20px;stroke:#A5C8AC;stroke-width:3.2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.checks h3{font-size:17px;letter-spacing:-0.01em;color:#E8EDDF}
+.checks p{margin:6px 0 0;font-size:15px;line-height:1.6;color:var(--mist)}
+.checks p b{color:var(--sage-light)}
 
 /* calculator */
 .calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;margin-top:32px;align-items:start}
@@ -348,13 +351,14 @@ details[open] summary::after{content:"\2013"}
   <div class="wrap">
     <p class="eyebrow">How billing works</p>
     <h2 style="margin-top:12px">No surprises on the invoice</h2>
-    <div class="rules">
-      <div class="rule"><span class="k">Projects</span><p>Billed in three parts: <b>40%</b> when we start, <b>30%</b> at the midpoint review, <b>30%</b> at handover.</p></div>
-      <div class="rule"><span class="k">Monthly</span><p>Fractional Partner and Maintenance are billed <b>at the start of each month</b>. Fractional Partner has a 3-month minimum, then runs month to month.</p></div>
-      <div class="rule"><span class="k">Diagnostic credit</span><p>Go ahead within 30 days and the <b>S$500 comes off your first invoice</b>.</p></div>
-      <div class="rule"><span class="k">Tools you use</span><p>Software and AI usage (for example Make, Zapier or WhatsApp messaging) is <b>paid by you directly, at cost</b>. Usually S$30–150 a month.</p></div>
-      <div class="rule"><span class="k">GST</span><p>Connected Commons is not GST-registered, so <b>no GST is charged</b>. The price you see is the price you pay.</p></div>
-    </div>
+    <ul class="checks">
+      <li><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>Projects are billed in three parts</h3><p><b>40%</b> when we start, <b>30%</b> at the midpoint review, <b>30%</b> at handover.</p></div></li>
+      <li><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>Monthly plans are billed in advance</h3><p>Fractional Partner and Maintenance are billed <b>at the start of each month</b>. Fractional Partner has a 3-month minimum, then runs month to month.</p></div></li>
+      <li><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>Your diagnostic fee comes back</h3><p>Go ahead within 30 days and the <b>S$500 comes off your first invoice</b>.</p></div></li>
+      <li><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>You pay for tools at cost</h3><p>Software and AI usage (for example Make, Zapier or WhatsApp messaging) is <b>paid by you directly</b>, with no mark-up. Usually S$30–150 a month.</p></div></li>
+      <li><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>No GST</h3><p>Connected Commons is not GST-registered, so <b>no GST is charged</b>. The price you see is the price you pay.</p></div></li>
+      <li><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>A fixed quote before any work starts</h3><p>Project prices are ranges until the diagnostic. After it, <b>the quote is the price you pay</b>.</p></div></li>
+    </ul>
   </div>
 </section>
 
