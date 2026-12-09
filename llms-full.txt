@@ -251,7 +251,7 @@ Keeps workflows Connected Commons built running: monitoring, fixing breakages, a
 
 ## Worked examples (6 months)
 
-**A. One Standard workflow plus maintenance:** diagnostic S$500; first invoice S$1,020–1,420 (40% of the build minus the S$500 credit); midpoint and handover S$1,140–1,440 each; maintenance S$350 a month for months 2 to 6. Total over 6 months: S$5,550–6,550.
+**A. One workflow plus maintenance** (receipts and invoices into Xero, typical price about S$4,300): diagnostic S$500; first invoice about S$1,220 (40% of the build minus the S$500 credit); midpoint and handover about S$1,290 each; maintenance S$350 a month for months 2 to 6. Total over 6 months: about S$6,050. Workflow prices vary with complexity (S$3,000–6,000), so this is an illustration.
 
 **B. Fractional Partner for 6 months:** diagnostic S$500; first invoice S$4,000 (S$4,500 minus the S$500 credit); then S$4,500 a month. Total over 6 months: S$27,000.
 

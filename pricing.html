@@ -182,8 +182,23 @@ footer a{color:var(--alabaster)}
 .field{display:flex;flex-direction:column;gap:6px;margin-top:20px;font-size:14px;font-weight:700;color:var(--dark)}
 .field .help{font-weight:500;color:var(--slate);line-height:1.5}
 select{font:500 16px/1.4 'Inter',system-ui,sans-serif;padding:11px 14px;border-radius:12px;border:1.5px solid #D5D8DA;background:#fff;color:var(--dark);width:100%}
-.build-rows{display:flex;flex-direction:column;gap:8px;margin-top:8px}
-.build-rows label{display:grid;grid-template-columns:90px minmax(0,1fr);align-items:center;gap:10px;font-weight:600;color:var(--slate)}
+fieldset.wf{border:0;padding:0;min-width:0}
+fieldset.wf legend{padding:0;font-size:14px;font-weight:700;color:var(--dark)}
+.wf-list{display:flex;flex-direction:column;gap:8px;margin-top:6px}
+.wf-item{position:relative;display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 14px;border:1.5px solid #D5D8DA;border-radius:12px;background:#fff;cursor:pointer;font-weight:600;color:var(--slate);transition:border-color .15s,background-color .15s}
+.wf-item:hover{border-color:var(--cyan)}
+.wf-item input{position:absolute;opacity:0;width:1px;height:1px}
+.wf-item .cb{width:24px;height:24px;border-radius:7px;border:2px solid #B8BDC2;display:flex;align-items:center;justify-content:center;background:#fff}
+.wf-item .cb svg{width:15px;height:15px;stroke:#fff;stroke-width:3.4;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:0}
+.wf-item input:checked ~ .cb{background:#6F8F78;border-color:#6F8F78}
+.wf-item input:checked ~ .cb svg{opacity:1}
+.wf-item:has(input:checked){border-color:#6F8F78;background:#F1F6F2}
+.wf-item input:focus-visible ~ .cb{outline:2px solid var(--cyan);outline-offset:2px}
+.wf-item .nm{font-size:15px;line-height:1.35;color:var(--dark)}
+.wf-item .nm small{display:block;font-size:13px;font-weight:500;color:var(--slate)}
+.wf-item .pr{font-size:14px;font-weight:700;color:var(--slate);white-space:nowrap;font-feature-settings:"tnum" 1}
+.wf-sum{margin-top:10px;padding:12px 14px;border-radius:12px;background:var(--paper);font-size:15px;font-weight:600;color:var(--slate)}
+.wf-sum b{color:var(--dark)}
 .fixed{display:flex;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:12px;background:var(--paper);font-size:15px;font-weight:600;color:var(--slate)}
 .fixed b{color:var(--dark)}
 .result{background:var(--ink);color:var(--alabaster);border-radius:24px;box-shadow:0 18px 40px rgba(0,0,0,0.3);padding:clamp(20px,3vw,32px)}
@@ -391,16 +406,12 @@ details[open] summary::after{content:"\2013"}
           </select>
         </label>
 
-        <label class="field" for="builds">Workflow Builds
-          <span class="help">AI-assisted workflows in the tools you already use.</span>
-          <select id="builds" name="builds">
-            <option value="0">None</option>
-            <option value="1">1 workflow</option>
-            <option value="2">2 workflows</option>
-            <option value="3">3 workflows</option>
-          </select>
-        </label>
-        <div class="build-rows" id="build-rows"></div>
+        <fieldset class="field wf">
+          <legend>Workflows you would like built</legend>
+          <span class="help">Tick any that apply. Each shows a typical price; yours is confirmed after the diagnostic.</span>
+          <div class="wf-list" id="wf-list"></div>
+          <div class="wf-sum" id="wf-sum" aria-live="polite">No workflows ticked</div>
+        </fieldset>
 
         <label class="field" for="frac">Fractional Partner (S$4,500 / month, 1 day a week)
           <span class="help">3-month minimum. Includes maintenance of any workflows we build.</span>
@@ -452,7 +463,7 @@ details[open] summary::after{content:"\2013"}
           <a class="btn btn-primary" id="wa" href="#" target="_blank" rel="noopener">Send this estimate to Ron on WhatsApp</a>
           <button type="button" class="btn btn-ghost" id="print">Save as PDF</button>
         </div>
-        <p class="note">An estimate only. Timing is a guide: workflows are built one after another. You get a fixed quote after the diagnostic. No GST charged. Software and AI usage are paid by you directly.</p>
+        <p class="note"><b style="color:#E8EDDF">This is an illustration, not a quote.</b> Workflow prices are typical figures and vary with how complex each one is; timings are a guide. You get a fixed quote after the diagnostic. No GST charged. Software and AI usage are paid by you directly.</p>
       </div>
     </div>
   </div>
@@ -524,12 +535,21 @@ details[open] summary::after{content:"\2013"}
   var PRICES = {
     diagnostic: 500,
     gtm:      { simple: [3500, 4500], standard: [4500, 5500], complex: [5500, 7000] },
-    workflow: { simple: [3000, 3800], standard: [3800, 4800], complex: [4800, 6000] },
+    // Workflow Builds: one typical price each, for illustration (cards show the full S$3,000–6,000 range)
     fractional: 4500,      // per month, 1 day a week
     maintenance: 350,      // per workflow per month; free during Fractional months
     milestones: [0.4, 0.3, 0.3]
   };
   var LEVEL = { simple: 'Simple', standard: 'Standard', complex: 'Complex' };
+  var WORKFLOWS = [
+    { id: 'whatsapp', name: 'WhatsApp enquiries to bookings',       eg: 'Replies, qualifies and books into your calendar', price: 3400 },
+    { id: 'leads',    name: 'New leads into your CRM, with follow-up', eg: 'From forms, email or LinkedIn',                 price: 3400 },
+    { id: 'reports',  name: 'Weekly reports from your tools',       eg: 'Sales, pipeline or operations numbers',           price: 3400 },
+    { id: 'receipts', name: 'Receipts and invoices into Xero or Sheets', eg: 'Read, sorted and filed automatically',       price: 4300 },
+    { id: 'assistant',name: 'Company AI assistant',                 eg: 'Answers from your SOPs, prices and FAQs',         price: 4300 },
+    { id: 'proposals',name: 'Proposal and quote drafting',          eg: 'First drafts from your templates',                price: 4300 },
+    { id: 'custom',   name: 'Something else',                       eg: 'A workflow specific to your business',            price: 5400 }
+  ];
 
   // Rough full-time hiring benchmarks (Singapore, 2026). Sources: Indeed / Payscale BD manager
   // averages (~S$5,300/month); Second Talent / Jooble AI engineer averages (~S$8,600–11,800/month).
@@ -541,13 +561,13 @@ details[open] summary::after{content:"\2013"}
   };
 
   var PRESETS = {
-    a: { gtm: 'none', builds: ['standard'], frac: 0, period: 6 },
-    b: { gtm: 'none', builds: [], frac: 6, period: 6 },
-    c: { gtm: 'standard', builds: [], frac: 3, period: 6 }
+    a: { gtm: 'none', wf: ['receipts'], frac: 0, period: 6 },
+    b: { gtm: 'none', wf: [], frac: 6, period: 6 },
+    c: { gtm: 'standard', wf: [], frac: 3, period: 6 }
   };
 
   var $ = function (id) { return document.getElementById(id); };
-  var buildLevels = [];
+
 
   function money(n) { return 'S$' + Math.round(n).toLocaleString('en-SG'); }
   function range(lo, hi) {
@@ -557,25 +577,22 @@ details[open] summary::after{content:"\2013"}
     return (neg ? '−' : '') + s;
   }
 
-  function renderBuildRows() {
-    var n = +$('builds').value, box = $('build-rows');
-    while (buildLevels.length < n) buildLevels.push('standard');
-    buildLevels.length = n;
-    box.innerHTML = '';
-    buildLevels.forEach(function (lvl, i) {
-      var l = document.createElement('label');
-      l.setAttribute('for', 'b' + i);
-      l.appendChild(document.createTextNode('Workflow ' + (i + 1)));
-      var s = document.createElement('select');
-      s.id = 'b' + i;
-      [['simple', 'Simple (S$3,000–3,800)'], ['standard', 'Standard (S$3,800–4,800)'], ['complex', 'Complex (S$4,800–6,000)']].forEach(function (o) {
-        var op = document.createElement('option'); op.value = o[0]; op.textContent = o[1];
-        if (o[0] === lvl) op.selected = true; s.appendChild(op);
-      });
-      s.addEventListener('change', function () { buildLevels[i] = s.value; clearPreset(); calc(); });
-      l.appendChild(s);
+  var TICK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  function renderWorkflows() {
+    var box = $('wf-list');
+    WORKFLOWS.forEach(function (w) {
+      var l = document.createElement('label'); l.className = 'wf-item';
+      l.innerHTML = '<input type="checkbox" name="wf" value="' + w.id + '"><span class="cb">' + TICK + '</span><span class="nm"></span><span class="pr"></span>';
+      l.querySelector('.nm').textContent = w.name;
+      var sm = document.createElement('small'); sm.textContent = w.eg; l.querySelector('.nm').appendChild(sm);
+      l.querySelector('.pr').textContent = 'about ' + money(w.price);
       box.appendChild(l);
     });
+    box.addEventListener('change', function () { clearPreset(); calc(); });
+  }
+  function picked() {
+    var ids = [].map.call(document.querySelectorAll('#wf-list input:checked'), function (i) { return i.value; });
+    return WORKFLOWS.filter(function (w) { return ids.indexOf(w.id) >= 0; });
   }
 
   function calc() {
@@ -585,7 +602,13 @@ details[open] summary::after{content:"\2013"}
     function add(month, order, when, what, lo, hi, cls) { rows.push({ month: month, order: order, when: when, what: what, lo: lo, hi: hi == null ? lo : hi, cls: cls || '' }); }
 
     var m = PRICES.milestones;
-    var anyWork = gtm !== 'none' || buildLevels.length > 0 || frac > 0;
+    var wfs = picked(), n = wfs.length;
+    var wfTotal = wfs.reduce(function (t, w) { return t + w.price; }, 0);
+    // built one after another, about 3 weeks each
+    var wfDone = n ? Math.ceil(n * 3 / 4.3) : 0, wfMid = Math.max(1, Math.ceil(wfDone / 2));
+    if (wfDone + 1 > period && n) { period = wfDone + 1 > 6 ? 12 : 6; $('period').value = String(period); }
+    var anyWork = gtm !== 'none' || n > 0 || frac > 0;
+    $('wf-sum').innerHTML = n ? n + ' workflow' + (n > 1 ? 's' : '') + ' ticked: <b>about ' + money(wfTotal) + '</b>' : 'No workflows ticked';
 
     add(0, 0, 'Before we start', 'Business diagnostic', PRICES.diagnostic);
 
@@ -595,16 +618,16 @@ details[open] summary::after{content:"\2013"}
       add(1, 3, 'Month 1, midpoint', nm + ': 30%', g[0] * m[1], g[1] * m[1]);
       add(2, 4, 'Month 2, handover', nm + ': 30%', g[0] * m[2], g[1] * m[2]);
     }
-    buildLevels.forEach(function (lvl, i) {
-      var w = PRICES.workflow[lvl], mo = i + 1, nm = 'Workflow ' + (i + 1) + ' (' + LEVEL[lvl] + ')';
-      add(mo, 1, 'Month ' + mo + ', start', nm + ': 40%', w[0] * m[0], w[1] * m[0]);
-      add(mo, 3, 'Month ' + mo + ', midpoint', nm + ': 30%', w[0] * m[1], w[1] * m[1]);
-      add(mo, 5, 'Month ' + mo + ', handover', nm + ': 30%', w[0] * m[2], w[1] * m[2]);
-    });
+    if (n) {
+      var nm = n + ' workflow' + (n > 1 ? 's' : '');
+      add(1, 1, 'Month 1, start', nm + ': 40%', wfTotal * m[0]);
+      add(wfMid, 3, 'Month ' + wfMid + ', midpoint', nm + ': 30%', wfTotal * m[1]);
+      add(wfDone, 5, 'Month ' + wfDone + ', handover', nm + ': 30%', wfTotal * m[2]);
+    }
     for (var mo = 1; mo <= period; mo++) {
       if (mo <= frac) add(mo, 0, 'Month ' + mo + ', start', 'Fractional Partner, month ' + mo, PRICES.fractional);
       // maintenance: each workflow from the month after its handover
-      var live = buildLevels.filter(function (_, i) { return mo >= i + 2; }).length;
+      var live = n && mo > wfDone ? n : 0;
       if (live > 0) {
         if (mo <= frac) add(mo, 0, 'Month ' + mo + ', start', 'Maintenance, ' + live + ' workflow' + (live > 1 ? 's' : '') + ' (included in Fractional)', 0, 0, 'free');
         else add(mo, 0, 'Month ' + mo + ', start', 'Maintenance, ' + live + ' workflow' + (live > 1 ? 's' : ''), PRICES.maintenance * live);
@@ -632,7 +655,7 @@ details[open] summary::after{content:"\2013"}
 
     $('t-first').textContent = anyWork ? range(firstLo, firstHi) : '—';
     $('t-total-k').textContent = 'Total, ' + period + ' months';
-    $('t-total').textContent = range(lo, hi);
+    $('t-total').textContent = (n ? '~' : '') + range(lo, hi);
     $('t-avg').textContent = 'About ' + range(lo / period, hi / period) + ' a month';
 
     // hiring comparison over the same period
@@ -647,11 +670,11 @@ details[open] summary::after{content:"\2013"}
     // WhatsApp message
     var parts = [];
     if (gtm !== 'none') parts.push('GTM Plan (' + LEVEL[gtm] + ')');
-    if (buildLevels.length) parts.push(buildLevels.length + ' Workflow Build' + (buildLevels.length > 1 ? 's' : '') + ' (' + buildLevels.map(function (l) { return LEVEL[l]; }).join(', ') + ')');
+    if (n) parts.push(n + ' workflow' + (n > 1 ? 's' : '') + ' (' + wfs.map(function (w) { return w.name; }).join('; ') + ')');
     if (frac) parts.push('Fractional Partner for ' + frac + ' months');
     var msg = 'Hi Ron, I used the pricing calculator. ' +
       (parts.length ? 'I am looking at: ' + parts.join(', ') + '. ' : 'I am interested in the business diagnostic. ') +
-      'Estimate over ' + period + ' months: ' + range(lo, hi) + '. Could we talk about a diagnostic?';
+      'Illustration over ' + period + ' months: about ' + range(lo, hi) + '. Could we talk about a diagnostic?';
     $('wa').href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(msg);
   }
 
@@ -660,18 +683,16 @@ details[open] summary::after{content:"\2013"}
   function applyPreset(key) {
     var p = PRESETS[key];
     $('gtm').value = p.gtm;
-    buildLevels = p.builds.slice();
-    $('builds').value = String(buildLevels.length);
+    document.querySelectorAll('#wf-list input').forEach(function (i) { i.checked = p.wf.indexOf(i.value) >= 0; });
     $('frac').value = String(p.frac);
     $('period').value = String(p.period);
-    renderBuildRows();
     clearPreset();
     document.querySelector('.preset[data-preset="' + key + '"]').setAttribute('aria-pressed', 'true');
     calc();
   }
 
   document.querySelectorAll('.preset').forEach(function (b) { b.addEventListener('click', function () { applyPreset(b.getAttribute('data-preset')); }); });
-  $('builds').addEventListener('change', function () { renderBuildRows(); clearPreset(); calc(); });
+  renderWorkflows();
   ['gtm', 'frac', 'period'].forEach(function (id) { $(id).addEventListener('change', function () { clearPreset(); calc(); }); });
   $('role').addEventListener('change', calc);
   $('print').addEventListener('click', function () {
