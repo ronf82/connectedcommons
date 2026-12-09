@@ -13,7 +13,7 @@ What Connected Commons does, who it suits, how the work runs and how it is price
 
 ### What does Connected Commons do?
 
-Connected Commons is a boutique go-to-market (GTM) and business development consultancy based in Singapore. We help B2B software and tech companies that already have a working product find, reach and qualify the right buyers, through three services: GTM Strategy, Pipeline Build and Fractional BD Support. We are supported by a network of specialist partners.
+Connected Commons is a boutique go-to-market (GTM) and business development consultancy based in Singapore. We help B2B software and tech companies that already have a working product find, reach and qualify the right buyers, through three services: GTM Strategy, Pipeline Build and Fractional Partner. We are supported by a network of specialist partners.
 
 ### Who is behind Connected Commons?
 
@@ -41,9 +41,9 @@ GTM Strategy decides who to sell to and what to say before you spend more on sal
 
 Pipeline Build turns the plan into a working pipeline and runs the first campaigns with you. It covers named target-account and contact lists, outreach sequences for LinkedIn and email, CRM setup and qualification criteria. It usually takes 6 to 12 weeks.
 
-### What is Fractional BD Support?
+### What is Fractional Partner?
 
-Fractional BD Support is part-time business development for teams that are not ready for a full-time sales lead. It covers ongoing outreach and follow-up, partner and channel conversations, and pipeline reviews and reporting to leadership. It runs monthly.
+Fractional Partner is one day a week of Ron inside your business, for teams not ready for a full-time hire. The day goes on whatever needs it most: go-to-market, pipeline (outreach, follow-up, partner conversations and reporting) or operations (workflows and AI tools). It costs S$4,500 a month, with a 3-month minimum.
 
 ### Is fractional business development a replacement for a sales team?
 
@@ -65,7 +65,7 @@ It is a short call at no cost. We talk through your product, your current custom
 
 ### How long does an engagement take?
 
-GTM Strategy usually takes 3 to 6 weeks and Pipeline Build usually takes 6 to 12 weeks. Fractional BD Support is monthly and ongoing. The exact length depends on your market and team, and is agreed before we start.
+GTM Strategy usually takes 3 to 6 weeks and Pipeline Build usually takes 6 to 12 weeks. Fractional Partner is monthly, with a 3-month minimum. The exact length depends on your market and team, and is agreed before we start.
 
 ### Is there a way to check our readiness before talking?
 
@@ -75,7 +75,7 @@ Yes. The free [GTM Readiness Scorecard](https://www.connectedcommons.co/scorecar
 
 ### How much does it cost?
 
-We do not publish a price list, because the work depends on your market, team and starting point. Each engagement is scoped on a call, and you see the scope and fee in writing before any work begins.
+Prices are published on the [pricing page](https://www.connectedcommons.co/pricing): a S$500 diagnostic, a GTM Plan at S$3,500–7,000, Workflow Builds at S$3,000–6,000 each and Fractional Partner at S$4,500 a month. Project prices depend on complexity, so the diagnostic ends with a fixed quote in writing before any work begins. No GST is charged.
 
 ### Do you guarantee leads or results?
 

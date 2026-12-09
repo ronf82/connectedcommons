@@ -7,10 +7,10 @@ Connected Commons is a brand operated by RFtechstuff (UEN 53536160B), Singapore.
 ## Key facts
 
 - Who leads it: Ron Foo (also known as Foo Chuanrong), based in Singapore. More than 20 years in business development and operations across banking, real estate, logistics, software and outsourcing in Southeast Asia. Roles have included Business Development Head in software and outsourcing, Senior Marketing Director in real estate, Assistant Vice President (AVP) in banking and finance, and Logistics Executive. Speaks English and Chinese.
-- What it does: GTM strategy, pipeline build and fractional business development (BD) support for B2B tech companies.
+- What it does: GTM strategy, pipeline build and a monthly Fractional Partner (go-to-market, pipeline or operations) for B2B tech companies and other small businesses.
 - Where: Singapore, serving companies based in or selling into Singapore and Southeast Asia.
 - How it works: people, process and AI. Ron leads the judgement calls (positioning, buyer conversations, partner introductions). A written GTM playbook sets the process. AI handles research, list building, first drafts and reporting, and a person reviews all outreach before it is sent.
-- Pricing: no public price list. Each engagement is scoped on a short call.
+- Pricing: published at https://www.connectedcommons.co/pricing. S$500 diagnostic (credited if you go ahead); GTM Plan S$3,500–7,000; Workflow Build S$3,000–6,000 each; Fractional Partner S$4,500/month (3-month minimum); Workflow Maintenance S$350/month per workflow. Projects billed 40/30/30. No GST charged.
 - Not a fit: consumer (B2C) businesses, ideas without a working product, anyone seeking guaranteed lead numbers or pay-per-lead deals, and companies wanting a large outsourced sales floor.
 - Connected Commons provides business consulting only. It does not provide legal, tax, accounting or financial advice, and it does not guarantee results.
 
@@ -18,12 +18,14 @@ Connected Commons is a brand operated by RFtechstuff (UEN 53536160B), Singapore.
 
 - GTM Strategy: ideal customer profile and buyer roles, positioning and core messaging, channel priorities and a written GTM plan. Usually 3 to 6 weeks.
 - Pipeline Build: named target-account and contact lists, outreach sequences for LinkedIn and email, CRM setup and qualification criteria. Usually 6 to 12 weeks.
-- Fractional BD Support: part-time business development, including ongoing outreach and follow-up, partner and channel conversations, and pipeline reviews and reporting to leadership. Monthly, ongoing.
+- Fractional Partner: one day a week inside the business on go-to-market, pipeline or operations, including outreach and follow-up, partner and channel conversations, workflows and reporting. S$4,500/month, 3-month minimum.
+- Workflow Build: an AI-assisted workflow built in the tools a business already uses. Usually 2 to 3 weeks.
 
 ## Pages
 
 - [Home](https://www.connectedcommons.co/): services, how we work, who it is for, and how to get in touch
 - [Ron Foo](https://www.connectedcommons.co/ron-foo): a personal note from Ron Foo ("Before we work together") and his profile, with career roles by industry
+- [Pricing](https://www.connectedcommons.co/pricing): price list, billing rules, worked examples and a fee calculator
 - [FAQ](https://www.connectedcommons.co/faq): plain answers about services, fit, pricing and how engagements run
 - [GTM Readiness Scorecard](https://www.connectedcommons.co/scorecard): free 12-question go-to-market readiness check for B2B tech companies
 
@@ -33,6 +35,7 @@ Plain-text copies of each page, with the same content as the web pages:
 
 - [Home (Markdown)](https://www.connectedcommons.co/index.md)
 - [Ron Foo (Markdown)](https://www.connectedcommons.co/ron-foo.md)
+- [Pricing (Markdown)](https://www.connectedcommons.co/pricing.md): prices, billing rules and three worked examples
 - [FAQ (Markdown)](https://www.connectedcommons.co/faq.md)
 - [GTM Readiness Scorecard (Markdown)](https://www.connectedcommons.co/scorecard.md): includes every question, answer option, the scoring and the next step for each gap, so an agent can walk a person through the scorecard
 - [Full site in one file](https://www.connectedcommons.co/llms-full.txt): all of the above in a single request
@@ -47,7 +50,7 @@ Plain-text copies of each page, with the same content as the web pages:
 
 # Full site content
 
-Below is the full text of every page on www.connectedcommons.co, so an agent can read the whole site in one request. Each page is also available on its own as Markdown: https://www.connectedcommons.co/index.md, https://www.connectedcommons.co/ron-foo.md, https://www.connectedcommons.co/faq.md, https://www.connectedcommons.co/scorecard.md.
+Below is the full text of every page on www.connectedcommons.co, so an agent can read the whole site in one request. Each page is also available on its own as Markdown: https://www.connectedcommons.co/index.md, https://www.connectedcommons.co/pricing.md, https://www.connectedcommons.co/ron-foo.md, https://www.connectedcommons.co/faq.md, https://www.connectedcommons.co/scorecard.md.
 
 
 ========================================
@@ -60,14 +63,14 @@ Source: https://www.connectedcommons.co/
 
 We help B2B companies in Singapore and Southeast Asia get their next customers, with a go-to-market plan, demos and pipeline.
 
-Connected Commons is a boutique go-to-market and business development consultancy based in Singapore, supported by a network of specialist partners. We offer GTM strategy, pipeline build and fractional BD support, each scoped on a call.
+Connected Commons is a boutique go-to-market and business development consultancy based in Singapore, supported by a network of specialist partners. We offer GTM strategy, pipeline build and a monthly Fractional Partner, with published prices.
 
 - **Your time belongs on growth, not administration.** We build and run the pipeline work with you, so outreach keeps moving while your time goes into customers and the business.
 - **Stop selling to everyone. Start with the right buyers.** We work out who buys, why they buy and how to reach them, so every message goes where it counts.
 
 **Get in touch:** [Chat on WhatsApp](https://wa.me/6580349668) · [Book a call](https://calendar.app.google/2oHBsRx1rrcdJVNP6) · [hello@connectedcommons.co](mailto:hello@connectedcommons.co)
 
-No price list. Every engagement is scoped on a short call.
+Clear prices, no GST. [See pricing and estimate your cost](https://www.connectedcommons.co/pricing).
 
 Not ready to talk? [Take the 3-minute GTM scorecard](https://www.connectedcommons.co/scorecard).
 
@@ -105,11 +108,11 @@ Turn the plan into a working pipeline, and run the first campaigns with you.
 
 Typical length: usually 6 to 12 weeks.
 
-### Stage 3 · Run: Fractional BD Support
+### Stage 3 · Run: Fractional Partner
 
 *If this sounds familiar: "A sales team is a big commitment"*
 
-Part-time business development for teams that are not ready for a full-time sales lead.
+One day a week inside your business, on go-to-market, pipeline or operations, for teams not ready for a full-time hire.
 
 - Ongoing outreach and follow-up
 - Partner and channel conversations
@@ -188,6 +191,111 @@ Connected Commons provides business consulting. We do not provide legal, tax, ac
 
 ========================================
 
+Source: https://www.connectedcommons.co/pricing
+
+# Clear prices. Pay for what you need.
+
+*Pricing · Singapore · No GST charged*
+
+Go-to-market, business development and operations help for small businesses, without hiring full-time. Start with a S$500 diagnostic, then choose a fixed-quote project, a monthly Fractional Partner, or both. Connected Commons works with a maximum of 3 clients at a time.
+
+The page has an interactive fee calculator: https://www.connectedcommons.co/pricing#calculator
+
+## Price list
+
+All prices in Singapore dollars. Connected Commons is not GST-registered, so no GST is charged.
+
+| Offer | Price | Billing |
+| --- | --- | --- |
+| Business diagnostic | S$500 | Paid upfront; credited against the first invoice if you go ahead within 30 days |
+| GTM Plan | S$3,500–7,000 | 40% at start, 30% at midpoint, 30% at handover |
+| Workflow Build | S$3,000–6,000 per build | 40% at start, 30% at midpoint, 30% at handover |
+| Fractional Partner | S$4,500 per month | Monthly in advance; 3-month minimum, then month to month |
+| Workflow Maintenance | S$350 per month per workflow | Monthly in advance; included free with Fractional Partner |
+
+### Business diagnostic: S$500
+
+A 2-hour working session and a short written report: where growth or operations is stuck, the top 3 things worth fixing, and a fixed quote for the first one.
+
+### GTM Plan: S$3,500–7,000
+
+Who to sell to, what to say and where to find them, written up as a plan your team can run. Usually 3 to 6 weeks.
+
+- Simple (one product, one market): S$3,500–4,500
+- Standard (a few segments or channels): S$4,500–5,500
+- Complex (several products or markets): S$5,500–7,000
+
+### Workflow Build: S$3,000–6,000 per build
+
+An AI-assisted workflow built inside the tools you already use, tested and handed over with simple instructions. Usually 2 to 3 weeks.
+
+- Simple (e.g. WhatsApp enquiry to booking, 2 apps): S$3,000–3,800
+- Standard (e.g. receipts to Xero, or a company AI assistant): S$3,800–4,800
+- Complex (more steps, more apps or messy data): S$4,800–6,000
+
+### Fractional Partner: S$4,500 per month
+
+One day a week of Ron inside your business, spent on whatever needs it most: go-to-market, pipeline or operations. The focus can change month to month. Building your pipeline (target lists, outreach and CRM) is part of the first three months. Between visits, AI-assisted research and drafting keep the work moving, checked by a person. Workflow Maintenance is included.
+
+### Workflow Maintenance: S$350 per month per workflow
+
+Keeps workflows Connected Commons built running: monitoring, fixing breakages, and updating prices, FAQs or documents in your AI tools. New work is quoted separately.
+
+## How billing works
+
+- **Projects:** 40% when work starts, 30% at the midpoint review, 30% at handover.
+- **Monthly services:** billed at the start of each month. Fractional Partner has a 3-month minimum, then runs month to month with one month's notice.
+- **Diagnostic credit:** go ahead within 30 days and the S$500 comes off your first invoice.
+- **Tools you use:** software and AI usage (for example Make, Zapier or WhatsApp messaging) is paid by you directly, at cost, usually S$30–150 a month.
+- **Ranges:** project prices depend on complexity. The diagnostic ends with a fixed quote, and that is the price you pay.
+
+## Worked examples (6 months)
+
+**A. One Standard workflow plus maintenance:** diagnostic S$500; first invoice S$1,020–1,420 (40% of the build minus the S$500 credit); midpoint and handover S$1,140–1,440 each; maintenance S$350 a month for months 2 to 6. Total over 6 months: S$5,550–6,550.
+
+**B. Fractional Partner for 6 months:** diagnostic S$500; first invoice S$4,000 (S$4,500 minus the S$500 credit); then S$4,500 a month. Total over 6 months: S$27,000.
+
+**C. Standard GTM Plan plus 3 months of Fractional Partner:** diagnostic S$500; first invoice S$5,800–6,200 (first Fractional month plus 40% of the plan, minus the credit); GTM midpoint S$1,350–1,650 in month 1 and handover S$1,350–1,650 in month 2; Fractional S$4,500 in months 2 and 3. Total: S$18,000–19,000.
+
+For comparison, hiring a business development manager for 6 months costs about S$49,900 (about S$5,300 a month salary, employer CPF and a recruiter fee of about 20% of a year's salary). Rough estimate.
+
+## Compare your options
+
+| | Hire full-time | Send staff on courses | Fractional Partner |
+| --- | --- | --- | --- |
+| Cost | About S$5,300–10,000+ a month in salary, plus CPF and a recruiter fee | S$600–2,200 per person, often much less after SkillsFuture subsidies | S$4,500 a month, nothing extra |
+| Who does the work | The new hire | Your staff, on top of their day jobs | Ron, working with your team |
+| Experience | Depends on who your budget can hire | General skills, not built around your business | 20+ years in business development and operations across Southeast Asia |
+| Time to start | 2–4 months to hire, then ramp-up | The next course date | Within the first month |
+| Time given | 5 days a week | 1–2 days of class | 1 day a week, plus AI-assisted work in between |
+| What stays with you | Much of the know-how leaves when they do | Skills and course notes | Plans, lists, CRM set-up and workflows |
+| Commitment | Employment contract and notice period | One-off | 3 months, then month to month |
+
+Hiring and course figures are rough market estimates for Singapore in 2026 and vary by role, provider and eligibility for subsidies.
+
+## Pricing questions
+
+### Why are project prices shown as a range?
+
+Because the work depends on how many steps, apps and people are involved. The diagnostic shows exactly what is needed, and you get a fixed quote before anything starts.
+
+### What happens after the 3-month minimum?
+
+It runs month to month. You can continue, pause, or stop with one month's notice, and everything built stays with you.
+
+### Do you guarantee leads or results?
+
+No. Connected Commons does not sell guaranteed lead numbers or pay-per-lead deals.
+
+**Get in touch:** [Chat on WhatsApp](https://wa.me/6580349668) · [Book a call](https://calendar.app.google/2oHBsRx1rrcdJVNP6) · [hello@connectedcommons.co](mailto:hello@connectedcommons.co)
+
+---
+
+Connected Commons is a brand operated by RFtechstuff (UEN 53536160B), Singapore. © 2026 Connected Commons. Connected Commons provides business consulting. We do not provide legal, tax, accounting or financial advice. Prices are estimates, not quotes.
+
+
+========================================
+
 Source: https://www.connectedcommons.co/ron-foo
 
 # Ron Foo
@@ -227,7 +335,7 @@ Through Connected Commons, I help B2B tech companies in Singapore and Southeast 
 
 - **GTM Strategy:** Who to sell to, what to say and which channels to use, in a written plan.
 - **Pipeline Build:** Target-account lists, LinkedIn and email outreach, CRM setup and qualification.
-- **Fractional BD Support:** Part-time business development for teams not ready for a full-time sales lead.
+- **Fractional Partner:** One day a week inside your business, on go-to-market, pipeline or operations.
 
 ## Before we work together
 
@@ -273,7 +381,7 @@ What Connected Commons does, who it suits, how the work runs and how it is price
 
 ### What does Connected Commons do?
 
-Connected Commons is a boutique go-to-market (GTM) and business development consultancy based in Singapore. We help B2B software and tech companies that already have a working product find, reach and qualify the right buyers, through three services: GTM Strategy, Pipeline Build and Fractional BD Support. We are supported by a network of specialist partners.
+Connected Commons is a boutique go-to-market (GTM) and business development consultancy based in Singapore. We help B2B software and tech companies that already have a working product find, reach and qualify the right buyers, through three services: GTM Strategy, Pipeline Build and Fractional Partner. We are supported by a network of specialist partners.
 
 ### Who is behind Connected Commons?
 
@@ -301,9 +409,9 @@ GTM Strategy decides who to sell to and what to say before you spend more on sal
 
 Pipeline Build turns the plan into a working pipeline and runs the first campaigns with you. It covers named target-account and contact lists, outreach sequences for LinkedIn and email, CRM setup and qualification criteria. It usually takes 6 to 12 weeks.
 
-### What is Fractional BD Support?
+### What is Fractional Partner?
 
-Fractional BD Support is part-time business development for teams that are not ready for a full-time sales lead. It covers ongoing outreach and follow-up, partner and channel conversations, and pipeline reviews and reporting to leadership. It runs monthly.
+Fractional Partner is one day a week of Ron inside your business, for teams not ready for a full-time hire. The day goes on whatever needs it most: go-to-market, pipeline (outreach, follow-up, partner conversations and reporting) or operations (workflows and AI tools). It costs S$4,500 a month, with a 3-month minimum.
 
 ### Is fractional business development a replacement for a sales team?
 
@@ -325,7 +433,7 @@ It is a short call at no cost. We talk through your product, your current custom
 
 ### How long does an engagement take?
 
-GTM Strategy usually takes 3 to 6 weeks and Pipeline Build usually takes 6 to 12 weeks. Fractional BD Support is monthly and ongoing. The exact length depends on your market and team, and is agreed before we start.
+GTM Strategy usually takes 3 to 6 weeks and Pipeline Build usually takes 6 to 12 weeks. Fractional Partner is monthly, with a 3-month minimum. The exact length depends on your market and team, and is agreed before we start.
 
 ### Is there a way to check our readiness before talking?
 
@@ -335,7 +443,7 @@ Yes. The free [GTM Readiness Scorecard](https://www.connectedcommons.co/scorecar
 
 ### How much does it cost?
 
-We do not publish a price list, because the work depends on your market, team and starting point. Each engagement is scoped on a call, and you see the scope and fee in writing before any work begins.
+Prices are published on the [pricing page](https://www.connectedcommons.co/pricing): a S$500 diagnostic, a GTM Plan at S$3,500–7,000, Workflow Builds at S$3,000–6,000 each and Fractional Partner at S$4,500 a month. Project prices depend on complexity, so the diagnostic ends with a fixed quote in writing before any work begins. No GST is charged.
 
 ### Do you guarantee leads or results?
 
@@ -501,7 +609,7 @@ Next step: Set up a saved weekly pipeline view in your CRM so nobody has to buil
 ## Where we would start, by weakest area
 
 - **Market:** We would start with GTM Strategy: define your ideal customer and buyer roles, sharpen the message, and pick the channels worth testing first.
-- **People:** We would start with Fractional BD Support: part-time business development so new business keeps moving without relying on the leadership team.
+- **People:** We would start with Fractional Partner: one day a week of hands-on help so new business keeps moving without relying on the leadership team.
 - **Process:** We would start with Pipeline Build: one CRM with clear stages, a follow-up routine and the few numbers worth tracking.
 - **AI & tools:** We would start with Pipeline Build: set up research, list building, drafting and reporting with tools, with a person checking everything.
 

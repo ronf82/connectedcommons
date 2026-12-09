@@ -140,7 +140,7 @@ Next step: Set up a saved weekly pipeline view in your CRM so nobody has to buil
 ## Where we would start, by weakest area
 
 - **Market:** We would start with GTM Strategy: define your ideal customer and buyer roles, sharpen the message, and pick the channels worth testing first.
-- **People:** We would start with Fractional BD Support: part-time business development so new business keeps moving without relying on the leadership team.
+- **People:** We would start with Fractional Partner: one day a week of hands-on help so new business keeps moving without relying on the leadership team.
 - **Process:** We would start with Pipeline Build: one CRM with clear stages, a follow-up routine and the few numbers worth tracking.
 - **AI & tools:** We would start with Pipeline Build: set up research, list building, drafting and reporting with tools, with a person checking everything.
 

@@ -33,6 +33,12 @@
       ]
     },
     {
+      "source": "/pricing.md",
+      "headers": [
+        { "key": "Link", "value": "<https://www.connectedcommons.co/pricing>; rel=\"canonical\"" }
+      ]
+    },
+    {
       "source": "/faq.md",
       "headers": [
         { "key": "Link", "value": "<https://www.connectedcommons.co/faq>; rel=\"canonical\"" }

@@ -1,7 +1,7 @@
 ---
 title: Connected Commons | Go-to-Market & Business Development for B2B Tech
 url: https://www.connectedcommons.co/
-description: Go-to-market and business development advisory for B2B software and tech companies in Singapore and Southeast Asia. GTM strategy, pipeline build and fractional BD support.
+description: Go-to-market and business development advisory for B2B software and tech companies in Singapore and Southeast Asia. GTM strategy, pipeline build and a monthly Fractional Partner.
 updated: 2026-11-30
 ---
 
@@ -11,14 +11,14 @@ updated: 2026-11-30
 
 We help B2B companies in Singapore and Southeast Asia get their next customers, with a go-to-market plan, demos and pipeline.
 
-Connected Commons is a boutique go-to-market and business development consultancy based in Singapore, supported by a network of specialist partners. We offer GTM strategy, pipeline build and fractional BD support, each scoped on a call.
+Connected Commons is a boutique go-to-market and business development consultancy based in Singapore, supported by a network of specialist partners. We offer GTM strategy, pipeline build and a monthly Fractional Partner, with published prices.
 
 - **Your time belongs on growth, not administration.** We build and run the pipeline work with you, so outreach keeps moving while your time goes into customers and the business.
 - **Stop selling to everyone. Start with the right buyers.** We work out who buys, why they buy and how to reach them, so every message goes where it counts.
 
 **Get in touch:** [Chat on WhatsApp](https://wa.me/6580349668) · [Book a call](https://calendar.app.google/2oHBsRx1rrcdJVNP6) · [hello@connectedcommons.co](mailto:hello@connectedcommons.co)
 
-No price list. Every engagement is scoped on a short call.
+Clear prices, no GST. [See pricing and estimate your cost](https://www.connectedcommons.co/pricing).
 
 Not ready to talk? [Take the 3-minute GTM scorecard](https://www.connectedcommons.co/scorecard).
 
@@ -56,11 +56,11 @@ Turn the plan into a working pipeline, and run the first campaigns with you.
 
 Typical length: usually 6 to 12 weeks.
 
-### Stage 3 · Run: Fractional BD Support
+### Stage 3 · Run: Fractional Partner
 
 *If this sounds familiar: "A sales team is a big commitment"*
 
-Part-time business development for teams that are not ready for a full-time sales lead.
+One day a week inside your business, on go-to-market, pipeline or operations, for teams not ready for a full-time hire.
 
 - Ongoing outreach and follow-up
 - Partner and channel conversations
@@ -136,4 +136,4 @@ Connected Commons is a brand operated by RFtechstuff (UEN 53536160B), Singapore.
 
 Connected Commons provides business consulting. We do not provide legal, tax, accounting or financial advice. Scenarios on this site are illustrative and are not client case studies.
 
-More: [Ron Foo](https://www.connectedcommons.co/ron-foo.md) · [FAQ](https://www.connectedcommons.co/faq.md) · [GTM Readiness Scorecard](https://www.connectedcommons.co/scorecard.md) · [Privacy Policy](https://www.connectedcommons.co/privacy-policy) · [Terms of Use](https://www.connectedcommons.co/terms-of-use) · [LinkedIn](https://www.linkedin.com/in/ron-foo/) · [TikTok](https://www.tiktok.com/@rfstuff)
+More: [Ron Foo](https://www.connectedcommons.co/ron-foo.md) · [Pricing](https://www.connectedcommons.co/pricing.md) · [FAQ](https://www.connectedcommons.co/faq.md) · [GTM Readiness Scorecard](https://www.connectedcommons.co/scorecard.md) · [Privacy Policy](https://www.connectedcommons.co/privacy-policy) · [Terms of Use](https://www.connectedcommons.co/terms-of-use) · [LinkedIn](https://www.linkedin.com/in/ron-foo/) · [TikTok](https://www.tiktok.com/@rfstuff)

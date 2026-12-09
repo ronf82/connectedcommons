@@ -5,7 +5,7 @@ const fs = require('fs');
 const path = require('path');
 
 const root = path.join(__dirname, '..');
-const pages = ['index.md', 'ron-foo.md', 'faq.md', 'scorecard.md'];
+const pages = ['index.md', 'pricing.md', 'ron-foo.md', 'faq.md', 'scorecard.md'];
 
 const strip = (md) => {
   const m = md.match(/^---\n([\s\S]*?)\n---\n/);

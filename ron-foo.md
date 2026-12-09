@@ -42,7 +42,7 @@ Through Connected Commons, I help B2B tech companies in Singapore and Southeast 
 
 - **GTM Strategy:** Who to sell to, what to say and which channels to use, in a written plan.
 - **Pipeline Build:** Target-account lists, LinkedIn and email outreach, CRM setup and qualification.
-- **Fractional BD Support:** Part-time business development for teams not ready for a full-time sales lead.
+- **Fractional Partner:** One day a week inside your business, on go-to-market, pipeline or operations.
 
 ## Before we work together
 
