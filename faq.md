@@ -13,7 +13,7 @@ What Connected Commons does, who it suits, how the work runs and how it is price
 
 ### What does Connected Commons do?
 
-Connected Commons is a boutique go-to-market (GTM) and business development consultancy based in Singapore. We help small and growing businesses, B2B or B2C, that already sell something find, reach and win the right customers, through three services: GTM Strategy, Pipeline and Workflow Build, and Fractional Partner. We are supported by a network of specialist partners.
+Connected Commons is a boutique go-to-market (GTM) and business development consultancy based in Singapore. We help small and growing businesses that already sell something find, reach and win the right customers, through three services: GTM Strategy, Pipeline and Workflow Build, and Fractional Partner. We are supported by a network of specialist partners.
 
 ### Who is behind Connected Commons?
 
@@ -21,7 +21,7 @@ Connected Commons is led by Ron Foo, based in Singapore. Ron has more than 20 ye
 
 ### Who do you work with?
 
-Small and growing businesses, B2B or B2C, that already have paying customers, where new business still depends on the owner's time and network. Most are based in, or selling into, Singapore and Southeast Asia, and are ready to invest in hands-on help, starting with a S$500 diagnostic.
+Small and growing businesses that already have paying customers, where new business still depends on the owner's time and network. Most are based in, or selling into, Singapore and Southeast Asia, and are ready to invest in hands-on help, starting with a S$500 diagnostic.
 
 ### Who are you not a good fit for?
 
@@ -39,7 +39,7 @@ GTM Strategy decides who to sell to and what to say before you spend more on sal
 
 ### What is included in Pipeline and Workflow Build?
 
-Two kinds of build that often run together. Pipeline is lead generation: named target lists, outreach by email, LinkedIn, WhatsApp or social, CRM set-up and follow-up. It usually takes 6 to 12 weeks and is part of the first three months of Fractional Partner. Workflows are operational readiness: tools that handle enquiries, bookings, invoices, reports or an AI assistant, built in the apps you already use. Each takes 2 to 3 weeks and is S$3,000 to S$6,000.
+Pipeline is lead generation: target lists, outreach, CRM and follow-up, included in the first three months of Fractional Partner. Workflows are operational readiness: enquiries, bookings, invoices, reports or an AI assistant, at S$3,000 to S$6,000 each.
 
 ### What is Fractional Partner?
 

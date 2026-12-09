@@ -9,7 +9,7 @@ updated: 2026-12-09
 
 *Go-to-market and business development · Connected Commons · Singapore*
 
-Ron Foo is a Singapore-based go-to-market and business development consultant who leads Connected Commons. He works with small and growing businesses, B2B or B2C, that already sell something and need a repeatable way to find, reach and win customers.
+Ron Foo is a Singapore-based go-to-market and business development consultant who leads Connected Commons. He works with small and growing businesses that already sell something and need a repeatable way to find, reach and win customers.
 
 - **Based in:** Singapore
 - **Experience:** 20+ years in business development and operations
@@ -38,7 +38,7 @@ How businesses move physical goods across Southeast Asian borders, and what slow
 
 ## What I work on now: go-to-market and business development for growing businesses
 
-Through Connected Commons, I help growing businesses in Singapore and Southeast Asia, B2B or B2C, turn a business that already sells into one with a predictable pipeline. Backed by a network of specialist partners, I combine AI-accelerated research and drafting with senior commercial judgment—ensuring every message is human-reviewed before it goes out.
+Through Connected Commons, I help growing businesses in Singapore and Southeast Asia build a predictable pipeline. Backed by a network of specialist partners, I combine AI-accelerated research and drafting with senior commercial judgment—ensuring every message is human-reviewed before it goes out.
 
 - **GTM Strategy:** Who to sell to, what to say and which channels to use, in a written plan.
 - **Pipeline and Workflow Build:** Target lists, outreach and CRM to bring customers in, and workflows that get your operations ready for them.

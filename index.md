@@ -1,7 +1,7 @@
 ---
 title: Connected Commons | Go-to-Market & Business Development for Growing Businesses
 url: https://www.connectedcommons.co/
-description: Go-to-market, business development and operations help for small and growing businesses in Singapore and Southeast Asia, B2B or B2C. GTM plans, pipeline and workflow builds, and a monthly Fractional Partner, with published prices.
+description: Go-to-market, business development and operations help for small and growing businesses in Singapore and Southeast Asia. GTM plans, pipeline and workflow builds, and a monthly Fractional Partner, with published prices.
 updated: 2026-12-09
 ---
 
@@ -9,7 +9,7 @@ updated: 2026-12-09
 
 *Go-to-market & business development · Singapore*
 
-We help small and growing businesses in Singapore and Southeast Asia, B2B or B2C, win their next customers with a go-to-market plan, a working pipeline and the operations to keep up.
+We help small and growing businesses in Singapore and Southeast Asia win their next customers with a go-to-market plan, a working pipeline and the operations to keep up.
 
 Connected Commons is a boutique go-to-market and business development consultancy based in Singapore, supported by a network of specialist partners. We offer GTM plans, pipeline and workflow builds, and a monthly Fractional Partner, with published prices.
 
@@ -97,7 +97,7 @@ How an engagement runs:
 
 ### You are likely a good fit if you are
 
-- Businesses, B2B or B2C, that already have paying customers
+- Businesses that already have paying customers
 - Owners whose new business still depends on their own time and network
 - Based in, or selling into, Singapore and Southeast Asia
 - Ready to invest in hands-on help, starting with a S$500 diagnostic
@@ -111,7 +111,7 @@ How an engagement runs:
 
 ## Who we are
 
-Connected Commons is a boutique go-to-market and business development consultancy based in Singapore, supported by a network of specialist partners. We work with small and growing businesses, B2B or B2C, that already sell something and need a repeatable way to find, reach and win customers.
+Connected Commons is a boutique go-to-market and business development consultancy based in Singapore, supported by a network of specialist partners. We work with small and growing businesses that already sell something and need a repeatable way to find, reach and win customers.
 
 I'm Ron Foo. I have spent more than 20 years in business development and operations across banking, real estate, logistics, software and outsourcing in Southeast Asia. I set up Connected Commons to give growing businesses that experience, applied to their own pipeline and operations, without the cost of a full sales team.
 
