@@ -104,6 +104,8 @@ table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 15
 main .wrap > table { max-width: 920px; margin: 16px 0 24px; }
 .tablewrap { overflow-x: auto; margin: 16px 0 24px; }
 .tablewrap table { min-width: 760px; }
+@media (max-width: 640px) { .tablewrap::before { content: "Swipe sideways to see the full table \2192"; display: block; margin: 0 0 6px; font-size: 13px; color: var(--slate, #4C5C68); } }
+@media (max-width: 640px) { main .wrap > table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; } main .wrap > table td, main .wrap > table th { min-width: 120px; } }
 th { text-align: left; padding: 14px 18px; background: var(--mist); color: var(--ink); font-weight: 700; font-size: 14px; }
 td { padding: 14px 18px; vertical-align: top; border-top: 1px solid var(--fog); color: var(--ink); }
 

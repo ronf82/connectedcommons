@@ -45,7 +45,7 @@ Pipeline is lead generation: target lists, outreach, CRM and follow-up, included
 
 Fractional Partner is one day a week of Ron inside your business, for teams not ready for a full-time hire. The day goes on whatever needs it most: go-to-market, pipeline (outreach, follow-up, partner conversations and reporting) or operations (workflows and AI tools). The investment is S$4,500 a month, with a 3-month minimum.
 
-### Is fractional business development a replacement for a sales team?
+### Is Fractional Partner a replacement for a sales team?
 
 Not permanently. It suits the stage before a sales team makes sense: it lets you test your message and target market in the field first, so any later decision about sales headcount rests on what has actually worked.
 

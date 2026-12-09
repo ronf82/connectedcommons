@@ -241,7 +241,7 @@ function layout(){
       case "left":   x=p.x-g-cw;        y=p.y-ch-4; break;
       case "upleft": x=p.x-cw*0.72;     y=p.y-g-ch; break;
       case "up":     x=p.x-cw*0.5;      y=p.y-g-ch; break;
-      case "down":   x=p.x-cw*0.42;     y=p.y+g; break;
+      case "down":   if(compact){ x=p.x+g+4; y=p.y-ch*0.5; } else { x=p.x-cw*0.42; y=p.y+g; } break;
     }
     // keep clear of the logo and tagline that form at Singapore
     const TW=Math.max(LS*0.5,(compact?62:80)), lg={x0:hubPt.x-TW,x1:hubPt.x+TW,y0:hubPt.y-LS*0.48,y1:hubPt.y+LS*0.48+(compact?22:26)};
