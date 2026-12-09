@@ -250,10 +250,18 @@ table.sched tfoot td{padding-top:12px;border-bottom:0;font-weight:800;font-size:
 .tbl-wrap{overflow-x:auto;margin-top:32px;border-radius:24px;box-shadow:0 12px 32px rgba(36,36,35,0.10)}
 table.cmp{width:100%;min-width:720px;border-collapse:collapse;background:#fff;font-size:15px;line-height:1.55}
 table.cmp th,table.cmp td{padding:16px 18px;text-align:left;vertical-align:top;border-bottom:1px solid #ECECEC;color:var(--slate)}
-table.cmp thead th{font-size:15px;font-weight:800;color:var(--dark);background:#F2F1EC}
+/* header banner: ink with alabaster words; Fractional Partner column stands out in cyan */
+table.cmp thead th{font-size:15px;font-weight:800;color:var(--alabaster);background:var(--ink);border-bottom:0;padding-top:20px;padding-bottom:20px;vertical-align:bottom}
 table.cmp tbody th{font-weight:700;color:var(--dark);width:18%}
-table.cmp .us{background:#EAF4F7;color:var(--dark)}
-table.cmp thead th.us{background:var(--cyan);color:#fff}
+table.cmp td.us,table.cmp th.us{width:30%}
+table.cmp td.us{background:#E6F3F7;color:var(--ink);font-weight:600;box-shadow:inset 3px 0 0 var(--cyan),inset -3px 0 0 var(--cyan);border-bottom-color:#C9E4EC}
+table.cmp td.us::before{content:"";display:inline-block;width:16px;height:16px;margin:0 8px -3px 0;border-radius:5px;background:var(--cyan) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/12px no-repeat}
+table.cmp thead th.us{background:linear-gradient(160deg,var(--cyan) 0%,var(--cyan-deep) 100%);color:#fff;font-size:19px;letter-spacing:-0.01em;box-shadow:inset 3px 0 0 var(--cyan),inset -3px 0 0 var(--cyan)}
+table.cmp thead th.us .badge{display:block;width:max-content;margin-bottom:8px;padding:4px 10px;border-radius:999px;background:var(--yellow);color:var(--ink);font-size:11px;font-weight:900;letter-spacing:0.12em;text-transform:uppercase}
+table.cmp tfoot td{border-bottom:0;padding:18px}
+table.cmp tfoot td.us{box-shadow:inset 3px 0 0 var(--cyan),inset -3px 0 0 var(--cyan),inset 0 -3px 0 var(--cyan)}
+table.cmp tfoot td.us::before{display:none}
+table.cmp tfoot .btn{width:100%;justify-content:center;text-align:center}
 
 /* FAQ */
 .faq-items{display:flex;flex-direction:column;gap:12px;margin-top:28px}
@@ -509,7 +517,7 @@ details[open] summary::after{content:"\2013"}
     <p class="lead">Each option suits a different business. Here is how they compare for a small team that needs results this quarter.</p>
     <div class="tbl-wrap">
       <table class="cmp">
-        <thead><tr><th scope="col"></th><th scope="col">Hire full-time</th><th scope="col">Send staff on courses</th><th scope="col" class="us">Fractional Partner</th></tr></thead>
+        <thead><tr><th scope="col"></th><th scope="col">Hire full-time</th><th scope="col">Send staff on courses</th><th scope="col" class="us"><span class="badge">Best value</span>Fractional Partner</th></tr></thead>
         <tbody>
           <tr><th scope="row">Cost</th><td>About S$5,300–10,000+ a month in salary, plus CPF and a recruiter fee</td><td>S$600–2,200 per person, often much less after SkillsFuture subsidies</td><td class="us">A S$4,500 monthly investment, nothing extra</td></tr>
           <tr><th scope="row">Who does the work</th><td>The new hire</td><td>Your staff, on top of their day jobs</td><td class="us">Ron, working with your team</td></tr>
@@ -519,6 +527,7 @@ details[open] summary::after{content:"\2013"}
           <tr><th scope="row">What stays with you</th><td>Much of the know-how leaves when they do</td><td>Skills and course notes</td><td class="us">Plans, lists, CRM set-up and workflows</td></tr>
           <tr><th scope="row">Commitment</th><td>Employment contract and notice period</td><td>One-off</td><td class="us">3 months, then month to month</td></tr>
         </tbody>
+        <tfoot><tr><td></td><td></td><td></td><td class="us"><a class="btn btn-primary" href="#calculator">Estimate my investment</a></td></tr></tfoot>
       </table>
     </div>
     <p class="note" style="color:var(--slate)">Hiring and course figures are rough market estimates for Singapore in 2026 and vary by role, provider and eligibility for subsidies.</p>
