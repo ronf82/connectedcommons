@@ -18,7 +18,7 @@ Connected Commons is a boutique go-to-market and business development consultanc
 
 **Get in touch:** [Chat on WhatsApp](https://wa.me/6580349668) · [Book a call](https://calendar.app.google/2oHBsRx1rrcdJVNP6) · [hello@connectedcommons.co](mailto:hello@connectedcommons.co)
 
-Clear prices, no GST. [See pricing and estimate your cost](https://www.connectedcommons.co/pricing).
+Clear prices, no GST. [See pricing and estimate your investment](https://www.connectedcommons.co/pricing).
 
 Not ready to talk? [Take the 3-minute GTM scorecard](https://www.connectedcommons.co/scorecard).
 

@@ -43,7 +43,7 @@ Pipeline Build turns the plan into a working pipeline and runs the first campaig
 
 ### What is Fractional Partner?
 
-Fractional Partner is one day a week of Ron inside your business, for teams not ready for a full-time hire. The day goes on whatever needs it most: go-to-market, pipeline (outreach, follow-up, partner conversations and reporting) or operations (workflows and AI tools). It costs S$4,500 a month, with a 3-month minimum.
+Fractional Partner is one day a week of Ron inside your business, for teams not ready for a full-time hire. The day goes on whatever needs it most: go-to-market, pipeline (outreach, follow-up, partner conversations and reporting) or operations (workflows and AI tools). The investment is S$4,500 a month, with a 3-month minimum.
 
 ### Is fractional business development a replacement for a sales team?
 

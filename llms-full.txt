@@ -25,7 +25,7 @@ Connected Commons is a brand operated by RFtechstuff (UEN 53536160B), Singapore.
 
 - [Home](https://www.connectedcommons.co/): services, how we work, who it is for, and how to get in touch
 - [Ron Foo](https://www.connectedcommons.co/ron-foo): a personal note from Ron Foo ("Before we work together") and his profile, with career roles by industry
-- [Pricing](https://www.connectedcommons.co/pricing): price list, billing rules, worked examples and a fee calculator
+- [Pricing](https://www.connectedcommons.co/pricing): price list, billing rules, worked examples and an investment calculator
 - [FAQ](https://www.connectedcommons.co/faq): plain answers about services, fit, pricing and how engagements run
 - [GTM Readiness Scorecard](https://www.connectedcommons.co/scorecard): free 12-question go-to-market readiness check for B2B tech companies
 
@@ -70,7 +70,7 @@ Connected Commons is a boutique go-to-market and business development consultanc
 
 **Get in touch:** [Chat on WhatsApp](https://wa.me/6580349668) · [Book a call](https://calendar.app.google/2oHBsRx1rrcdJVNP6) · [hello@connectedcommons.co](mailto:hello@connectedcommons.co)
 
-Clear prices, no GST. [See pricing and estimate your cost](https://www.connectedcommons.co/pricing).
+Clear prices, no GST. [See pricing and estimate your investment](https://www.connectedcommons.co/pricing).
 
 Not ready to talk? [Take the 3-minute GTM scorecard](https://www.connectedcommons.co/scorecard).
 
@@ -193,13 +193,13 @@ Connected Commons provides business consulting. We do not provide legal, tax, ac
 
 Source: https://www.connectedcommons.co/pricing
 
-# Clear prices. Pay for what you need.
+# Clear prices. Invest in what you need.
 
 *Pricing · Singapore · No GST charged*
 
 Go-to-market, business development and operations help for small businesses, without hiring full-time. Start with a S$500 diagnostic, then choose a fixed-quote project, a monthly Fractional Partner, or both. Connected Commons works with a maximum of 3 clients at a time.
 
-The page has an interactive fee calculator: https://www.connectedcommons.co/pricing#calculator
+The page has an interactive investment calculator: https://www.connectedcommons.co/pricing#calculator
 
 ## Price list
 
@@ -207,7 +207,7 @@ All prices in Singapore dollars. Connected Commons is not GST-registered, so no 
 
 | Offer | Price | Billing |
 | --- | --- | --- |
-| Business diagnostic | S$500 | Paid upfront; credited against the first invoice if you go ahead within 30 days |
+| Business diagnostic | S$500 | Due upfront; credited against the first invoice if you go ahead within 30 days |
 | GTM Plan | S$3,500–7,000 | 40% at start, 30% at midpoint, 30% at handover |
 | Workflow Build | S$3,000–6,000 per build | 40% at start, 30% at midpoint, 30% at handover |
 | Fractional Partner | S$4,500 per month | Monthly in advance; 3-month minimum, then month to month |
@@ -246,8 +246,8 @@ Keeps workflows Connected Commons built running: monitoring, fixing breakages, a
 - **Projects:** 40% when work starts, 30% at the midpoint review, 30% at handover.
 - **Monthly services:** billed at the start of each month. Fractional Partner has a 3-month minimum, then runs month to month with one month's notice.
 - **Diagnostic credit:** go ahead within 30 days and the S$500 comes off your first invoice.
-- **Tools you use:** software and AI usage (for example Make, Zapier or WhatsApp messaging) is paid by you directly, at cost, usually S$30–150 a month.
-- **Ranges:** project prices depend on complexity. The diagnostic ends with a fixed quote, and that is the price you pay.
+- **Tools you use:** software and AI usage (for example Make, Zapier or WhatsApp messaging) is billed to you directly by the provider, at cost with no mark-up, usually S$30–150 a month.
+- **Ranges:** project prices depend on complexity. The diagnostic ends with a fixed quote, so you know your investment before any work starts.
 
 ## Worked examples (6 months)
 
@@ -263,7 +263,7 @@ For comparison, hiring a business development manager for 6 months costs about S
 
 | | Hire full-time | Send staff on courses | Fractional Partner |
 | --- | --- | --- | --- |
-| Cost | About S$5,300–10,000+ a month in salary, plus CPF and a recruiter fee | S$600–2,200 per person, often much less after SkillsFuture subsidies | S$4,500 a month, nothing extra |
+| Cost | About S$5,300–10,000+ a month in salary, plus CPF and a recruiter fee | S$600–2,200 per person, often much less after SkillsFuture subsidies | A S$4,500 monthly investment, nothing extra |
 | Who does the work | The new hire | Your staff, on top of their day jobs | Ron, working with your team |
 | Experience | Depends on who your budget can hire | General skills, not built around your business | 20+ years in business development and operations across Southeast Asia |
 | Time to start | 2–4 months to hire, then ramp-up | The next course date | Within the first month |
@@ -411,7 +411,7 @@ Pipeline Build turns the plan into a working pipeline and runs the first campaig
 
 ### What is Fractional Partner?
 
-Fractional Partner is one day a week of Ron inside your business, for teams not ready for a full-time hire. The day goes on whatever needs it most: go-to-market, pipeline (outreach, follow-up, partner conversations and reporting) or operations (workflows and AI tools). It costs S$4,500 a month, with a 3-month minimum.
+Fractional Partner is one day a week of Ron inside your business, for teams not ready for a full-time hire. The day goes on whatever needs it most: go-to-market, pipeline (outreach, follow-up, partner conversations and reporting) or operations (workflows and AI tools). The investment is S$4,500 a month, with a 3-month minimum.
 
 ### Is fractional business development a replacement for a sales team?
 

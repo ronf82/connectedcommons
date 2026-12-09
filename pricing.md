@@ -1,17 +1,17 @@
 ---
-title: Pricing and Fee Calculator | Connected Commons
+title: Pricing and Investment Calculator | Connected Commons
 url: https://www.connectedcommons.co/pricing
 description: Clear prices for go-to-market, business development and operations work in Singapore. S$500 diagnostic, fixed-quote projects, S$4,500/month Fractional Partner, billing rules and worked examples.
 updated: 2026-12-09
 ---
 
-# Clear prices. Pay for what you need.
+# Clear prices. Invest in what you need.
 
 *Pricing · Singapore · No GST charged*
 
 Go-to-market, business development and operations help for small businesses, without hiring full-time. Start with a S$500 diagnostic, then choose a fixed-quote project, a monthly Fractional Partner, or both. Connected Commons works with a maximum of 3 clients at a time.
 
-The page has an interactive fee calculator: https://www.connectedcommons.co/pricing#calculator
+The page has an interactive investment calculator: https://www.connectedcommons.co/pricing#calculator
 
 ## Price list
 
@@ -19,7 +19,7 @@ All prices in Singapore dollars. Connected Commons is not GST-registered, so no 
 
 | Offer | Price | Billing |
 | --- | --- | --- |
-| Business diagnostic | S$500 | Paid upfront; credited against the first invoice if you go ahead within 30 days |
+| Business diagnostic | S$500 | Due upfront; credited against the first invoice if you go ahead within 30 days |
 | GTM Plan | S$3,500–7,000 | 40% at start, 30% at midpoint, 30% at handover |
 | Workflow Build | S$3,000–6,000 per build | 40% at start, 30% at midpoint, 30% at handover |
 | Fractional Partner | S$4,500 per month | Monthly in advance; 3-month minimum, then month to month |
@@ -58,8 +58,8 @@ Keeps workflows Connected Commons built running: monitoring, fixing breakages, a
 - **Projects:** 40% when work starts, 30% at the midpoint review, 30% at handover.
 - **Monthly services:** billed at the start of each month. Fractional Partner has a 3-month minimum, then runs month to month with one month's notice.
 - **Diagnostic credit:** go ahead within 30 days and the S$500 comes off your first invoice.
-- **Tools you use:** software and AI usage (for example Make, Zapier or WhatsApp messaging) is paid by you directly, at cost, usually S$30–150 a month.
-- **Ranges:** project prices depend on complexity. The diagnostic ends with a fixed quote, and that is the price you pay.
+- **Tools you use:** software and AI usage (for example Make, Zapier or WhatsApp messaging) is billed to you directly by the provider, at cost with no mark-up, usually S$30–150 a month.
+- **Ranges:** project prices depend on complexity. The diagnostic ends with a fixed quote, so you know your investment before any work starts.
 
 ## Worked examples (6 months)
 
@@ -75,7 +75,7 @@ For comparison, hiring a business development manager for 6 months costs about S
 
 | | Hire full-time | Send staff on courses | Fractional Partner |
 | --- | --- | --- | --- |
-| Cost | About S$5,300–10,000+ a month in salary, plus CPF and a recruiter fee | S$600–2,200 per person, often much less after SkillsFuture subsidies | S$4,500 a month, nothing extra |
+| Cost | About S$5,300–10,000+ a month in salary, plus CPF and a recruiter fee | S$600–2,200 per person, often much less after SkillsFuture subsidies | A S$4,500 monthly investment, nothing extra |
 | Who does the work | The new hire | Your staff, on top of their day jobs | Ron, working with your team |
 | Experience | Depends on who your budget can hire | General skills, not built around your business | 20+ years in business development and operations across Southeast Asia |
 | Time to start | 2–4 months to hire, then ramp-up | The next course date | Within the first month |

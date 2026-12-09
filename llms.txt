@@ -25,7 +25,7 @@ Connected Commons is a brand operated by RFtechstuff (UEN 53536160B), Singapore.
 
 - [Home](https://www.connectedcommons.co/): services, how we work, who it is for, and how to get in touch
 - [Ron Foo](https://www.connectedcommons.co/ron-foo): a personal note from Ron Foo ("Before we work together") and his profile, with career roles by industry
-- [Pricing](https://www.connectedcommons.co/pricing): price list, billing rules, worked examples and a fee calculator
+- [Pricing](https://www.connectedcommons.co/pricing): price list, billing rules, worked examples and an investment calculator
 - [FAQ](https://www.connectedcommons.co/faq): plain answers about services, fit, pricing and how engagements run
 - [GTM Readiness Scorecard](https://www.connectedcommons.co/scorecard): free 12-question go-to-market readiness check for B2B tech companies
 
