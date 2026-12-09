@@ -219,10 +219,12 @@ fieldset.wf legend{padding:0;font-size:14px;font-weight:700;color:var(--dark)}
 .wf-item .nm{font-size:15px;line-height:1.35;color:var(--dark)}
 .wf-item .nm small{display:block;font-size:13px;font-weight:500;color:var(--slate)}
 .wf-item .pr{font-size:14px;font-weight:700;color:var(--slate);white-space:nowrap;font-feature-settings:"tnum" 1}
-.wf-sum{margin-top:10px;padding:12px 14px;border-radius:12px;background:var(--paper);font-size:15px;font-weight:600;color:var(--slate)}
-.wf-sum b{color:var(--dark)}
-.fixed{display:flex;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:12px;background:var(--paper);font-size:15px;font-weight:600;color:var(--slate)}
-.fixed b{color:var(--dark)}
+/* green = included / chosen, pink = nothing chosen yet */
+.wf-sum{margin-top:10px;padding:12px 14px;border-radius:12px;font-size:15px;font-weight:600;background:#FBE3E7;color:#8C3446;border:1px solid #F2C3CC;transition:background-color .25s,color .25s,border-color .25s}
+.wf-sum.on{background:#E3EFE5;color:#2F5A39;border-color:#BFD9C4}
+.wf-sum b{color:inherit;font-weight:800}
+.fixed{display:flex;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:12px;background:#E3EFE5;border:1px solid #BFD9C4;font-size:15px;font-weight:600;color:#2F5A39}
+.fixed b{color:#1F4128}
 .result{background:var(--ink);color:var(--alabaster);border-radius:24px;box-shadow:0 18px 40px rgba(0,0,0,0.3);padding:clamp(20px,3vw,32px)}
 .totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px}
 .tot{background:var(--raised);border-radius:16px;padding:16px}
@@ -638,6 +640,7 @@ details[open] summary::after{content:"\2013"}
     var wfDone = n ? Math.ceil(n * 3 / 4.3) : 0;
     if (wfDone + 1 > period && n) { period = wfDone + 1 > 6 ? 12 : 6; $('period').value = String(period); }
     var anyWork = gtm !== 'none' || n > 0 || frac > 0;
+    $('wf-sum').classList.toggle('on', n > 0);
     $('wf-sum').innerHTML = n ? n + ' workflow' + (n > 1 ? 's' : '') + ' ticked: <b>about ' + money(wfTotal) + '</b>' : 'No workflows ticked';
 
     add('Business diagnostic', 'One-off, the first step', PRICES.diagnostic);
