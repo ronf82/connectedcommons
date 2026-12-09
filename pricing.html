@@ -101,6 +101,14 @@ footer a{color:var(--alabaster)}
 
 /* hero */
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+/* hero: text left, book stack right */
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,0.85fr);gap:40px;align-items:center}
+.hero-art{margin:0;position:relative;justify-self:center;width:100%;max-width:420px}
+.hero-art::after{content:"";position:absolute;left:8%;right:8%;bottom:-6%;height:14%;border-radius:50%;background:radial-gradient(closest-side,rgba(245,203,92,0.55),rgba(245,203,92,0));z-index:0}
+.hero-art img{position:relative;z-index:1;display:block;width:100%;height:auto;filter:drop-shadow(0 18px 24px rgba(0,0,0,0.35))}
+@media (prefers-reduced-motion: no-preference){.hero-art img{animation:books-float 6s ease-in-out infinite}}
+@keyframes books-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (max-width:860px){.hero-grid{grid-template-columns:minmax(0,1fr);gap:28px}.hero-art{max-width:300px;justify-self:start}}
 /* "Limited to 3 clients" swing tag: outer span carries the shadow, inner span is clipped to the tag shape */
 .limit-tag{display:inline-block;margin:26px 0 0 26px;transform:rotate(-3deg);transform-origin:0 50%;filter:drop-shadow(3px 4px 0 #8a6d1f) drop-shadow(0 12px 18px rgba(0,0,0,0.35));position:relative}
 .limit-tag::before{content:"";position:absolute;left:-26px;top:50%;width:34px;height:2px;background:var(--mist);border-radius:1px;transform:rotate(-24deg);transform-origin:100% 50%}
@@ -286,7 +294,8 @@ details[open] summary::after{content:"\2013"}
 
 <main>
 <section class="band dots-dark">
-  <div class="wrap">
+  <div class="wrap hero-grid">
+   <div class="hero-text">
     <p class="eyebrow">Pricing · Singapore · No GST charged</p>
     <h1 style="margin-top:16px">Clear prices. Invest in <span class="mark">what you need</span>.</h1>
     <span class="limit-tag" role="note"><span>Limited to <b>3</b> clients only</span></span>
@@ -295,6 +304,10 @@ details[open] summary::after{content:"\2013"}
       <span class="chip">Fixed quote before work starts</span><span class="chip">No GST charged</span>
     </div>
     <div class="ctas"><a class="btn btn-primary" href="#calculator">Estimate my investment</a><a class="btn btn-ghost" href="#prices">See the price list</a></div>
+   </div>
+   <figure class="hero-art" aria-hidden="true">
+    <img src="images/book-stack.webp" alt="" width="1119" height="823" fetchpriority="high" decoding="async">
+   </figure>
   </div>
 </section>
 
