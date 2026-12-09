@@ -20,8 +20,8 @@ All prices in Singapore dollars. Connected Commons is not GST-registered, so no 
 | Offer | Price | Billing |
 | --- | --- | --- |
 | Business diagnostic | S$500 | Due upfront; credited against the first invoice if you go ahead within 30 days |
-| GTM Plan | S$3,500–7,000 | 40% at start, 30% at midpoint, 30% at handover |
-| Workflow Build | S$3,000–6,000 per build | 40% at start, 30% at midpoint, 30% at handover |
+| GTM Plan | S$3,500–7,000 | Fixed fee, agreed after the diagnostic |
+| Workflow Build | S$3,000–6,000 per build | Fixed fee, agreed after the diagnostic |
 | Fractional Partner | S$4,500 per month | Monthly in advance; 3-month minimum, then month to month |
 | Workflow Maintenance | S$350 per month per workflow | Monthly in advance; included free with Fractional Partner |
 
@@ -55,7 +55,7 @@ Keeps workflows Connected Commons built running: monitoring, fixing breakages, a
 
 ## How billing works
 
-- **Projects:** 40% when work starts, 30% at the midpoint review, 30% at handover.
+- **Projects:** a fixed fee, agreed in writing after the diagnostic. Payment terms are set out in your quote.
 - **Monthly services:** billed at the start of each month. Fractional Partner has a 3-month minimum, then runs month to month with one month's notice.
 - **Diagnostic credit:** go ahead within 30 days and the S$500 comes off your first invoice.
 - **Tools you use:** software and AI usage (for example Make, Zapier or WhatsApp messaging) is billed to you directly by the provider, at cost with no mark-up, usually S$30–150 a month.
@@ -63,11 +63,11 @@ Keeps workflows Connected Commons built running: monitoring, fixing breakages, a
 
 ## Worked examples (6 months)
 
-**A. One workflow plus maintenance** (receipts and invoices into Xero, typical price about S$4,300): diagnostic S$500; first invoice about S$1,220 (40% of the build minus the S$500 credit); midpoint and handover about S$1,290 each; maintenance S$350 a month for months 2 to 6. Total over 6 months: about S$6,050. Workflow prices vary with complexity (S$3,000–6,000), so this is an illustration.
+**A. One workflow plus maintenance** (receipts and invoices into Xero, typical price about S$4,300): diagnostic S$500, the workflow about S$4,300, maintenance S$350 a month for months 2 to 6 (S$1,750), less the S$500 diagnostic credit. Total over 6 months: about S$6,050. Workflow prices vary with complexity (S$3,000–6,000), so this is an illustration.
 
-**B. Fractional Partner for 6 months:** diagnostic S$500; first invoice S$4,000 (S$4,500 minus the S$500 credit); then S$4,500 a month. Total over 6 months: S$27,000.
+**B. Fractional Partner for 6 months:** diagnostic S$500, Fractional Partner 6 × S$4,500 (S$27,000), less the S$500 diagnostic credit. Total over 6 months: S$27,000.
 
-**C. Standard GTM Plan plus 3 months of Fractional Partner:** diagnostic S$500; first invoice S$5,800–6,200 (first Fractional month plus 40% of the plan, minus the credit); GTM midpoint S$1,350–1,650 in month 1 and handover S$1,350–1,650 in month 2; Fractional S$4,500 in months 2 and 3. Total: S$18,000–19,000.
+**C. Standard GTM Plan plus 3 months of Fractional Partner:** diagnostic S$500, GTM Plan S$4,500–5,500, Fractional Partner 3 × S$4,500 (S$13,500), less the S$500 diagnostic credit. Total: S$18,000–19,000.
 
 For comparison, hiring a business development manager for 6 months costs about S$49,900 (about S$5,300 a month salary, employer CPF and a recruiter fee of about 20% of a year's salary). Rough estimate.
 

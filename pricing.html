@@ -221,6 +221,7 @@ table.sched td.amt,table.sched th.amt{text-align:right;white-space:nowrap}
 table.sched td.when{color:var(--mist);white-space:nowrap}
 table.sched tr.credit td{color:var(--cyan-soft)}
 table.sched tr.free td{color:var(--mist)}
+table.sched tfoot td{padding-top:12px;border-bottom:0;font-weight:800;font-size:15px;color:#F5CB5C}
 .compare{margin-top:24px;border-left:4px solid #F5CB5C;padding:4px 0 4px 18px}
 .compare p{margin:6px 0 0;font-size:15px;line-height:1.6;color:var(--alabaster)}
 .compare .big{font-size:18px;font-weight:800;color:#E8EDDF}
@@ -312,7 +313,7 @@ details[open] summary::after{content:"\2013"}
           <span class="tag">Step 2 · Project · Grow</span>
           <h3>GTM Plan</h3>
           <p class="price">S$3,500–7,000</p>
-          <p class="bill">Billed 40% at start · 30% midpoint · 30% handover</p>
+          <p class="bill">Fixed fee, agreed after the diagnostic</p>
           <p class="what">Who to sell to, what to say and where to find them, as a plan your team can run. Usually 3 to 6 weeks.</p>
           <div class="levels">
             <div><span>Simple: one product, one market</span><b>S$3,500–4,500</b></div>
@@ -324,7 +325,7 @@ details[open] summary::after{content:"\2013"}
           <span class="tag">Step 2 · Project · Run</span>
           <h3>Workflow Build</h3>
           <p class="price">S$3,000–6,000 <small>per build</small></p>
-          <p class="bill">Billed 40% at start · 30% midpoint · 30% handover</p>
+          <p class="bill">Fixed fee, agreed after the diagnostic</p>
           <p class="what">An AI-assisted workflow built inside the tools you already use, tested and handed over. Usually 2 to 3 weeks.</p>
           <div class="levels">
             <div><span>Simple: e.g. WhatsApp enquiry to booking</span><b>S$3,000–3,800</b></div>
@@ -373,7 +374,7 @@ details[open] summary::after{content:"\2013"}
     <p class="eyebrow">How billing works</p>
     <h2 style="margin-top:12px">No surprises on the invoice</h2>
     <ul class="checks">
-      <li><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>Projects are billed in three parts</h3><p><b>40%</b> when we start, <b>30%</b> at the midpoint review, <b>30%</b> at handover.</p></div></li>
+      <li><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>Stop any time after 3 months</h3><p>After the 3-month minimum, Fractional Partner runs month to month. <b>One month's notice</b>, and everything we built stays with you.</p></div></li>
       <li><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>Monthly plans are billed in advance</h3><p>Fractional Partner and Maintenance are billed <b>at the start of each month</b>. Fractional Partner has a 3-month minimum, then runs month to month.</p></div></li>
       <li><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>Your diagnostic fee comes back</h3><p>Go ahead within 30 days and the <b>S$500 comes off your first invoice</b>.</p></div></li>
       <li><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>Tools at cost, no mark-up</h3><p>Software and AI usage (for example Make, Zapier or WhatsApp messaging) is <b>billed to you directly by the provider</b>, with no mark-up from us. Usually S$30–150 a month.</p></div></li>
@@ -387,7 +388,7 @@ details[open] summary::after{content:"\2013"}
   <div class="wrap">
     <p class="eyebrow no-print">Investment calculator</p>
     <h2 class="no-print" style="margin-top:12px">Estimate your investment</h2>
-    <p class="lead no-print">Pick an example or build your own. You get each invoice in order, the total and a comparison with hiring full-time.</p>
+    <p class="lead no-print">Pick an example or build your own. You see what's included, your total investment and how it compares with hiring full-time.</p>
 
     <div class="calc">
       <form class="panel" id="calc-form" aria-label="Investment calculator" onsubmit="return false">
@@ -445,14 +446,15 @@ details[open] summary::after{content:"\2013"}
         <div class="print-head"><strong>Connected Commons · Investment illustration</strong><br><span id="print-date"></span> · www.connectedcommons.co/pricing</div>
         <div class="totals">
           <div class="tot"><div class="k">To start</div><div class="v">S$500</div><div class="s">Diagnostic</div></div>
-          <div class="tot"><div class="k">First invoice</div><div class="v" id="t-first">—</div><div class="s">After the diagnostic credit</div></div>
+          <div class="tot"><div class="k">Each month</div><div class="v" id="t-month">—</div><div class="s" id="t-month-s">—</div></div>
           <div class="tot"><div class="k" id="t-total-k">Investment, 6 months</div><div class="v" id="t-total">—</div><div class="s" id="t-avg">—</div></div>
         </div>
 
-        <p class="sched-title">Your invoices, in order</p>
+        <p class="sched-title">What's included</p>
         <table class="sched">
-          <thead><tr><th>When</th><th>What</th><th class="amt">Amount</th></tr></thead>
+          <thead><tr><th>Item</th><th>Details</th><th class="amt">Investment</th></tr></thead>
           <tbody id="sched"></tbody>
+          <tfoot><tr class="tot-row"><td colspan="2" id="sum-label">Total</td><td class="amt" id="sum-total">—</td></tr></tfoot>
         </table>
 
         <div class="compare">
@@ -545,7 +547,7 @@ details[open] summary::after{content:"\2013"}
     // Workflow Builds: one typical price each, for illustration (cards show the full S$3,000–6,000 range)
     fractional: 4500,      // per month, 1 day a week
     maintenance: 350,      // per workflow per month; free during Fractional months
-    milestones: [0.4, 0.3, 0.3]
+    credit: 500            // diagnostic fee credited when you go ahead within 30 days
   };
   var LEVEL = { simple: 'Simple', standard: 'Standard', complex: 'Complex' };
   var WORKFLOWS = [
@@ -605,62 +607,45 @@ details[open] summary::after{content:"\2013"}
   function calc() {
     var gtm = $('gtm').value, frac = +$('frac').value, period = +$('period').value;
     if (frac > period) { period = frac >= 12 ? 12 : (frac > 6 ? 12 : 6); $('period').value = String(period); }
-    var rows = [];   // { when, month, order, what, lo, hi, cls }
-    function add(month, order, when, what, lo, hi, cls) { rows.push({ month: month, order: order, when: when, what: what, lo: lo, hi: hi == null ? lo : hi, cls: cls || '' }); }
+    var rows = [];   // { what, detail, lo, hi, cls }
+    function add(what, detail, lo, hi, cls) { rows.push({ what: what, detail: detail, lo: lo, hi: hi == null ? lo : hi, cls: cls || '' }); }
 
-    var m = PRICES.milestones;
     var wfs = picked(), n = wfs.length;
     var wfTotal = wfs.reduce(function (t, w) { return t + w.price; }, 0);
-    // built one after another, about 3 weeks each
-    var wfDone = n ? Math.ceil(n * 3 / 4.3) : 0, wfMid = Math.max(1, Math.ceil(wfDone / 2));
+    // workflows are built one after another, about 3 weeks each; maintenance starts after handover
+    var wfDone = n ? Math.ceil(n * 3 / 4.3) : 0;
     if (wfDone + 1 > period && n) { period = wfDone + 1 > 6 ? 12 : 6; $('period').value = String(period); }
     var anyWork = gtm !== 'none' || n > 0 || frac > 0;
     $('wf-sum').innerHTML = n ? n + ' workflow' + (n > 1 ? 's' : '') + ' ticked: <b>about ' + money(wfTotal) + '</b>' : 'No workflows ticked';
 
-    add(0, 0, 'Before we start', 'Business diagnostic', PRICES.diagnostic);
+    add('Business diagnostic', 'One-off, the first step', PRICES.diagnostic);
+    if (gtm !== 'none') { var g = PRICES.gtm[gtm]; add('GTM Plan', LEVEL[gtm] + ' · one-off project', g[0], g[1]); }
+    if (n) add(n + ' workflow' + (n > 1 ? 's' : ''), (n > 1 ? 'One-off builds · typical prices' : 'One-off build · typical price'), wfTotal);
+    if (frac) add('Fractional Partner', frac + ' months × ' + money(PRICES.fractional), frac * PRICES.fractional);
+    var billed = 0, included = 0;
+    for (var mo = wfDone + 1; n && mo <= period; mo++) { if (mo <= frac) included++; else billed++; }
+    if (billed) add('Workflow Maintenance', billed + ' month' + (billed > 1 ? 's' : '') + ' × ' + n + ' workflow' + (n > 1 ? 's' : '') + ' × ' + money(PRICES.maintenance), billed * n * PRICES.maintenance);
+    if (included) add('Workflow Maintenance', 'Included while on Fractional Partner', 0, 0, 'free');
+    if (anyWork) add('Diagnostic credit', 'When you go ahead within 30 days', -PRICES.credit, -PRICES.credit, 'credit');
 
-    if (gtm !== 'none') {
-      var g = PRICES.gtm[gtm], nm = 'GTM Plan (' + LEVEL[gtm] + ')';
-      add(1, 1, 'Month 1, start', nm + ': 40%', g[0] * m[0], g[1] * m[0]);
-      add(1, 3, 'Month 1, midpoint', nm + ': 30%', g[0] * m[1], g[1] * m[1]);
-      add(2, 4, 'Month 2, handover', nm + ': 30%', g[0] * m[2], g[1] * m[2]);
-    }
-    if (n) {
-      var nm = n + ' workflow' + (n > 1 ? 's' : '');
-      add(1, 1, 'Month 1, start', nm + ': 40%', wfTotal * m[0]);
-      add(wfMid, 3, 'Month ' + wfMid + ', midpoint', nm + ': 30%', wfTotal * m[1]);
-      add(wfDone, 5, 'Month ' + wfDone + ', handover', nm + ': 30%', wfTotal * m[2]);
-    }
-    for (var mo = 1; mo <= period; mo++) {
-      if (mo <= frac) add(mo, 0, 'Month ' + mo + ', start', 'Fractional Partner, month ' + mo, PRICES.fractional);
-      // maintenance: each workflow from the month after its handover
-      var live = n && mo > wfDone ? n : 0;
-      if (live > 0) {
-        if (mo <= frac) add(mo, 0, 'Month ' + mo + ', start', 'Maintenance, ' + live + ' workflow' + (live > 1 ? 's' : '') + ' (included in Fractional)', 0, 0, 'free');
-        else add(mo, 0, 'Month ' + mo + ', start', 'Maintenance, ' + live + ' workflow' + (live > 1 ? 's' : ''), PRICES.maintenance * live);
-      }
-    }
-    if (anyWork) add(1, 2, 'Month 1, start', 'Diagnostic credit', -PRICES.diagnostic, -PRICES.diagnostic, 'credit');
+    var lo = 0, hi = 0;
+    rows.forEach(function (r) { lo += r.lo; hi += r.hi; });
 
-    rows.sort(function (a, b) { return a.month - b.month || a.order - b.order; });
-
-    var lo = 0, hi = 0, firstLo = 0, firstHi = 0;
-    rows.forEach(function (r) {
-      lo += r.lo; hi += r.hi;
-      if (r.month === 1 && r.order <= 2) { firstLo += r.lo; firstHi += r.hi; }
-    });
-
-    // render schedule
     var tb = $('sched'); tb.innerHTML = '';
     rows.forEach(function (r) {
       var tr = document.createElement('tr'); if (r.cls) tr.className = r.cls;
-      [['when', r.when], ['', r.what], ['amt', r.cls === 'free' ? 'S$0' : range(r.lo, r.hi)]].forEach(function (c) {
+      [['', r.what], ['when', r.detail], ['amt', r.cls === 'free' ? 'S$0' : (n && r.what.indexOf('workflow') > 0 ? '~' : '') + range(r.lo, r.hi)]].forEach(function (c) {
         var td = document.createElement('td'); if (c[0]) td.className = c[0]; td.textContent = c[1]; tr.appendChild(td);
       });
       tb.appendChild(tr);
     });
+    $('sum-label').textContent = 'Total over ' + period + ' months';
+    $('sum-total').textContent = (n ? '~' : '') + range(lo, hi);
 
-    $('t-first').textContent = anyWork ? range(firstLo, firstHi) : '—';
+    // monthly figure
+    if (frac) { $('t-month').textContent = money(PRICES.fractional); $('t-month-s').textContent = 'Fractional Partner, ' + frac + ' months'; }
+    else if (billed) { $('t-month').textContent = money(n * PRICES.maintenance); $('t-month-s').textContent = 'Workflow Maintenance'; }
+    else { $('t-month').textContent = '—'; $('t-month-s').textContent = 'No monthly plan'; }
     $('t-total-k').textContent = 'Investment, ' + period + ' months';
     $('t-total').textContent = (n ? '~' : '') + range(lo, hi);
     $('t-avg').textContent = 'About ' + range(lo / period, hi / period) + ' a month';
