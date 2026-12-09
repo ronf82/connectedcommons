@@ -14,7 +14,7 @@
   var KEY = 'cc_consent', MONTHS = 12, VERSION = 1;
   var CATS = [
     { id: 'analytics',  label: 'Analytics',  desc: 'Anonymous counts of visits and popular pages, so we can improve the site.' },
-    { id: 'functional', label: 'Functional and third-party', desc: 'Features from other services, such as the website chatbot and embedded content.' }
+    { id: 'functional', label: 'Functional and third-party', desc: 'Features from other services, such as WhatsApp chat and Google Calendar booking.' }
   ];
 
   function read() {
