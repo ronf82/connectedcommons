@@ -101,6 +101,14 @@ footer a{color:var(--alabaster)}
 
 /* hero */
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+/* "Limited to 3 clients" swing tag: outer span carries the shadow, inner span is clipped to the tag shape */
+.limit-tag{display:inline-block;margin:26px 0 0 26px;transform:rotate(-3deg);transform-origin:0 50%;filter:drop-shadow(3px 4px 0 #8a6d1f) drop-shadow(0 12px 18px rgba(0,0,0,0.35));position:relative}
+.limit-tag::before{content:"";position:absolute;left:-26px;top:50%;width:34px;height:2px;background:var(--mist);border-radius:1px;transform:rotate(-24deg);transform-origin:100% 50%}
+.limit-tag > span{display:flex;align-items:center;gap:10px;padding:11px 20px 11px 38px;background:linear-gradient(135deg,#FFEBB0 0%,#F8D36E 50%,#E2B84A 100%);color:var(--ink);font-size:13px;font-weight:900;letter-spacing:0.12em;text-transform:uppercase;white-space:nowrap;clip-path:polygon(20px 0,100% 0,100% 100%,20px 100%,0 50%);border-radius:0 8px 8px 0;position:relative}
+.limit-tag > span::before{content:"";position:absolute;left:14px;top:50%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:var(--dark);box-shadow:inset 1px 1px 2px rgba(0,0,0,0.6)}
+.limit-tag b{font-size:18px;letter-spacing:-0.02em;line-height:1}
+@media (prefers-reduced-motion: no-preference){.limit-tag{animation:tag-swing 4s ease-in-out infinite}}
+@keyframes tag-swing{0%,80%,100%{transform:rotate(-3deg)}86%{transform:rotate(-6deg)}92%{transform:rotate(-1.5deg)}}
 .chip{font-size:13px;font-weight:700;letter-spacing:0.06em;padding:8px 14px;border-radius:999px;border:1px solid var(--slate);color:var(--alabaster);background:rgba(36,36,35,0.4)}
 
 /* price list: C-shaped flow, drawn like the logo */
@@ -281,9 +289,10 @@ details[open] summary::after{content:"\2013"}
   <div class="wrap">
     <p class="eyebrow">Pricing · Singapore · No GST charged</p>
     <h1 style="margin-top:16px">Clear prices. Invest in <span class="mark">what you need</span>.</h1>
+    <span class="limit-tag" role="note"><span>Limited to <b>3</b> clients only</span></span>
     <p class="lead">Go-to-market, business development and operations help for small businesses, without hiring full-time. Start with a S$500 diagnostic, then choose a fixed-quote project, a monthly Fractional Partner, or both.</p>
     <div class="chips" aria-label="How we work">
-      <span class="chip">Fixed quote before work starts</span><span class="chip">Max 3 clients at a time</span><span class="chip">No GST charged</span>
+      <span class="chip">Fixed quote before work starts</span><span class="chip">No GST charged</span>
     </div>
     <div class="ctas"><a class="btn btn-primary" href="#calculator">Estimate my investment</a><a class="btn btn-ghost" href="#prices">See the price list</a></div>
   </div>
@@ -469,7 +478,7 @@ details[open] summary::after{content:"\2013"}
         </div>
 
         <div class="ctas no-print">
-          <a class="btn btn-primary" id="wa" href="#" target="_blank" rel="noopener">Send this estimate to Ron on WhatsApp</a>
+          <a class="btn btn-primary" id="wa" href="#" target="_blank" rel="noopener">Send my investment plan to Ron on WhatsApp</a>
           <button type="button" class="btn btn-ghost" id="print">Save as PDF</button>
         </div>
         <p class="note"><b style="color:#E8EDDF">This is an illustration, not a quote.</b> Workflow prices are typical figures and vary with how complex each one is; timings are a guide. You get a fixed quote after the diagnostic. No GST charged. Software and AI usage are billed to you directly by the provider.</p>
