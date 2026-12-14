@@ -6,9 +6,8 @@ image-originals/
 export/
 uploads/
 screenshots/
-# files/: only the free downloads in files/resources/ are published (the Resources page links to them)
-/files/*
-!/files/resources/
+# files/ is published: it holds only the free downloads in files/resources/ (the Resources page links to them).
+# Keep working files out of files/.
 assets/
 _ds/
 connected-commons-logo-assets/
