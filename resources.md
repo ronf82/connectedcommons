@@ -1,0 +1,156 @@
+---
+title: Free guides for growing businesses
+url: https://www.connectedcommons.co/resources
+---
+
+# Free guides for growing businesses
+
+Practical guides on AI and operations from Connected Commons, for small and growing businesses in Singapore and Southeast Asia. Every guide is free to download, with no sign-up needed. Leaving an email (optional) adds you to the newsletter, and you can unsubscribe any time.
+
+## Where AI fits in your company
+
+- Page: https://www.connectedcommons.co/resources/where-ai-fits-in-your-company
+- Type: Free PDF. Posted 13 Dec 2026. Topics: AI, Operations.
+- Free PDF: https://www.connectedcommons.co/files/resources/where-ai-fits-in-your-company.pdf (One-page PDF, A4)
+- Carousel slides (PDF): https://www.connectedcommons.co/files/resources/where-ai-fits-in-your-company-slides.pdf
+
+Eight departments, one rule: what to hand to AI, what AI drafts for a person to check, and what stays human. A free one-page guide.
+
+Most teams try AI one tool at a time. This one-page guide looks at the whole company instead: marketing, sales, customer service, finance, operations, logistics, HR and tech.
+
+For every department it sorts the work into three piles: repeated, rule-based work you can hand to AI; work AI can draft but a person must check; and the judgement that stays human.
+
+### The one rule
+- **Hand it to AI:** repeated, rule-based work.
+- **AI drafts, a person checks:** work that needs a second look.
+- **Keep it human:** judgement, trust and accountability.
+
+### Department by department
+- **Marketing**: Hand it to AI: Resizing one post for every platform; weekly reports from ad and social data. AI drafts, a person checks: Captions, emails and blog drafts; headline and campaign ideas. Keep it human: Brand voice and positioning; final approval on anything public.
+- **Sales**: Hand it to AI: Lead research before a call; CRM updates and call notes. AI drafts, a person checks: Outreach emails, personalised by you; proposals and quotes, prices checked. Keep it human: Discovery calls and client needs; negotiating price and terms.
+- **Customer service**: Hand it to AI: Answering common questions, day and night; sorting and routing tickets. AI drafts, a person checks: Complaint replies, tone checked; refunds within policy. Keep it human: Upset and angry customers; escalations and complex cases.
+- **Finance**: Hand it to AI: Matching invoices to purchase orders; sorting expenses and receipts. AI drafts, a person checks: Month-end reconciliations, signed off; cash flow forecasts. Keep it human: Big spending and pricing decisions; investigating errors and possible fraud.
+- **Operations**: Hand it to AI: Building shift rosters from staff availability; daily status reports. AI drafts, a person checks: Step-by-step procedures, checked by the team; comparing supplier quotes. Keep it human: Changing how the team works; supplier negotiations.
+- **Logistics**: Hand it to AI: Shipment status updates to customers; stock alerts and reorder flags. AI drafts, a person checks: Delivery routes, checked by dispatch; comparing carrier rates. Keep it human: Lost and damaged shipment claims; delays that need a decision on the spot.
+- **HR**: Hand it to AI: Answering policy and leave questions; scheduling interviews. AI drafts, a person checks: Job descriptions and job ads; shortlisting CVs, checked by you. Keep it human: Interviews and hiring decisions; performance and pay conversations.
+- **Tech**: Hand it to AI: Password resets and access requests; sorting IT helpdesk tickets. AI drafts, a person checks: New code, reviewed by a developer; technical documentation. Keep it human: Responding to security breaches; choosing systems and vendors.
+
+### Run your own audit this week
+1. Pick one department and list its weekly tasks.
+2. Sort each task: AI, AI drafts, or human.
+3. Hand one AI task over this month, and see what you get back.
+
+Start with the task your team complains about most. That's usually the repeated one.
+
+## RPA vs AI agents: the cheat sheet
+
+- Page: https://www.connectedcommons.co/resources/rpa-vs-ai-agents
+- Type: Free cheat sheet. Posted 11 Dec 2026. Topics: AI, Automation.
+- Free PDF: https://www.connectedcommons.co/files/resources/rpa-vs-ai-agents.pdf (One-page cheat sheet, A4)
+- Carousel slides (PDF): https://www.connectedcommons.co/files/resources/rpa-vs-ai-agents-slides.pdf
+
+Stop calling everything AI. One follows the recipe, the other thinks like a chef. Know which one you're buying before your next software purchase.
+
+If your software can't think for itself, it's RPA, not an AI agent. Both are useful, but they do very different jobs, and mixing them up is an expensive way to buy the wrong tool.
+
+### The kitchen rule
+- **RPA is a strict recipe follower.** Fast, exact, zero improvisation.
+- **An AI agent is an experienced chef.** It understands the goal, adapts to surprises and makes decisions.
+
+### RPA: digital muscle
+Software bots that copy human clicks and typing. Best for "if X happens, do Y" tasks. The catch: if a website button moves or a form changes, the bot can break.
+
+### AI agent: digital brain
+Smart tools that read messy information, reason through problems and work out the steps on their own. Best for tasks that need judgement, context or handling surprises.
+
+### The cheat sheet
+- **Use RPA when** the steps never change and your data is neat: spreadsheets, forms.
+- **Use an AI agent when** inputs are messy, like emails and PDFs, and every case is slightly different.
+
+### Same job, two ways
+- **Customer emails**: RPA does: Files every "Invoice" email and sends a standard receipt. An AI agent does: Reads an angry email, spots a double charge, drafts an apology.
+- **Weekly reports**: RPA does: Copies your sales numbers into a master sheet every Friday. An AI agent does: Spots a sudden sales dip and explains why it happened.
+- **New hire setup**: RPA does: Turns a finished HR form into the new hire's email and software login. An AI agent does: Answers "How do I claim expenses?" from your handbook.
+
+### Pro tip: use both together
+Let an AI agent read messy customer requests first, then pass the clean details to an RPA bot to update your billing system the same way every time. The agent handles the judgement, the bot handles the clicks.
+
+## Give your AI a job interview
+
+- Page: https://www.connectedcommons.co/resources/give-your-ai-a-job-interview
+- Type: Free checklist. Posted 10 Dec 2026. Topics: AI.
+- Free PDF: https://www.connectedcommons.co/files/resources/give-your-ai-a-job-interview.pdf (One-page checklist, A4)
+- Carousel slides (PDF): https://www.connectedcommons.co/files/resources/give-your-ai-a-job-interview-slides.pdf
+
+Would you hire someone without a job interview? A six-step checklist to test an AI tool on your real work before it goes live.
+
+AI tools can sound confident and still be wrong. In April 2025, the AI support bot of Cursor, a popular coding tool, told a customer they could only use one device per subscription. There was no such rule. Customers cancelled, and the company apologised and refunded the users affected.
+
+The fix is to interview your AI the way you'd interview a new hire, before your customers do it for you.
+
+### Your AI's job interview: 6 steps
+1. **Pick ONE job.** Not "handle customer service". One task, like answering refund questions. You can't interview for a job you haven't described.
+2. **Write the house rules.** Quote the real policy. Never promise discounts. Hand over to a person when unsure. That's your marking scheme.
+3. **Collect real questions.** Old emails, chats and tickets. Start small. Next to each one, the right answer, checked by someone who knows the job.
+4. **Add the nasty ones.** The angry customer. Another language. "Can I get a discount?" Things it should refuse. Tricky policy questions too. That's where Cursor's bot slipped.
+5. **Mark it two ways.** Hard rules: did it quote the real policy? Pass or fail. An AI judge marks the tone. You spot-check the judge.
+6. **Set a pass mark and keep interviewing.** New prompt or new model? Run the interview again before it goes live. Every real mistake becomes a new question.
+
+The free PDF includes a fill-in interview sheet: the one job, the house rules, how many real and nasty questions you've collected, your pass mark and the date of the last interview.
+
+## What are evals? The lie detector test for AI
+
+- Page: https://www.connectedcommons.co/resources/what-are-ai-evals
+- Type: Carousel. Posted 9 Dec 2026. Topics: AI.
+- Carousel slides (PDF): https://www.connectedcommons.co/files/resources/what-are-ai-evals-slides.pdf
+
+Your AI passed the demo. Evals prove it works on your data, your edge cases and your rules, before it meets a real customer.
+
+"It worked when I tested it on my laptop" are famous last words in software. Your AI passed the demo. Now how do you stop it from inventing a 90% discount on a live customer call?
+
+### Why AI needs testing differently
+Normal software is predictable: 2 + 2 always equals 4. AI isn't. Ask it the same question twice and you might get a brilliant answer, a dad joke, or a made-up legal clause. "It looked fine when I tried it" doesn't survive real customers.
+
+### Meet evals (evaluations)
+Automated stress tests built for messy reality. They don't check if the AI sounds smart. They prove it works on your data, your edge cases and your rules.
+
+Think of it like a driving test. Public benchmarks are a multiple-choice quiz in a quiet classroom. Evals are parallel parking a delivery van in the rain while someone yells directions in three languages.
+
+### How evals work
+1. **The golden dataset.** You don't test on clean data. Use blurry scanned receipts, angry emails and half-broken spreadsheets, each paired with the right answer, checked by a human.
+2. **Grade it two ways.** Hard rules in code: right format? Real policy number? Pass or fail. Then an AI judge, a second, stricter AI, marks the reasoning against a checklist.
+3. **The bouncer.** Fix one prompt and you can quietly break three others. So every time someone changes a prompt or swaps the model, the tests run again before anything goes live. If the score drops, access denied.
+
+No evals means praying in production. With evals, you ship AI you can actually trust. Ready to build your first one? See [Give your AI a job interview](https://www.connectedcommons.co/resources/give-your-ai-a-job-interview).
+
+## What is a Forward Deployed Engineer (FDE)?
+
+- Page: https://www.connectedcommons.co/resources/what-is-a-forward-deployed-engineer
+- Type: Carousel. Posted 8 Dec 2026. Topics: AI, Tech careers.
+- Carousel slides (PDF): https://www.connectedcommons.co/files/resources/what-is-a-forward-deployed-engineer-slides.pdf
+
+The fastest-growing job in AI doesn't build AI. It makes AI work inside real companies. What an FDE does, in plain words.
+
+Every AI demo looks like magic. Then it chokes on a 2009 spreadsheet. MIT (2025): 95% of company AI pilots show no measurable return. The Forward Deployed Engineer is the job that closes that gap.
+
+### An FDE, in plain words
+Forward Deployed Engineers work inside the customer's messy reality until the AI actually works. They sit with your team, learn how the work really runs, and shape the AI to fit.
+
+### Two kinds of chef
+- **Premade software:** a restaurant meal, maybe not your taste.
+- **An FDE:** a chef cooking at your house, from your fridge.
+
+### Know your roles
+- **Sales engineer:** convinces you the AI can fly.
+- **Solutions architect:** draws a pretty diagram of the wings.
+- **FDE:** fixes the engine mid-air and lands it.
+
+### Why "forward deployed"?
+It's a military term for the front lines. Except FDEs dodge old databases, broken connections between systems and "Can it just read our PDFs?"
+
+### Why it matters
+FDE job postings grew over 8x in a year (Indeed, April 2026). Buying an AI model is easy. Making it work in real life is the hard part.
+
+Next: how do you prove the AI won't go rogue on Tuesday? See [What are evals?](https://www.connectedcommons.co/resources/what-are-ai-evals)
+
+More: https://www.connectedcommons.co/llms.txt

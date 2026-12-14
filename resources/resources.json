@@ -1,0 +1,170 @@
+{
+  "site": "https://www.connectedcommons.co",
+  "newsletterEndpoint": "https://script.google.com/macros/s/AKfycbyJPPX2GlzXLowum4t7qnLN8uwmFvyamDYDczWHJ76DTP-yYG0KKc0eBVSxseSm0dI-jw/exec",
+  "whatsapp": "https://wa.me/6580349668?text=Hi%20Ron%2C%20I%20read%20one%20of%20your%20guides%20and%20I'd%20like%20to%20talk%20about%20our%20business.",
+  "featured": "where-ai-fits-in-your-company",
+  "items": [
+    {
+      "slug": "where-ai-fits-in-your-company",
+      "title": "Where AI fits in your company",
+      "label": "Free PDF",
+      "description": "Eight departments, one rule: what to hand to AI, what AI drafts for a person to check, and what stays human. A free one-page guide.",
+      "datePosted": "2026-12-13",
+      "topics": [
+        "AI",
+        "Operations"
+      ],
+      "cover": "where-ai-fits-in-your-company",
+      "coverAlt": "First page of the Where AI fits in your company guide: a table of eight departments sorted into AI, AI drafts and human",
+      "download": {
+        "file": "where-ai-fits-in-your-company.pdf",
+        "name": "Where AI fits in your company - Connected Commons.pdf",
+        "what": "One-page PDF, A4"
+      },
+      "slides": {
+        "dir": "where-ai-fits-in-your-company",
+        "count": 8,
+        "title": "The AI audit, as a carousel",
+        "pdf": "where-ai-fits-in-your-company-slides.pdf"
+      },
+      "intro": [
+        "Most teams try AI one tool at a time. This one-page guide looks at the whole company instead: marketing, sales, customer service, finance, operations, logistics, HR and tech.",
+        "For every department it sorts the work into three piles: repeated, rule-based work you can hand to AI; work AI can draft but a person must check; and the judgement that stays human."
+      ],
+      "body": "## The one rule\n- **Hand it to AI:** repeated, rule-based work.\n- **AI drafts, a person checks:** work that needs a second look.\n- **Keep it human:** judgement, trust and accountability.\n\n## Department by department\n| Department | Hand it to AI | AI drafts, a person checks | Keep it human |\n| Marketing | Resizing one post for every platform; weekly reports from ad and social data | Captions, emails and blog drafts; headline and campaign ideas | Brand voice and positioning; final approval on anything public |\n| Sales | Lead research before a call; CRM updates and call notes | Outreach emails, personalised by you; proposals and quotes, prices checked | Discovery calls and client needs; negotiating price and terms |\n| Customer service | Answering common questions, day and night; sorting and routing tickets | Complaint replies, tone checked; refunds within policy | Upset and angry customers; escalations and complex cases |\n| Finance | Matching invoices to purchase orders; sorting expenses and receipts | Month-end reconciliations, signed off; cash flow forecasts | Big spending and pricing decisions; investigating errors and possible fraud |\n| Operations | Building shift rosters from staff availability; daily status reports | Step-by-step procedures, checked by the team; comparing supplier quotes | Changing how the team works; supplier negotiations |\n| Logistics | Shipment status updates to customers; stock alerts and reorder flags | Delivery routes, checked by dispatch; comparing carrier rates | Lost and damaged shipment claims; delays that need a decision on the spot |\n| HR | Answering policy and leave questions; scheduling interviews | Job descriptions and job ads; shortlisting CVs, checked by you | Interviews and hiring decisions; performance and pay conversations |\n| Tech | Password resets and access requests; sorting IT helpdesk tickets | New code, reviewed by a developer; technical documentation | Responding to security breaches; choosing systems and vendors |\n\n## Run your own audit this week\n1. Pick one department and list its weekly tasks.\n2. Sort each task: AI, AI drafts, or human.\n3. Hand one AI task over this month, and see what you get back.\n\nStart with the task your team complains about most. That's usually the repeated one."
+    },
+    {
+      "slug": "give-your-ai-a-job-interview",
+      "title": "Give your AI a job interview",
+      "label": "Free checklist",
+      "description": "Would you hire someone without a job interview? A six-step checklist to test an AI tool on your real work before it goes live.",
+      "datePosted": "2026-12-10",
+      "topics": [
+        "AI"
+      ],
+      "cover": "give-your-ai-a-job-interview-carousel",
+      "coverAlt": "Carousel cover: Would you hire someone without a job interview?",
+      "download": {
+        "file": "give-your-ai-a-job-interview.pdf",
+        "name": "Give your AI a job interview - Connected Commons.pdf",
+        "what": "One-page checklist, A4",
+        "cover": "give-your-ai-a-job-interview"
+      },
+      "slides": {
+        "dir": "give-your-ai-a-job-interview",
+        "count": 10,
+        "title": "The carousel",
+        "pdf": "give-your-ai-a-job-interview-slides.pdf"
+      },
+      "intro": [
+        "AI tools can sound confident and still be wrong. In April 2025, the AI support bot of Cursor, a popular coding tool, told a customer they could only use one device per subscription. There was no such rule. Customers cancelled, and the company apologised and refunded the users affected.",
+        "The fix is to interview your AI the way you'd interview a new hire, before your customers do it for you."
+      ],
+      "body": "## Your AI's job interview: 6 steps\n1. **Pick ONE job.** Not \"handle customer service\". One task, like answering refund questions. You can't interview for a job you haven't described.\n2. **Write the house rules.** Quote the real policy. Never promise discounts. Hand over to a person when unsure. That's your marking scheme.\n3. **Collect real questions.** Old emails, chats and tickets. Start small. Next to each one, the right answer, checked by someone who knows the job.\n4. **Add the nasty ones.** The angry customer. Another language. \"Can I get a discount?\" Things it should refuse. Tricky policy questions too. That's where Cursor's bot slipped.\n5. **Mark it two ways.** Hard rules: did it quote the real policy? Pass or fail. An AI judge marks the tone. You spot-check the judge.\n6. **Set a pass mark and keep interviewing.** New prompt or new model? Run the interview again before it goes live. Every real mistake becomes a new question.\n\nThe free PDF includes a fill-in interview sheet: the one job, the house rules, how many real and nasty questions you've collected, your pass mark and the date of the last interview."
+    },
+    {
+      "slug": "rpa-vs-ai-agents",
+      "title": "RPA vs AI agents: the cheat sheet",
+      "label": "Free cheat sheet",
+      "description": "Stop calling everything AI. One follows the recipe, the other thinks like a chef. Know which one you're buying before your next software purchase.",
+      "datePosted": "2026-12-11",
+      "topics": [
+        "AI",
+        "Automation"
+      ],
+      "cover": "rpa-vs-ai-agents-carousel",
+      "coverAlt": "Carousel cover: Stop calling everything AI, with a box labelled AI Agent and Actually RPA",
+      "download": {
+        "file": "rpa-vs-ai-agents.pdf",
+        "name": "RPA vs AI agents cheat sheet - Connected Commons.pdf",
+        "what": "One-page cheat sheet, A4",
+        "cover": "rpa-vs-ai-agents"
+      },
+      "slides": {
+        "dir": "rpa-vs-ai-agents",
+        "count": 11,
+        "title": "The carousel",
+        "pdf": "rpa-vs-ai-agents-slides.pdf"
+      },
+      "intro": [
+        "If your software can't think for itself, it's RPA, not an AI agent. Both are useful, but they do very different jobs, and mixing them up is an expensive way to buy the wrong tool."
+      ],
+      "body": "## The kitchen rule\n- **RPA is a strict recipe follower.** Fast, exact, zero improvisation.\n- **An AI agent is an experienced chef.** It understands the goal, adapts to surprises and makes decisions.\n\n## RPA: digital muscle\nSoftware bots that copy human clicks and typing. Best for \"if X happens, do Y\" tasks. The catch: if a website button moves or a form changes, the bot can break.\n\n## AI agent: digital brain\nSmart tools that read messy information, reason through problems and work out the steps on their own. Best for tasks that need judgement, context or handling surprises.\n\n## The cheat sheet\n- **Use RPA when** the steps never change and your data is neat: spreadsheets, forms.\n- **Use an AI agent when** inputs are messy, like emails and PDFs, and every case is slightly different.\n\n## Same job, two ways\n| Job | RPA does | An AI agent does |\n| Customer emails | Files every \"Invoice\" email and sends a standard receipt | Reads an angry email, spots a double charge, drafts an apology |\n| Weekly reports | Copies your sales numbers into a master sheet every Friday | Spots a sudden sales dip and explains why it happened |\n| New hire setup | Turns a finished HR form into the new hire's email and software login | Answers \"How do I claim expenses?\" from your handbook |\n\n## Pro tip: use both together\nLet an AI agent read messy customer requests first, then pass the clean details to an RPA bot to update your billing system the same way every time. The agent handles the judgement, the bot handles the clicks."
+    },
+    {
+      "slug": "what-are-ai-evals",
+      "title": "What are evals? The lie detector test for AI",
+      "label": "Carousel",
+      "description": "Your AI passed the demo. Evals prove it works on your data, your edge cases and your rules, before it meets a real customer.",
+      "datePosted": "2026-12-09",
+      "topics": [
+        "AI"
+      ],
+      "cover": "what-are-ai-evals",
+      "coverAlt": "Carousel cover: It worked when I tested it on my laptop are famous last words in software development",
+      "slides": {
+        "dir": "what-are-ai-evals",
+        "count": 9,
+        "title": "The carousel",
+        "pdf": "what-are-ai-evals-slides.pdf"
+      },
+      "intro": [
+        "\"It worked when I tested it on my laptop\" are famous last words in software. Your AI passed the demo. Now how do you stop it from inventing a 90% discount on a live customer call?"
+      ],
+      "body": "## Why AI needs testing differently\nNormal software is predictable: 2 + 2 always equals 4. AI isn't. Ask it the same question twice and you might get a brilliant answer, a dad joke, or a made-up legal clause. \"It looked fine when I tried it\" doesn't survive real customers.\n\n## Meet evals (evaluations)\nAutomated stress tests built for messy reality. They don't check if the AI sounds smart. They prove it works on your data, your edge cases and your rules.\n\nThink of it like a driving test. Public benchmarks are a multiple-choice quiz in a quiet classroom. Evals are parallel parking a delivery van in the rain while someone yells directions in three languages.\n\n## How evals work\n1. **The golden dataset.** You don't test on clean data. Use blurry scanned receipts, angry emails and half-broken spreadsheets, each paired with the right answer, checked by a human.\n2. **Grade it two ways.** Hard rules in code: right format? Real policy number? Pass or fail. Then an AI judge, a second, stricter AI, marks the reasoning against a checklist.\n3. **The bouncer.** Fix one prompt and you can quietly break three others. So every time someone changes a prompt or swaps the model, the tests run again before anything goes live. If the score drops, access denied.\n\nNo evals means praying in production. With evals, you ship AI you can actually trust. Ready to build your first one? See [Give your AI a job interview](/resources/give-your-ai-a-job-interview)."
+    },
+    {
+      "slug": "what-is-a-forward-deployed-engineer",
+      "title": "What is a Forward Deployed Engineer (FDE)?",
+      "label": "Carousel",
+      "description": "The fastest-growing job in AI doesn't build AI. It makes AI work inside real companies. What an FDE does, in plain words.",
+      "datePosted": "2026-12-08",
+      "topics": [
+        "AI",
+        "Tech careers"
+      ],
+      "cover": "what-is-a-forward-deployed-engineer",
+      "coverAlt": "Carousel cover: The fastest-growing job in AI doesn't actually build AI",
+      "slides": {
+        "dir": "what-is-a-forward-deployed-engineer",
+        "count": 10,
+        "title": "The carousel",
+        "pdf": "what-is-a-forward-deployed-engineer-slides.pdf"
+      },
+      "intro": [
+        "Every AI demo looks like magic. Then it chokes on a 2009 spreadsheet. MIT (2025): 95% of company AI pilots show no measurable return. The Forward Deployed Engineer is the job that closes that gap."
+      ],
+      "body": "## An FDE, in plain words\nForward Deployed Engineers work inside the customer's messy reality until the AI actually works. They sit with your team, learn how the work really runs, and shape the AI to fit.\n\n## Two kinds of chef\n- **Premade software:** a restaurant meal, maybe not your taste.\n- **An FDE:** a chef cooking at your house, from your fridge.\n\n## Know your roles\n- **Sales engineer:** convinces you the AI can fly.\n- **Solutions architect:** draws a pretty diagram of the wings.\n- **FDE:** fixes the engine mid-air and lands it.\n\n## Why \"forward deployed\"?\nIt's a military term for the front lines. Except FDEs dodge old databases, broken connections between systems and \"Can it just read our PDFs?\"\n\n## Why it matters\nFDE job postings grew over 8x in a year (Indeed, April 2026). Buying an AI model is easy. Making it work in real life is the hard part.\n\nNext: how do you prove the AI won't go rogue on Tuesday? See [What are evals?](/resources/what-are-ai-evals)"
+    },
+    {
+      "slug": "one-week-firefighting-check",
+      "title": "The one-week firefighting check",
+      "label": "Free worksheet",
+      "description": "You don't run out of ideas, you run out of uninterrupted hours. A fill-in worksheet to find the fires that keep coming back and put them out for good.",
+      "datePosted": "2026-12-26",
+      "publishFrom": "2026-12-26",
+      "topics": [
+        "Operations"
+      ],
+      "cover": "one-week-firefighting-check-carousel",
+      "coverAlt": "Carousel cover: New goals for 2027. Same fires by February?",
+      "download": {
+        "file": "one-week-firefighting-check.pdf",
+        "name": "The one-week firefighting check - Connected Commons.pdf",
+        "what": "One-page fill-in worksheet, A4",
+        "cover": "one-week-firefighting-check"
+      },
+      "slides": {
+        "dir": "one-week-firefighting-check",
+        "count": 11,
+        "title": "The carousel",
+        "pdf": "one-week-firefighting-check-slides.pdf"
+      },
+      "intro": [
+        "New goals, same fires? Before you buy another tool or hire another head, spend one week finding out where your time actually goes."
+      ],
+      "body": "## 1. Tally every interruption for 5 days\nA paper note or a phone memo is fine. Three columns only: who asked, what broke, minutes lost.\n\n## 2. Sort every repeat fire into 3 piles\n- **Fix: keeps breaking.** Fix it once at the source. Same error on every invoice? Repair the template instead of patching invoices every Friday.\n- **Hand off: needs judgement, not yours.** Hand it off with a dollar ceiling. Staff waiting on you for every small refund? Set a clear limit. Under it, they decide and log it.\n- **Automate: identical every time.** Automate the copy-paste questions. Typing \"what time do you close?\" every afternoon isn't customer service. Let a saved auto-reply answer it.\n\n## 3. Kill one repeat fire per week\nIgnore one-off freakouts. Rank by tally count and start at the top.\n\nYou don't need more hours. You need fewer fires with your name on them."
+    }
+  ],
+  "calendar": "https://calendar.app.google/2oHBsRx1rrcdJVNP6"
+}

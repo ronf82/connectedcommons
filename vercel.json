@@ -51,6 +51,12 @@
       ]
     },
     {
+      "source": "/resources.md",
+      "headers": [
+        { "key": "Link", "value": "<https://www.connectedcommons.co/resources>; rel=\"canonical\"" }
+      ]
+    },
+    {
       "source": "/llms-full.txt",
       "headers": [
         { "key": "X-Robots-Tag", "value": "noindex" }
