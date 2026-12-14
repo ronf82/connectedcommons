@@ -59,6 +59,9 @@ Content sources on Google Drive: finished carousels in `My Drive\Completed Conte
 5. **Test:** `python -I tools/test-resources.py` (needs the preview server; emails to the real Google Sheet are intercepted, never sent).
    The card counts in the test match the current list; update them when you add items.
 6. **Show Ron, then commit and push the branch only after his OK.** Vercel publishes `main`.
+7. **After it goes live, test the live site too:** `$env:RESOURCES_BASE='https://www.connectedcommons.co'; python -I tools/test-resources.py`.
+   The local preview ignores `.vercelignore` and `vercel.json`. On 2026-12-14 the live check caught `files/` being ignored
+   (every download was 404; Vercel doesn't honour `!` exceptions there) and Vercel's own Content-Disposition renaming the PDFs.
 
 ## Scheduled
 
