@@ -57,6 +57,12 @@
       ]
     },
     {
+      "source": "/files/resources/(.*)\\.pdf",
+      "headers": [
+        { "key": "Content-Disposition", "value": "attachment" }
+      ]
+    },
+    {
       "source": "/llms-full.txt",
       "headers": [
         { "key": "X-Robots-Tag", "value": "noindex" }
