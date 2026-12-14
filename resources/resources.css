@@ -101,6 +101,17 @@ h1.r-item-title{font-size:clamp(32px,4.4vw,52px);margin-top:14px}
 .r-dlbox p{margin:0 0 16px;color:var(--slate)}
 @media (max-width:560px){.r-dlbox{grid-template-columns:minmax(0,1fr)}.r-dlbox img{max-width:130px}}
 
+/* Follow on TikTok */
+.r-follow{display:inline-flex;align-items:center;gap:8px}
+.r-follow svg{flex:none}
+.r-follow-line{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:18px 0 0;color:var(--alabaster);font-size:15px}
+.r-signup-alt{margin:14px 0 0;font-size:15px;color:var(--alabaster)}
+.r-signup-alt a{color:var(--yellow)}
+.r-followbox{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;max-width:760px;margin:48px 0 0;padding:24px 28px;background:#fff;border:1px solid var(--alabaster);border-radius:22px;box-shadow:0 8px 24px rgba(36,36,35,.07)}
+.r-followbox h2{font-size:22px;letter-spacing:-.02em;margin:8px 0 6px;color:var(--dark)}
+.r-followbox p{margin:0;color:var(--slate)}
+.r-followbox .eyebrow{color:var(--cyan-deep)}
+
 .r-slides{margin-top:64px}
 .r-slides-head{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin-bottom:20px}
 .r-slides-head h2{font-size:clamp(22px,2.6vw,28px);letter-spacing:-.025em;color:var(--dark)}

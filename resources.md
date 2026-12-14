@@ -7,6 +7,9 @@ url: https://www.connectedcommons.co/resources
 
 Practical guides on AI and operations from Connected Commons, for small and growing businesses in Singapore and Southeast Asia. Every guide is free to download, with no sign-up needed. Leaving an email (optional) adds you to the newsletter, and you can unsubscribe any time.
 
+More carousels on TikTok: https://www.tiktok.com/@rftechstuff
+
+
 ## Where AI fits in your company
 
 - Page: https://www.connectedcommons.co/resources/where-ai-fits-in-your-company

@@ -16,7 +16,7 @@ Ron Foo is a Singapore-based go-to-market and business development consultant wh
 - **Sectors:** Banking, real estate, logistics, software, outsourcing
 - **Languages:** English and Chinese
 - **Also known as:** Foo Chuanrong
-- **Profiles:** [LinkedIn](https://www.linkedin.com/in/ron-foo/) · [TikTok](https://www.tiktok.com/@rfstuff)
+- **Profiles:** [LinkedIn](https://www.linkedin.com/in/ron-foo/) · [TikTok](https://www.tiktok.com/@rftechstuff)
 
 ## Career
 

@@ -48,7 +48,7 @@ Plain-text copies of each page, with the same content as the web pages:
 - WhatsApp: +65 8034 9668 (https://wa.me/6580349668)
 - Book a call: https://calendar.app.google/2oHBsRx1rrcdJVNP6
 - LinkedIn (Ron Foo): https://www.linkedin.com/in/ron-foo/
-- TikTok: https://www.tiktok.com/@rfstuff
+- TikTok: https://www.tiktok.com/@rftechstuff
 
 # Full site content
 
@@ -312,7 +312,7 @@ Ron Foo is a Singapore-based go-to-market and business development consultant wh
 - **Sectors:** Banking, real estate, logistics, software, outsourcing
 - **Languages:** English and Chinese
 - **Also known as:** Foo Chuanrong
-- **Profiles:** [LinkedIn](https://www.linkedin.com/in/ron-foo/) · [TikTok](https://www.tiktok.com/@rfstuff)
+- **Profiles:** [LinkedIn](https://www.linkedin.com/in/ron-foo/) · [TikTok](https://www.tiktok.com/@rftechstuff)
 
 ## Career
 
@@ -634,6 +634,9 @@ Source: https://www.connectedcommons.co/resources
 # Free guides for growing businesses
 
 Practical guides on AI and operations from Connected Commons, for small and growing businesses in Singapore and Southeast Asia. Every guide is free to download, with no sign-up needed. Leaving an email (optional) adds you to the newsletter, and you can unsubscribe any time.
+
+More carousels on TikTok: https://www.tiktok.com/@rftechstuff
+
 
 ## Where AI fits in your company
 

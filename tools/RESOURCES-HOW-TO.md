@@ -63,6 +63,13 @@ Content sources on Google Drive: finished carousels in `My Drive\Completed Conte
    The local preview ignores `.vercelignore` and `vercel.json`. On 2026-12-14 the live check caught `files/` being ignored
    (every download was 404; Vercel doesn't honour `!` exceptions there) and Vercel's own Content-Disposition renaming the PDFs.
 
+## Follow on TikTok
+
+`tiktok` and `tiktokHandle` at the top of `resources.json` (Ron's account: @rftechstuff, confirmed 2026-12-14; the old
+@rfstuff links were wrong) drive three "Follow on TikTok" spots: a button in the hub header, a line in the newsletter strip,
+and a box under the slides on every item page. Remove `tiktok` to hide them all. The site footer's TikTok icon comes
+from `faq.html` (hand-edited pages: faq, index, ron-foo and their .md copies, llms.txt).
+
 ## Scheduled
 
 - **26 Dec 2026:** `one-week-firefighting-check` (worksheet + carousel) has `publishFrom: 2026-12-26`. On or after that day, run step 3,

@@ -59,6 +59,17 @@ with sync_playwright() as p:
             r=pg.request.get(B+src)
             if r.status!=200: bad.append((u,src,r.status))
     ok(not bad,f'all images and files load on {len(dict.fromkeys(pages))} pages {bad[:5]}')
+    # Follow on TikTok (@rftechstuff), and no old @rfstuff links anywhere
+    TT='https://www.tiktok.com/@rftechstuff'
+    pg.goto(B+'/resources/')
+    ok(pg.locator(f'.r-hero a[data-follow=tiktok][href="{TT}"]').count()==1,'hub header has Follow @rftechstuff')
+    ok(pg.locator(f'.r-signup a[data-follow=tiktok][href="{TT}"]').count()==1,'newsletter strip has Follow @rftechstuff')
+    pg.goto(B+'/resources/ai-audit-finance/')
+    ok(pg.locator(f'.r-followbox a[data-follow=tiktok][href="{TT}"]').count()==1,'item page has the follow box')
+    old=[]
+    for u in ['/','/faq','/ron-foo','/pricing','/resources/','/resources/ai-audit-finance/']:
+        pg.goto(B+u); old+=[(u,h) for h in pg.eval_on_selector_all('a[href*="tiktok.com"]','els=>els.map(e=>e.href)') if '@rfstuff' in h]
+    ok(not old,f'no links to the old @rfstuff {old[:3]}')
     # homepage still renders with the new link
     pg.goto(B+'/'); pg.wait_for_timeout(2500)
     ok(pg.locator('a[href="/resources"]').count()>=1,'homepage shows Resources link')

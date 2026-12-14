@@ -163,6 +163,12 @@ function dialog() {
 </dialog>`;
 }
 
+// "Follow on TikTok": the account comes from resources.json (tiktok, tiktokHandle); the icon is faq.html's footer TikTok icon.
+const TIKTOK_ICON = (faq.match(/<a href="https:\/\/www\.tiktok\.com[^>]*>(<svg[\s\S]*?<\/svg>)/) || [])[1] || '';
+const followLink = (label, cls = '') => data.tiktok
+  ? `<a${cls ? ` class="${cls}"` : ''} href="${esc(data.tiktok)}" target="_blank" rel="noopener me" data-follow="tiktok">${label}</a>` : '';
+const followButton = cls => followLink(`${TIKTOK_ICON}<span>Follow ${esc(data.tiktokHandle || 'us')} on TikTok</span>`, `${cls} r-follow`);
+
 const dlButton = (it, label = 'Download free', cls = 'btn btn-primary') =>
   `<a class="${cls}" href="${fileUrl(it.download.file)}" download="${esc(it.download.name)}" data-dl data-resource="${esc(it.slug)}">${label}</a>`;
 const slidesButton = (it, cls) =>
@@ -196,6 +202,7 @@ const hubBody = `<section class="band dots-dark r-hero">
     <p class="eyebrow">Resources</p>
     <h1 style="margin-top:16px">Free guides for <span class="mark">growing businesses</span>.</h1>
     <p class="lead">Practical guides on AI and operations, so your team spends less time firefighting and more time growing. Free to download, no sign-up needed.</p>
+    ${data.tiktok ? `<p class="r-follow-line">More bite-size carousels on TikTok. ${followButton('btn btn-ghost r-btn-sm')}</p>` : ''}
     <div class="r-filters" role="group" aria-label="Filter resources">
       ${chips}
     </div>
@@ -233,6 +240,7 @@ function signup() {
       <p class="eyebrow">Newsletter</p>
       <h2 id="signup-title" style="margin-top:12px">New guides, <span class="mark">in your inbox</span>.</h2>
       <p class="lead">Occasional tips and new guides from Connected Commons. Unsubscribe any time. See our <a href="/privacy-policy">Privacy Policy</a>.</p>
+      ${data.tiktok ? `<p class="r-signup-alt">Prefer TikTok? ${followLink(`Follow ${esc(data.tiktokHandle)}`)} for new carousels.</p>` : ''}
     </div>
     <form class="r-signup-form" data-signup novalidate>
       <label class="r-sr" for="signup-email">Email</label>
@@ -317,6 +325,14 @@ ${md(it.body)}
     </article>
     ${dlBox}
     ${slidesHtml}
+    ${data.tiktok ? `<aside class="r-followbox" aria-label="Follow on TikTok">
+      <div>
+        <p class="eyebrow">On TikTok</p>
+        <h2>Liked this? There's more on TikTok.</h2>
+        <p>Bite-size carousels on AI and operations for growing businesses.</p>
+      </div>
+      ${followButton('btn btn-primary')}
+    </aside>` : ''}
     <section class="r-more" aria-labelledby="more-title">
       <h2 id="more-title">More like this</h2>
       <ul class="r-grid r-grid-3">
@@ -365,6 +381,7 @@ url: ${SITE}/resources
 # Free guides for growing businesses
 
 Practical guides on AI and operations from Connected Commons, for small and growing businesses in Singapore and Southeast Asia. Every guide is free to download, with no sign-up needed. Leaving an email (optional) adds you to the newsletter, and you can unsubscribe any time.
+${data.tiktok ? `\nMore carousels on TikTok: ${data.tiktok}\n` : ''}
 
 ${items.map(it => `## ${it.title}
 
