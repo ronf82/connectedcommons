@@ -31,7 +31,7 @@
         "Most teams try AI one tool at a time. This one-page guide looks at the whole company instead: marketing, sales, customer service, finance, operations, logistics, HR and tech.",
         "For every department it sorts the work into three piles: repeated, rule-based work you can hand to AI; work AI can draft but a person must check; and the judgement that stays human."
       ],
-      "body": "## The one rule\n- **Hand it to AI:** repeated, rule-based work.\n- **AI drafts, a person checks:** work that needs a second look.\n- **Keep it human:** judgement, trust and accountability.\n\n## Department by department\n| Department | Hand it to AI | AI drafts, a person checks | Keep it human |\n| Marketing | Resizing one post for every platform; weekly reports from ad and social data | Captions, emails and blog drafts; headline and campaign ideas | Brand voice and positioning; final approval on anything public |\n| Sales | Lead research before a call; CRM updates and call notes | Outreach emails, personalised by you; proposals and quotes, prices checked | Discovery calls and client needs; negotiating price and terms |\n| Customer service | Answering common questions, day and night; sorting and routing tickets | Complaint replies, tone checked; refunds within policy | Upset and angry customers; escalations and complex cases |\n| Finance | Matching invoices to purchase orders; sorting expenses and receipts | Month-end reconciliations, signed off; cash flow forecasts | Big spending and pricing decisions; investigating errors and possible fraud |\n| Operations | Building shift rosters from staff availability; daily status reports | Step-by-step procedures, checked by the team; comparing supplier quotes | Changing how the team works; supplier negotiations |\n| Logistics | Shipment status updates to customers; stock alerts and reorder flags | Delivery routes, checked by dispatch; comparing carrier rates | Lost and damaged shipment claims; delays that need a decision on the spot |\n| HR | Answering policy and leave questions; scheduling interviews | Job descriptions and job ads; shortlisting CVs, checked by you | Interviews and hiring decisions; performance and pay conversations |\n| Tech | Password resets and access requests; sorting IT helpdesk tickets | New code, reviewed by a developer; technical documentation | Responding to security breaches; choosing systems and vendors |\n\n## Run your own audit this week\n1. Pick one department and list its weekly tasks.\n2. Sort each task: AI, AI drafts, or human.\n3. Hand one AI task over this month, and see what you get back.\n\nStart with the task your team complains about most. That's usually the repeated one."
+      "body": "## The one rule\n- **Hand it to AI:** repeated, rule-based work.\n- **AI drafts, a person checks:** work that needs a second look.\n- **Keep it human:** judgement, trust and accountability.\n\n## Department by department\n| Department | Hand it to AI | AI drafts, a person checks | Keep it human |\n| Marketing | Resizing one post for every platform; weekly reports from ad and social data | Captions, emails and blog drafts; headline and campaign ideas | Brand voice and positioning; final approval on anything public |\n| Sales | Lead research before a call; CRM updates and call notes | Outreach emails, personalised by you; proposals and quotes, prices checked | Discovery calls and client needs; negotiating price and terms |\n| Customer service | Answering common questions, day and night; sorting and routing tickets | Complaint replies, tone checked; refunds within policy | Upset and angry customers; escalations and complex cases |\n| Finance | Matching invoices to purchase orders; sorting expenses and receipts | Month-end reconciliations, signed off; cash flow forecasts | Big spending and pricing decisions; investigating errors and possible fraud |\n| Operations | Building shift rosters from staff availability; daily status reports | Step-by-step procedures, checked by the team; comparing supplier quotes | Changing how the team works; supplier negotiations |\n| Logistics | Shipment status updates to customers; stock alerts and reorder flags | Delivery routes, checked by dispatch; comparing carrier rates | Lost and damaged shipment claims; delays that need a decision on the spot |\n| HR | Answering policy and leave questions; scheduling interviews | Job descriptions and job ads; shortlisting CVs, checked by you | Interviews and hiring decisions; performance and pay conversations |\n| Tech | Password resets and access requests; sorting IT helpdesk tickets | New code, reviewed by a developer; technical documentation | Responding to security breaches; choosing systems and vendors |\n\n## Each department in depth\nOne carousel per department, with a real example and a survey figure.\n- [The AI audit: marketing](/resources/ai-audit-marketing)\n- [The AI audit: sales](/resources/ai-audit-sales)\n- [The AI audit: customer service](/resources/ai-audit-customer-service)\n- [The AI audit: finance](/resources/ai-audit-finance)\n- [The AI audit: operations](/resources/ai-audit-operations)\n- [The AI audit: logistics](/resources/ai-audit-logistics)\n- [The AI audit: HR](/resources/ai-audit-hr)\n- [The AI audit: tech](/resources/ai-audit-tech)\n\n## Run your own audit this week\n1. Pick one department and list its weekly tasks.\n2. Sort each task: AI, AI drafts, or human.\n3. Hand one AI task over this month, and see what you get back.\n\nStart with the task your team complains about most. That's usually the repeated one."
     },
     {
       "slug": "give-your-ai-a-job-interview",
@@ -164,6 +164,206 @@
         "New goals, same fires? Before you buy another tool or hire another head, spend one week finding out where your time actually goes."
       ],
       "body": "## 1. Tally every interruption for 5 days\nA paper note or a phone memo is fine. Three columns only: who asked, what broke, minutes lost.\n\n## 2. Sort every repeat fire into 3 piles\n- **Fix: keeps breaking.** Fix it once at the source. Same error on every invoice? Repair the template instead of patching invoices every Friday.\n- **Hand off: needs judgement, not yours.** Hand it off with a dollar ceiling. Staff waiting on you for every small refund? Set a clear limit. Under it, they decide and log it.\n- **Automate: identical every time.** Automate the copy-paste questions. Typing \"what time do you close?\" every afternoon isn't customer service. Let a saved auto-reply answer it.\n\n## 3. Kill one repeat fire per week\nIgnore one-off freakouts. Rank by tally count and start at the top.\n\nYou don't need more hours. You need fewer fires with your name on them."
+    },
+    {
+      "slug": "ai-audit-marketing",
+      "title": "The AI audit: marketing",
+      "label": "Carousel",
+      "description": "What to hand to AI in marketing, what AI drafts for a person to check, and what stays human. With a real example from Kraft Heinz.",
+      "datePosted": "2026-12-07",
+      "topics": [
+        "AI",
+        "AI audit",
+        "Marketing"
+      ],
+      "cover": "ai-audit-marketing",
+      "coverAlt": "Carousel cover: Give the grunt work to the algorithm. Keep the taste—assuming you had any to begin with",
+      "slides": {
+        "dir": "ai-audit-marketing",
+        "count": 10,
+        "title": "The carousel",
+        "pdf": "ai-audit-marketing-slides.pdf"
+      },
+      "intro": [
+        "Give the grunt work to the algorithm. Keep the taste—assuming you had any to begin with.",
+        "Jokes aside: this carousel sorts everyday marketing work into three piles. What AI should handle, what needs a second look, and what stays human."
+      ],
+      "body": "## How to sort any marketing task\n- **Hand it to AI:** repeated, rule-based work.\n- **AI drafts, a person checks:** work that needs a second look.\n- **Keep it human:** taste and judgement.\n\n## The full marketing audit\n| Pile | Tasks |\n| Hand it to AI | Resizing one post for every platform; weekly reports from ad and social data; clips and summaries from videos and webinars |\n| AI drafts, a person checks | Captions, emails and blog drafts; headline and campaign ideas; product visuals, checked against the brand |\n| Keep it human | Brand voice and positioning; final approval on anything public; partnerships and creator deals |\n\n## Real example: Kraft Heinz, 2025\nIts in-house AI tool cut new product content from eight weeks to as little as eight hours.\n\nReported by Google Cloud, 2025.\n\n## Where marketers see the most value\nTwo-thirds of the AI uses marketers rate most promising are templated work: copywriting, editing, social posts.\n\nSource: BCG, 2025.\n\n**AI handles the volume. People handle the taste.**\n\n## The whole AI audit\n- [Where AI fits in your company](/resources/where-ai-fits-in-your-company): all eight departments on one page, free PDF.\n- [The AI audit: sales](/resources/ai-audit-sales)\n- [The AI audit: customer service](/resources/ai-audit-customer-service)\n- [The AI audit: finance](/resources/ai-audit-finance)\n- [The AI audit: operations](/resources/ai-audit-operations)\n- [The AI audit: logistics](/resources/ai-audit-logistics)\n- [The AI audit: HR](/resources/ai-audit-hr)\n- [The AI audit: tech](/resources/ai-audit-tech)"
+    },
+    {
+      "slug": "ai-audit-sales",
+      "title": "The AI audit: sales",
+      "label": "Carousel",
+      "description": "What to hand to AI in sales, what AI drafts for a person to check, and what stays human. With a real example from Salesforce.",
+      "datePosted": "2026-12-07",
+      "topics": [
+        "AI",
+        "AI audit",
+        "Sales"
+      ],
+      "cover": "ai-audit-sales",
+      "coverAlt": "Carousel cover: AI sends the 12 follow-up emails. Humans absorb the rejection face-to-face",
+      "slides": {
+        "dir": "ai-audit-sales",
+        "count": 10,
+        "title": "The carousel",
+        "pdf": "ai-audit-sales-slides.pdf"
+      },
+      "intro": [
+        "AI sends the 12 follow-up emails. Humans absorb the rejection face-to-face.",
+        "Jokes aside: this carousel sorts everyday sales work into three piles. What AI should handle, what needs a second look, and what stays human."
+      ],
+      "body": "## How to sort any sales task\n- **Hand it to AI:** repeated, rule-based work.\n- **AI drafts, a person checks:** work that needs a second look.\n- **Keep it human:** trust and relationships.\n\n## The full sales audit\n| Pile | Tasks |\n| Hand it to AI | Lead research before a call; CRM updates and call notes; reminders and meeting booking |\n| AI drafts, a person checks | Outreach emails, personalised by you; proposals and quotes, prices checked; pipeline forecasts and deals at risk |\n| Keep it human | Discovery calls and client needs; negotiating price and terms; closing and key accounts |\n\n## Real example: Salesforce, 2025\nIts AI sales agent worked over 43,000 dormant leads and generated $1.7 million in new pipeline.\n\nReported by Salesforce, 2025.\n\n## Where sellers save time\n38% of sellers who use AI for lead research save over 1.5 hours a week.\n\nSource: LinkedIn, March 2025.\n\n**AI does the chasing. People do the closing.**\n\n## The whole AI audit\n- [Where AI fits in your company](/resources/where-ai-fits-in-your-company): all eight departments on one page, free PDF.\n- [The AI audit: marketing](/resources/ai-audit-marketing)\n- [The AI audit: customer service](/resources/ai-audit-customer-service)\n- [The AI audit: finance](/resources/ai-audit-finance)\n- [The AI audit: operations](/resources/ai-audit-operations)\n- [The AI audit: logistics](/resources/ai-audit-logistics)\n- [The AI audit: HR](/resources/ai-audit-hr)\n- [The AI audit: tech](/resources/ai-audit-tech)"
+    },
+    {
+      "slug": "ai-audit-customer-service",
+      "title": "The AI audit: customer service",
+      "label": "Carousel",
+      "description": "What to hand to AI in customer service, what AI drafts for a person to check, and what stays human. With a real example from Klarna.",
+      "datePosted": "2026-12-07",
+      "topics": [
+        "AI",
+        "AI audit",
+        "Customer service"
+      ],
+      "cover": "ai-audit-customer-service",
+      "coverAlt": "Carousel cover: AI handles the routine. Humans handle the people threatening to sue.",
+      "slides": {
+        "dir": "ai-audit-customer-service",
+        "count": 10,
+        "title": "The carousel",
+        "pdf": "ai-audit-customer-service-slides.pdf"
+      },
+      "intro": [
+        "AI handles the routine. Humans handle the people threatening to sue.",
+        "Jokes aside: this carousel sorts everyday customer service work into three piles. What AI should handle, what needs a second look, and what stays human."
+      ],
+      "body": "## How to sort any customer service task\n- **Hand it to AI:** repeated, rule-based work.\n- **AI drafts, a person checks:** work that needs a second look.\n- **Keep it human:** empathy and judgement.\n\n## The full customer service audit\n| Pile | Tasks |\n| Hand it to AI | Answering common questions, day and night; sorting and routing tickets; ticket summaries and case notes |\n| AI drafts, a person checks | Complaint replies, tone checked by you; refunds within policy; help articles from solved tickets |\n| Keep it human | Upset and angry customers; escalations and complex cases; win-back calls before a customer leaves |\n\n## Real example: Klarna, 2025\nAfter leaning on AI for customer service, it started hiring human agents again, so customers can always reach a person. \"There will always be a human if you want.\"\n\nSource: Klarna's CEO to Bloomberg, May 2025.\n\n## What service leaders are doing\n85% of service leaders are giving frontline agents new tasks and responsibilities.\n\nSource: Gartner survey of 321 service leaders, 2025.\n\n**AI clears the queue. People keep the customer.**\n\n## The whole AI audit\n- [Where AI fits in your company](/resources/where-ai-fits-in-your-company): all eight departments on one page, free PDF.\n- [The AI audit: marketing](/resources/ai-audit-marketing)\n- [The AI audit: sales](/resources/ai-audit-sales)\n- [The AI audit: finance](/resources/ai-audit-finance)\n- [The AI audit: operations](/resources/ai-audit-operations)\n- [The AI audit: logistics](/resources/ai-audit-logistics)\n- [The AI audit: HR](/resources/ai-audit-hr)\n- [The AI audit: tech](/resources/ai-audit-tech)"
+    },
+    {
+      "slug": "ai-audit-finance",
+      "title": "The AI audit: finance",
+      "label": "Carousel",
+      "description": "What to hand to AI in finance, what AI drafts for a person to check, and what stays human. With a real example from Asurion.",
+      "datePosted": "2026-12-07",
+      "topics": [
+        "AI",
+        "AI audit",
+        "Finance"
+      ],
+      "cover": "ai-audit-finance",
+      "coverAlt": "Carousel cover: AI reconciles the invoices. Humans invent a creative backstory for the \"miscellaneous\" expenses",
+      "slides": {
+        "dir": "ai-audit-finance",
+        "count": 10,
+        "title": "The carousel",
+        "pdf": "ai-audit-finance-slides.pdf"
+      },
+      "intro": [
+        "AI reconciles the invoices. Humans invent a creative backstory for the \"miscellaneous\" expenses.",
+        "Jokes aside: this carousel sorts everyday finance work into three piles. What AI should handle, what needs a second look, and what stays human."
+      ],
+      "body": "## How to sort any finance task\n- **Hand it to AI:** repeated, rule-based work.\n- **AI drafts, a person checks:** work that needs a second look.\n- **Keep it human:** judgement and accountability.\n\n## The full finance audit\n| Pile | Tasks |\n| Hand it to AI | Matching invoices to purchase orders; sorting expenses and receipts; reminders to late payers |\n| AI drafts, a person checks | Month-end reconciliations, signed off by you; cash flow forecasts; monthly reports for management |\n| Keep it human | Big spending and pricing decisions; explaining the numbers to the board and the bank; investigating errors and possible fraud |\n\n## Real example: Asurion, 2026\nIts finance team added an AI agent that fixes invoice mismatches, such as wrong item or purchase order numbers. Touchless invoice processing rose from below 20% to more than 70%.\n\nReported by Microsoft, 2026.\n\n## What finance teams are doing\n59% of finance leaders say their teams use AI. Accounts payable automation is one of the top uses.\n\nSource: Gartner survey of 183 finance leaders, 2025.\n\n**AI clears the paperwork. People sign their name to the numbers.**\n\n## The whole AI audit\n- [Where AI fits in your company](/resources/where-ai-fits-in-your-company): all eight departments on one page, free PDF.\n- [The AI audit: marketing](/resources/ai-audit-marketing)\n- [The AI audit: sales](/resources/ai-audit-sales)\n- [The AI audit: customer service](/resources/ai-audit-customer-service)\n- [The AI audit: operations](/resources/ai-audit-operations)\n- [The AI audit: logistics](/resources/ai-audit-logistics)\n- [The AI audit: HR](/resources/ai-audit-hr)\n- [The AI audit: tech](/resources/ai-audit-tech)"
+    },
+    {
+      "slug": "ai-audit-operations",
+      "title": "The AI audit: operations",
+      "label": "Carousel",
+      "description": "What to hand to AI in operations, what AI drafts for a person to check, and what stays human. With a real example from Walmart.",
+      "datePosted": "2026-12-07",
+      "topics": [
+        "AI",
+        "AI audit",
+        "Operations"
+      ],
+      "cover": "ai-audit-operations",
+      "coverAlt": "Carousel cover: AI schedules the shifts. Humans mediate the bloodbath when everyone wants Friday off",
+      "slides": {
+        "dir": "ai-audit-operations",
+        "count": 10,
+        "title": "The carousel",
+        "pdf": "ai-audit-operations-slides.pdf"
+      },
+      "intro": [
+        "AI schedules the shifts. Humans mediate the bloodbath when everyone wants Friday off.",
+        "Jokes aside: this carousel sorts everyday operations work into three piles. What AI should handle, what needs a second look, and what stays human."
+      ],
+      "body": "## How to sort any operations task\n- **Hand it to AI:** repeated, rule-based work.\n- **AI drafts, a person checks:** work that needs a second look.\n- **Keep it human:** judgement and leadership.\n\n## The full operations audit\n| Pile | Tasks |\n| Hand it to AI | Building shift rosters from staff availability; sorting maintenance and facilities requests; daily status reports from your dashboards |\n| AI drafts, a person checks | Step-by-step procedures, checked by the team; comparing supplier quotes; staffing forecasts for busy periods |\n| Keep it human | Changing how the team works; supplier negotiations; safety incidents and urgent calls |\n\n## Real example: Walmart, 2025\nStore team leads got an AI tool that sorts and recommends each shift's tasks, starting with overnight stocking. Shift planning time fell from 90 minutes to 30, by team leads' own estimate.\n\nSource: Walmart, June 2025.\n\n## How far operations teams have got\n57% of operations and supply chain leaders have AI partly or fully built into their operations.\n\nSource: PwC survey of 610 operations leaders, 2025.\n\n**AI runs the routine. People run the team.**\n\n## The whole AI audit\n- [Where AI fits in your company](/resources/where-ai-fits-in-your-company): all eight departments on one page, free PDF.\n- [The AI audit: marketing](/resources/ai-audit-marketing)\n- [The AI audit: sales](/resources/ai-audit-sales)\n- [The AI audit: customer service](/resources/ai-audit-customer-service)\n- [The AI audit: finance](/resources/ai-audit-finance)\n- [The AI audit: logistics](/resources/ai-audit-logistics)\n- [The AI audit: HR](/resources/ai-audit-hr)\n- [The AI audit: tech](/resources/ai-audit-tech)"
+    },
+    {
+      "slug": "ai-audit-logistics",
+      "title": "The AI audit: logistics",
+      "label": "Carousel",
+      "description": "What to hand to AI in logistics, what AI drafts for a person to check, and what stays human. With a real example from UPS.",
+      "datePosted": "2026-12-07",
+      "topics": [
+        "AI",
+        "AI audit",
+        "Logistics"
+      ],
+      "cover": "ai-audit-logistics",
+      "coverAlt": "Carousel cover: AI answers \"Where is my parcel?\" Humans figure out which ditch the driver threw it into",
+      "slides": {
+        "dir": "ai-audit-logistics",
+        "count": 10,
+        "title": "The carousel",
+        "pdf": "ai-audit-logistics-slides.pdf"
+      },
+      "intro": [
+        "AI answers \"Where is my parcel?\" Humans figure out which ditch the driver threw it into.",
+        "Jokes aside: this carousel sorts everyday logistics work into three piles. What AI should handle, what needs a second look, and what stays human."
+      ],
+      "body": "## How to sort any logistics task\n- **Hand it to AI:** repeated, rule-based work.\n- **AI drafts, a person checks:** work that needs a second look.\n- **Keep it human:** judgement on the ground.\n\n## The full logistics audit\n| Pile | Tasks |\n| Hand it to AI | Shipment status updates to customers; stock alerts and reorder flags; customs and shipping paperwork |\n| AI drafts, a person checks | Delivery routes, checked by dispatch; comparing carrier rates; demand forecasts for stock |\n| Keep it human | Lost and damaged shipment claims; carrier and supplier relationships; delays that need a decision on the spot |\n\n## Real example: UPS, 2025\nCustoms filings jumped as global trade rules changed. UPS expanded its use of AI to keep up. \"We expanded AI usage to manage a more than 300% increase in our customs brokerage filings.\"\n\nSource: UPS letter to shareowners, 2025 annual report.\n\n## How far logistics firms have got\nAbout 40% of logistics providers use AI beyond pilots. Only about 1 in 10 have it built into core operations.\n\nSource: BCG and Alpega survey of 180+ logistics firms, 2026.\n\n**AI tracks every shipment. People fix what goes wrong.**\n\n## The whole AI audit\n- [Where AI fits in your company](/resources/where-ai-fits-in-your-company): all eight departments on one page, free PDF.\n- [The AI audit: marketing](/resources/ai-audit-marketing)\n- [The AI audit: sales](/resources/ai-audit-sales)\n- [The AI audit: customer service](/resources/ai-audit-customer-service)\n- [The AI audit: finance](/resources/ai-audit-finance)\n- [The AI audit: operations](/resources/ai-audit-operations)\n- [The AI audit: HR](/resources/ai-audit-hr)\n- [The AI audit: tech](/resources/ai-audit-tech)"
+    },
+    {
+      "slug": "ai-audit-hr",
+      "title": "The AI audit: HR",
+      "label": "Carousel",
+      "description": "What to hand to AI in HR, what AI drafts for a person to check, and what stays human. With a real example from IBM.",
+      "datePosted": "2026-12-07",
+      "topics": [
+        "AI",
+        "AI audit",
+        "HR"
+      ],
+      "cover": "ai-audit-hr",
+      "coverAlt": "Carousel cover: Automate the onboarding. Keep a human around to escort them out with a cardboard box",
+      "slides": {
+        "dir": "ai-audit-hr",
+        "count": 10,
+        "title": "The carousel",
+        "pdf": "ai-audit-hr-slides.pdf"
+      },
+      "intro": [
+        "Automate the onboarding. Keep a human around to escort them out with a cardboard box.",
+        "Jokes aside: this carousel sorts everyday HR work into three piles. What AI should handle, what needs a second look, and what stays human."
+      ],
+      "body": "## How to sort any HR task\n- **Hand it to AI:** repeated, rule-based work.\n- **AI drafts, a person checks:** work that needs a second look.\n- **Keep it human:** fairness and empathy.\n\n## The full HR audit\n| Pile | Tasks |\n| Hand it to AI | Answering policy and leave questions; scheduling interviews; onboarding paperwork and checklists |\n| AI drafts, a person checks | Job descriptions and job ads; shortlisting CVs, checked by you; training plans for new hires |\n| Keep it human | Interviews and hiring decisions; performance and pay conversations; complaints, conflicts and exits |\n\n## Real example: IBM, 2025\nAskHR, IBM's AI assistant, became the front door for all HR requests, from benefits questions to transfer requests. It handled more than 16 million employee messages in 2025, about 39,000 a day.\n\nSource: IBM case study, 2025.\n\n## What HR leaders are seeing\n88% of HR leaders say their organisations have not yet seen significant business value from AI tools.\n\nSource: Gartner, October 2025.\n\n**AI handles the admin. People handle the people.**\n\n## The whole AI audit\n- [Where AI fits in your company](/resources/where-ai-fits-in-your-company): all eight departments on one page, free PDF.\n- [The AI audit: marketing](/resources/ai-audit-marketing)\n- [The AI audit: sales](/resources/ai-audit-sales)\n- [The AI audit: customer service](/resources/ai-audit-customer-service)\n- [The AI audit: finance](/resources/ai-audit-finance)\n- [The AI audit: operations](/resources/ai-audit-operations)\n- [The AI audit: logistics](/resources/ai-audit-logistics)\n- [The AI audit: tech](/resources/ai-audit-tech)"
+    },
+    {
+      "slug": "ai-audit-tech",
+      "title": "The AI audit: tech",
+      "label": "Carousel",
+      "description": "What to hand to AI in tech, what AI drafts for a person to check, and what stays human. With a real example from Google.",
+      "datePosted": "2026-12-07",
+      "topics": [
+        "AI",
+        "AI audit",
+        "Tech"
+      ],
+      "cover": "ai-audit-tech",
+      "coverAlt": "Carousel cover: AI resets the forgotten password. Humans interrogate the VP who clicked a link from the Scam Bot",
+      "slides": {
+        "dir": "ai-audit-tech",
+        "count": 10,
+        "title": "The carousel",
+        "pdf": "ai-audit-tech-slides.pdf"
+      },
+      "intro": [
+        "AI resets the forgotten password. Humans interrogate the VP who clicked a link from the Scam Bot.",
+        "Jokes aside: this carousel sorts everyday tech work into three piles. What AI should handle, what needs a second look, and what stays human."
+      ],
+      "body": "## How to sort any tech task\n- **Hand it to AI:** repeated, rule-based work.\n- **AI drafts, a person checks:** work that needs a second look.\n- **Keep it human:** accountability and security.\n\n## The full tech audit\n| Pile | Tasks |\n| Hand it to AI | Password resets and access requests; sorting IT helpdesk tickets; watching system alerts and logs |\n| AI drafts, a person checks | New code, reviewed by a developer; technical documentation; security alerts, checked before action |\n| Keep it human | Responding to security breaches; choosing systems and vendors; who gets access to sensitive data |\n\n## Real example: Google, 2026\nMost of Google's new code is now written by AI, with engineers supervising the work. 75% of Google's new code is AI-generated, up from 25% in 2024.\n\nSource: Sundar Pichai, reported by Semafor, April 2026.\n\n## What developers are saying\n84% of developers use or plan to use AI tools. 46% distrust the accuracy of what those tools produce.\n\nSource: Stack Overflow Developer Survey, 2025.\n\n**AI writes the first draft. People own what ships.**\n\n## The whole AI audit\n- [Where AI fits in your company](/resources/where-ai-fits-in-your-company): all eight departments on one page, free PDF.\n- [The AI audit: marketing](/resources/ai-audit-marketing)\n- [The AI audit: sales](/resources/ai-audit-sales)\n- [The AI audit: customer service](/resources/ai-audit-customer-service)\n- [The AI audit: finance](/resources/ai-audit-finance)\n- [The AI audit: operations](/resources/ai-audit-operations)\n- [The AI audit: logistics](/resources/ai-audit-logistics)\n- [The AI audit: HR](/resources/ai-audit-hr)"
     }
   ],
   "calendar": "https://calendar.app.google/2oHBsRx1rrcdJVNP6"

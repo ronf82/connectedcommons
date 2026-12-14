@@ -663,6 +663,17 @@ For every department it sorts the work into three piles: repeated, rule-based wo
 - **HR**: Hand it to AI: Answering policy and leave questions; scheduling interviews. AI drafts, a person checks: Job descriptions and job ads; shortlisting CVs, checked by you. Keep it human: Interviews and hiring decisions; performance and pay conversations.
 - **Tech**: Hand it to AI: Password resets and access requests; sorting IT helpdesk tickets. AI drafts, a person checks: New code, reviewed by a developer; technical documentation. Keep it human: Responding to security breaches; choosing systems and vendors.
 
+### Each department in depth
+One carousel per department, with a real example and a survey figure.
+- [The AI audit: marketing](https://www.connectedcommons.co/resources/ai-audit-marketing)
+- [The AI audit: sales](https://www.connectedcommons.co/resources/ai-audit-sales)
+- [The AI audit: customer service](https://www.connectedcommons.co/resources/ai-audit-customer-service)
+- [The AI audit: finance](https://www.connectedcommons.co/resources/ai-audit-finance)
+- [The AI audit: operations](https://www.connectedcommons.co/resources/ai-audit-operations)
+- [The AI audit: logistics](https://www.connectedcommons.co/resources/ai-audit-logistics)
+- [The AI audit: HR](https://www.connectedcommons.co/resources/ai-audit-hr)
+- [The AI audit: tech](https://www.connectedcommons.co/resources/ai-audit-tech)
+
 ### Run your own audit this week
 1. Pick one department and list its weekly tasks.
 2. Sort each task: AI, AI drafts, or human.
@@ -780,3 +791,355 @@ It's a military term for the front lines. Except FDEs dodge old databases, broke
 FDE job postings grew over 8x in a year (Indeed, April 2026). Buying an AI model is easy. Making it work in real life is the hard part.
 
 Next: how do you prove the AI won't go rogue on Tuesday? See [What are evals?](https://www.connectedcommons.co/resources/what-are-ai-evals)
+
+## The AI audit: marketing
+
+- Page: https://www.connectedcommons.co/resources/ai-audit-marketing
+- Type: Carousel. Posted 7 Dec 2026. Topics: AI, AI audit, Marketing.
+- Carousel slides (PDF): https://www.connectedcommons.co/files/resources/ai-audit-marketing-slides.pdf
+
+What to hand to AI in marketing, what AI drafts for a person to check, and what stays human. With a real example from Kraft Heinz.
+
+Give the grunt work to the algorithm. Keep the taste—assuming you had any to begin with.
+
+Jokes aside: this carousel sorts everyday marketing work into three piles. What AI should handle, what needs a second look, and what stays human.
+
+### How to sort any marketing task
+- **Hand it to AI:** repeated, rule-based work.
+- **AI drafts, a person checks:** work that needs a second look.
+- **Keep it human:** taste and judgement.
+
+### The full marketing audit
+- **Hand it to AI**: Tasks: Resizing one post for every platform; weekly reports from ad and social data; clips and summaries from videos and webinars.
+- **AI drafts, a person checks**: Tasks: Captions, emails and blog drafts; headline and campaign ideas; product visuals, checked against the brand.
+- **Keep it human**: Tasks: Brand voice and positioning; final approval on anything public; partnerships and creator deals.
+
+### Real example: Kraft Heinz, 2025
+Its in-house AI tool cut new product content from eight weeks to as little as eight hours.
+
+Reported by Google Cloud, 2025.
+
+### Where marketers see the most value
+Two-thirds of the AI uses marketers rate most promising are templated work: copywriting, editing, social posts.
+
+Source: BCG, 2025.
+
+**AI handles the volume. People handle the taste.**
+
+### The whole AI audit
+- [Where AI fits in your company](https://www.connectedcommons.co/resources/where-ai-fits-in-your-company): all eight departments on one page, free PDF.
+- [The AI audit: sales](https://www.connectedcommons.co/resources/ai-audit-sales)
+- [The AI audit: customer service](https://www.connectedcommons.co/resources/ai-audit-customer-service)
+- [The AI audit: finance](https://www.connectedcommons.co/resources/ai-audit-finance)
+- [The AI audit: operations](https://www.connectedcommons.co/resources/ai-audit-operations)
+- [The AI audit: logistics](https://www.connectedcommons.co/resources/ai-audit-logistics)
+- [The AI audit: HR](https://www.connectedcommons.co/resources/ai-audit-hr)
+- [The AI audit: tech](https://www.connectedcommons.co/resources/ai-audit-tech)
+
+## The AI audit: sales
+
+- Page: https://www.connectedcommons.co/resources/ai-audit-sales
+- Type: Carousel. Posted 7 Dec 2026. Topics: AI, AI audit, Sales.
+- Carousel slides (PDF): https://www.connectedcommons.co/files/resources/ai-audit-sales-slides.pdf
+
+What to hand to AI in sales, what AI drafts for a person to check, and what stays human. With a real example from Salesforce.
+
+AI sends the 12 follow-up emails. Humans absorb the rejection face-to-face.
+
+Jokes aside: this carousel sorts everyday sales work into three piles. What AI should handle, what needs a second look, and what stays human.
+
+### How to sort any sales task
+- **Hand it to AI:** repeated, rule-based work.
+- **AI drafts, a person checks:** work that needs a second look.
+- **Keep it human:** trust and relationships.
+
+### The full sales audit
+- **Hand it to AI**: Tasks: Lead research before a call; CRM updates and call notes; reminders and meeting booking.
+- **AI drafts, a person checks**: Tasks: Outreach emails, personalised by you; proposals and quotes, prices checked; pipeline forecasts and deals at risk.
+- **Keep it human**: Tasks: Discovery calls and client needs; negotiating price and terms; closing and key accounts.
+
+### Real example: Salesforce, 2025
+Its AI sales agent worked over 43,000 dormant leads and generated $1.7 million in new pipeline.
+
+Reported by Salesforce, 2025.
+
+### Where sellers save time
+38% of sellers who use AI for lead research save over 1.5 hours a week.
+
+Source: LinkedIn, March 2025.
+
+**AI does the chasing. People do the closing.**
+
+### The whole AI audit
+- [Where AI fits in your company](https://www.connectedcommons.co/resources/where-ai-fits-in-your-company): all eight departments on one page, free PDF.
+- [The AI audit: marketing](https://www.connectedcommons.co/resources/ai-audit-marketing)
+- [The AI audit: customer service](https://www.connectedcommons.co/resources/ai-audit-customer-service)
+- [The AI audit: finance](https://www.connectedcommons.co/resources/ai-audit-finance)
+- [The AI audit: operations](https://www.connectedcommons.co/resources/ai-audit-operations)
+- [The AI audit: logistics](https://www.connectedcommons.co/resources/ai-audit-logistics)
+- [The AI audit: HR](https://www.connectedcommons.co/resources/ai-audit-hr)
+- [The AI audit: tech](https://www.connectedcommons.co/resources/ai-audit-tech)
+
+## The AI audit: customer service
+
+- Page: https://www.connectedcommons.co/resources/ai-audit-customer-service
+- Type: Carousel. Posted 7 Dec 2026. Topics: AI, AI audit, Customer service.
+- Carousel slides (PDF): https://www.connectedcommons.co/files/resources/ai-audit-customer-service-slides.pdf
+
+What to hand to AI in customer service, what AI drafts for a person to check, and what stays human. With a real example from Klarna.
+
+AI handles the routine. Humans handle the people threatening to sue.
+
+Jokes aside: this carousel sorts everyday customer service work into three piles. What AI should handle, what needs a second look, and what stays human.
+
+### How to sort any customer service task
+- **Hand it to AI:** repeated, rule-based work.
+- **AI drafts, a person checks:** work that needs a second look.
+- **Keep it human:** empathy and judgement.
+
+### The full customer service audit
+- **Hand it to AI**: Tasks: Answering common questions, day and night; sorting and routing tickets; ticket summaries and case notes.
+- **AI drafts, a person checks**: Tasks: Complaint replies, tone checked by you; refunds within policy; help articles from solved tickets.
+- **Keep it human**: Tasks: Upset and angry customers; escalations and complex cases; win-back calls before a customer leaves.
+
+### Real example: Klarna, 2025
+After leaning on AI for customer service, it started hiring human agents again, so customers can always reach a person. "There will always be a human if you want."
+
+Source: Klarna's CEO to Bloomberg, May 2025.
+
+### What service leaders are doing
+85% of service leaders are giving frontline agents new tasks and responsibilities.
+
+Source: Gartner survey of 321 service leaders, 2025.
+
+**AI clears the queue. People keep the customer.**
+
+### The whole AI audit
+- [Where AI fits in your company](https://www.connectedcommons.co/resources/where-ai-fits-in-your-company): all eight departments on one page, free PDF.
+- [The AI audit: marketing](https://www.connectedcommons.co/resources/ai-audit-marketing)
+- [The AI audit: sales](https://www.connectedcommons.co/resources/ai-audit-sales)
+- [The AI audit: finance](https://www.connectedcommons.co/resources/ai-audit-finance)
+- [The AI audit: operations](https://www.connectedcommons.co/resources/ai-audit-operations)
+- [The AI audit: logistics](https://www.connectedcommons.co/resources/ai-audit-logistics)
+- [The AI audit: HR](https://www.connectedcommons.co/resources/ai-audit-hr)
+- [The AI audit: tech](https://www.connectedcommons.co/resources/ai-audit-tech)
+
+## The AI audit: finance
+
+- Page: https://www.connectedcommons.co/resources/ai-audit-finance
+- Type: Carousel. Posted 7 Dec 2026. Topics: AI, AI audit, Finance.
+- Carousel slides (PDF): https://www.connectedcommons.co/files/resources/ai-audit-finance-slides.pdf
+
+What to hand to AI in finance, what AI drafts for a person to check, and what stays human. With a real example from Asurion.
+
+AI reconciles the invoices. Humans invent a creative backstory for the "miscellaneous" expenses.
+
+Jokes aside: this carousel sorts everyday finance work into three piles. What AI should handle, what needs a second look, and what stays human.
+
+### How to sort any finance task
+- **Hand it to AI:** repeated, rule-based work.
+- **AI drafts, a person checks:** work that needs a second look.
+- **Keep it human:** judgement and accountability.
+
+### The full finance audit
+- **Hand it to AI**: Tasks: Matching invoices to purchase orders; sorting expenses and receipts; reminders to late payers.
+- **AI drafts, a person checks**: Tasks: Month-end reconciliations, signed off by you; cash flow forecasts; monthly reports for management.
+- **Keep it human**: Tasks: Big spending and pricing decisions; explaining the numbers to the board and the bank; investigating errors and possible fraud.
+
+### Real example: Asurion, 2026
+Its finance team added an AI agent that fixes invoice mismatches, such as wrong item or purchase order numbers. Touchless invoice processing rose from below 20% to more than 70%.
+
+Reported by Microsoft, 2026.
+
+### What finance teams are doing
+59% of finance leaders say their teams use AI. Accounts payable automation is one of the top uses.
+
+Source: Gartner survey of 183 finance leaders, 2025.
+
+**AI clears the paperwork. People sign their name to the numbers.**
+
+### The whole AI audit
+- [Where AI fits in your company](https://www.connectedcommons.co/resources/where-ai-fits-in-your-company): all eight departments on one page, free PDF.
+- [The AI audit: marketing](https://www.connectedcommons.co/resources/ai-audit-marketing)
+- [The AI audit: sales](https://www.connectedcommons.co/resources/ai-audit-sales)
+- [The AI audit: customer service](https://www.connectedcommons.co/resources/ai-audit-customer-service)
+- [The AI audit: operations](https://www.connectedcommons.co/resources/ai-audit-operations)
+- [The AI audit: logistics](https://www.connectedcommons.co/resources/ai-audit-logistics)
+- [The AI audit: HR](https://www.connectedcommons.co/resources/ai-audit-hr)
+- [The AI audit: tech](https://www.connectedcommons.co/resources/ai-audit-tech)
+
+## The AI audit: operations
+
+- Page: https://www.connectedcommons.co/resources/ai-audit-operations
+- Type: Carousel. Posted 7 Dec 2026. Topics: AI, AI audit, Operations.
+- Carousel slides (PDF): https://www.connectedcommons.co/files/resources/ai-audit-operations-slides.pdf
+
+What to hand to AI in operations, what AI drafts for a person to check, and what stays human. With a real example from Walmart.
+
+AI schedules the shifts. Humans mediate the bloodbath when everyone wants Friday off.
+
+Jokes aside: this carousel sorts everyday operations work into three piles. What AI should handle, what needs a second look, and what stays human.
+
+### How to sort any operations task
+- **Hand it to AI:** repeated, rule-based work.
+- **AI drafts, a person checks:** work that needs a second look.
+- **Keep it human:** judgement and leadership.
+
+### The full operations audit
+- **Hand it to AI**: Tasks: Building shift rosters from staff availability; sorting maintenance and facilities requests; daily status reports from your dashboards.
+- **AI drafts, a person checks**: Tasks: Step-by-step procedures, checked by the team; comparing supplier quotes; staffing forecasts for busy periods.
+- **Keep it human**: Tasks: Changing how the team works; supplier negotiations; safety incidents and urgent calls.
+
+### Real example: Walmart, 2025
+Store team leads got an AI tool that sorts and recommends each shift's tasks, starting with overnight stocking. Shift planning time fell from 90 minutes to 30, by team leads' own estimate.
+
+Source: Walmart, June 2025.
+
+### How far operations teams have got
+57% of operations and supply chain leaders have AI partly or fully built into their operations.
+
+Source: PwC survey of 610 operations leaders, 2025.
+
+**AI runs the routine. People run the team.**
+
+### The whole AI audit
+- [Where AI fits in your company](https://www.connectedcommons.co/resources/where-ai-fits-in-your-company): all eight departments on one page, free PDF.
+- [The AI audit: marketing](https://www.connectedcommons.co/resources/ai-audit-marketing)
+- [The AI audit: sales](https://www.connectedcommons.co/resources/ai-audit-sales)
+- [The AI audit: customer service](https://www.connectedcommons.co/resources/ai-audit-customer-service)
+- [The AI audit: finance](https://www.connectedcommons.co/resources/ai-audit-finance)
+- [The AI audit: logistics](https://www.connectedcommons.co/resources/ai-audit-logistics)
+- [The AI audit: HR](https://www.connectedcommons.co/resources/ai-audit-hr)
+- [The AI audit: tech](https://www.connectedcommons.co/resources/ai-audit-tech)
+
+## The AI audit: logistics
+
+- Page: https://www.connectedcommons.co/resources/ai-audit-logistics
+- Type: Carousel. Posted 7 Dec 2026. Topics: AI, AI audit, Logistics.
+- Carousel slides (PDF): https://www.connectedcommons.co/files/resources/ai-audit-logistics-slides.pdf
+
+What to hand to AI in logistics, what AI drafts for a person to check, and what stays human. With a real example from UPS.
+
+AI answers "Where is my parcel?" Humans figure out which ditch the driver threw it into.
+
+Jokes aside: this carousel sorts everyday logistics work into three piles. What AI should handle, what needs a second look, and what stays human.
+
+### How to sort any logistics task
+- **Hand it to AI:** repeated, rule-based work.
+- **AI drafts, a person checks:** work that needs a second look.
+- **Keep it human:** judgement on the ground.
+
+### The full logistics audit
+- **Hand it to AI**: Tasks: Shipment status updates to customers; stock alerts and reorder flags; customs and shipping paperwork.
+- **AI drafts, a person checks**: Tasks: Delivery routes, checked by dispatch; comparing carrier rates; demand forecasts for stock.
+- **Keep it human**: Tasks: Lost and damaged shipment claims; carrier and supplier relationships; delays that need a decision on the spot.
+
+### Real example: UPS, 2025
+Customs filings jumped as global trade rules changed. UPS expanded its use of AI to keep up. "We expanded AI usage to manage a more than 300% increase in our customs brokerage filings."
+
+Source: UPS letter to shareowners, 2025 annual report.
+
+### How far logistics firms have got
+About 40% of logistics providers use AI beyond pilots. Only about 1 in 10 have it built into core operations.
+
+Source: BCG and Alpega survey of 180+ logistics firms, 2026.
+
+**AI tracks every shipment. People fix what goes wrong.**
+
+### The whole AI audit
+- [Where AI fits in your company](https://www.connectedcommons.co/resources/where-ai-fits-in-your-company): all eight departments on one page, free PDF.
+- [The AI audit: marketing](https://www.connectedcommons.co/resources/ai-audit-marketing)
+- [The AI audit: sales](https://www.connectedcommons.co/resources/ai-audit-sales)
+- [The AI audit: customer service](https://www.connectedcommons.co/resources/ai-audit-customer-service)
+- [The AI audit: finance](https://www.connectedcommons.co/resources/ai-audit-finance)
+- [The AI audit: operations](https://www.connectedcommons.co/resources/ai-audit-operations)
+- [The AI audit: HR](https://www.connectedcommons.co/resources/ai-audit-hr)
+- [The AI audit: tech](https://www.connectedcommons.co/resources/ai-audit-tech)
+
+## The AI audit: HR
+
+- Page: https://www.connectedcommons.co/resources/ai-audit-hr
+- Type: Carousel. Posted 7 Dec 2026. Topics: AI, AI audit, HR.
+- Carousel slides (PDF): https://www.connectedcommons.co/files/resources/ai-audit-hr-slides.pdf
+
+What to hand to AI in HR, what AI drafts for a person to check, and what stays human. With a real example from IBM.
+
+Automate the onboarding. Keep a human around to escort them out with a cardboard box.
+
+Jokes aside: this carousel sorts everyday HR work into three piles. What AI should handle, what needs a second look, and what stays human.
+
+### How to sort any HR task
+- **Hand it to AI:** repeated, rule-based work.
+- **AI drafts, a person checks:** work that needs a second look.
+- **Keep it human:** fairness and empathy.
+
+### The full HR audit
+- **Hand it to AI**: Tasks: Answering policy and leave questions; scheduling interviews; onboarding paperwork and checklists.
+- **AI drafts, a person checks**: Tasks: Job descriptions and job ads; shortlisting CVs, checked by you; training plans for new hires.
+- **Keep it human**: Tasks: Interviews and hiring decisions; performance and pay conversations; complaints, conflicts and exits.
+
+### Real example: IBM, 2025
+AskHR, IBM's AI assistant, became the front door for all HR requests, from benefits questions to transfer requests. It handled more than 16 million employee messages in 2025, about 39,000 a day.
+
+Source: IBM case study, 2025.
+
+### What HR leaders are seeing
+88% of HR leaders say their organisations have not yet seen significant business value from AI tools.
+
+Source: Gartner, October 2025.
+
+**AI handles the admin. People handle the people.**
+
+### The whole AI audit
+- [Where AI fits in your company](https://www.connectedcommons.co/resources/where-ai-fits-in-your-company): all eight departments on one page, free PDF.
+- [The AI audit: marketing](https://www.connectedcommons.co/resources/ai-audit-marketing)
+- [The AI audit: sales](https://www.connectedcommons.co/resources/ai-audit-sales)
+- [The AI audit: customer service](https://www.connectedcommons.co/resources/ai-audit-customer-service)
+- [The AI audit: finance](https://www.connectedcommons.co/resources/ai-audit-finance)
+- [The AI audit: operations](https://www.connectedcommons.co/resources/ai-audit-operations)
+- [The AI audit: logistics](https://www.connectedcommons.co/resources/ai-audit-logistics)
+- [The AI audit: tech](https://www.connectedcommons.co/resources/ai-audit-tech)
+
+## The AI audit: tech
+
+- Page: https://www.connectedcommons.co/resources/ai-audit-tech
+- Type: Carousel. Posted 7 Dec 2026. Topics: AI, AI audit, Tech.
+- Carousel slides (PDF): https://www.connectedcommons.co/files/resources/ai-audit-tech-slides.pdf
+
+What to hand to AI in tech, what AI drafts for a person to check, and what stays human. With a real example from Google.
+
+AI resets the forgotten password. Humans interrogate the VP who clicked a link from the Scam Bot.
+
+Jokes aside: this carousel sorts everyday tech work into three piles. What AI should handle, what needs a second look, and what stays human.
+
+### How to sort any tech task
+- **Hand it to AI:** repeated, rule-based work.
+- **AI drafts, a person checks:** work that needs a second look.
+- **Keep it human:** accountability and security.
+
+### The full tech audit
+- **Hand it to AI**: Tasks: Password resets and access requests; sorting IT helpdesk tickets; watching system alerts and logs.
+- **AI drafts, a person checks**: Tasks: New code, reviewed by a developer; technical documentation; security alerts, checked before action.
+- **Keep it human**: Tasks: Responding to security breaches; choosing systems and vendors; who gets access to sensitive data.
+
+### Real example: Google, 2026
+Most of Google's new code is now written by AI, with engineers supervising the work. 75% of Google's new code is AI-generated, up from 25% in 2024.
+
+Source: Sundar Pichai, reported by Semafor, April 2026.
+
+### What developers are saying
+84% of developers use or plan to use AI tools. 46% distrust the accuracy of what those tools produce.
+
+Source: Stack Overflow Developer Survey, 2025.
+
+**AI writes the first draft. People own what ships.**
+
+### The whole AI audit
+- [Where AI fits in your company](https://www.connectedcommons.co/resources/where-ai-fits-in-your-company): all eight departments on one page, free PDF.
+- [The AI audit: marketing](https://www.connectedcommons.co/resources/ai-audit-marketing)
+- [The AI audit: sales](https://www.connectedcommons.co/resources/ai-audit-sales)
+- [The AI audit: customer service](https://www.connectedcommons.co/resources/ai-audit-customer-service)
+- [The AI audit: finance](https://www.connectedcommons.co/resources/ai-audit-finance)
+- [The AI audit: operations](https://www.connectedcommons.co/resources/ai-audit-operations)
+- [The AI audit: logistics](https://www.connectedcommons.co/resources/ai-audit-logistics)
+- [The AI audit: HR](https://www.connectedcommons.co/resources/ai-audit-hr)

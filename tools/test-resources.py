@@ -14,10 +14,10 @@ with sync_playwright() as p:
     logs=[];pg.on('console',lambda m: logs.append(m.text))
     pg.goto(B+'/resources/')
     vis=lambda: pg.eval_on_selector_all('#r-grid .r-card',"els=>els.filter(e=>!e.hidden).length")
-    ok(vis()==4,f'hub shows 4 cards in grid + featured (got {vis()})')
-    pg.click('.r-chip[data-filter=carousel]'); ok(vis()==4,f'Carousels filter shows 4 (got {vis()})')
+    ok(vis()==12,f'hub shows 12 cards in grid + featured (got {vis()})')
+    pg.click('.r-chip[data-filter=carousel]'); ok(vis()==12,f'Carousels filter shows 12 (got {vis()})')
     pg.click('.r-chip[data-filter=download]'); ok(vis()==2,f'Free downloads filter shows 2 (got {vis()})')
-    pg.click('.r-chip[data-filter=all]'); ok(vis()==4,'All restores 4')
+    pg.click('.r-chip[data-filter=all]'); ok(vis()==12,'All restores 12')
     # download box: invalid email, then no email
     pg.goto(B+'/resources/rpa-vs-ai-agents/')
     pg.click('.r-item-top a[data-dl]')
@@ -51,7 +51,7 @@ with sync_playwright() as p:
     ok("on the list" in pg.inner_text('.r-signup-msg'),'strip thanks valid email')
     # broken links/images on every page
     pages=['/resources/']+[a for a in pg.eval_on_selector_all('#r-grid a, .r-featured h2 a','els=>els.map(e=>e.getAttribute("href"))')]
-    ok(len(set(pages))==6,f'hub links to 5 item pages ({len(set(pages))-1})')
+    ok(len(set(pages))==14,f'hub links to 13 item pages ({len(set(pages))-1})')
     bad=[]
     for u in dict.fromkeys(pages):
         pg.goto(B+u.rstrip('/')+'/')
