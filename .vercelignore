@@ -6,7 +6,9 @@ image-originals/
 export/
 uploads/
 screenshots/
-files/
+# files/: only the free downloads in files/resources/ are published (the Resources page links to them)
+/files/*
+!/files/resources/
 assets/
 _ds/
 connected-commons-logo-assets/
