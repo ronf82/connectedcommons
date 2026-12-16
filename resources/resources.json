@@ -60,6 +60,9 @@
         "title": "The carousel",
         "pdf": "one-documents-journey-slides.pdf"
       },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@rftechstuff"
+      },
       "intro": [
         "Documents come in by email, WhatsApp and paper. Someone opens each one and types it into the system. It's slow, and one wrong digit costs money.",
         "This free guide follows one document from your inbox to your system. AI reads it and checks it against the booking. Clean ones go straight in; the odd ones go to your staff, with the original alongside."
