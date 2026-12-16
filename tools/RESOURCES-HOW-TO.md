@@ -80,3 +80,11 @@ from `faq.html` (hand-edited pages: faq, index, ron-foo and their .md copies, ll
 The download box and the newsletter strip post to the same Google Apps Script as the scorecard (`apps-script/Code.gs`,
 URL in `newsletterEndpoint`). Anything without `source=scorecard` lands in the Sheet's "Email list" tab with source
 `resources: <slug>` or `resources: newsletter`. The privacy policy already covers the email list.
+
+**Where the emails land (from 2026-12-16):** Google Sheet **"CC Website Sign-ups created 161226"** in hello@connectedcommons.co's
+Drive, folder Leads (tabs "Email list" and "Scorecard"). Its script is the Apps Script project **"CC Website leads"**
+(Extensions > Apps Script in that Sheet), deployed as a web app: Execute as Me (hello@), Who has access Anyone.
+The old form (before 2026-12-16) had disappeared and its emails were lost; the site test now checks the real form answers.
+Report emails are capped (one per address per day, 50 a day): see `MAX_REPORTS_PER_DAY` in `apps-script/Code.gs`.
+Changing `Code.gs` here does nothing on its own: paste it into the project, Save, then Deploy > Manage deployments >
+edit the existing deployment > New version (keeps the same URL).
