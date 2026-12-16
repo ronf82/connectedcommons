@@ -638,6 +638,44 @@ Practical guides on AI and operations from Connected Commons, for small and grow
 More carousels on TikTok: https://www.tiktok.com/@rftechstuff
 
 
+## One document's journey
+
+- Page: https://www.connectedcommons.co/resources/one-documents-journey
+- Type: Free PDF. Posted 16 Dec 2026. Topics: AI, Logistics, Operations.
+- Free PDF: https://www.connectedcommons.co/files/resources/one-documents-journey.pdf (6-page guide, A4)
+- Carousel slides (PDF): https://www.connectedcommons.co/files/resources/one-documents-journey-slides.pdf
+
+For freight forwarders: how AI takes the retyping off your team's desk, from inbox to system, with your staff still checking the odd ones. A free 6-page guide with typical budgets.
+
+Documents come in by email, WhatsApp and paper. Someone opens each one and types it into the system. It's slow, and one wrong digit costs money.
+
+This free guide follows one document from your inbox to your system. AI reads it and checks it against the booking. Clean ones go straight in; the odd ones go to your staff, with the original alongside.
+
+### One document's journey
+1. Arrives by email or WhatsApp.
+2. AI reads it.
+3. It checks against the booking.
+4. Your staff check the odd ones.
+5. It's in your system.
+
+### Inside the guide
+- **Where logistics teams lose time:** document entry, chasing shipment status, quotes and rate requests, driver and delivery admin, customs and compliance prep, billing and reconciliation, and a daily exception report.
+- **One document's journey, step by step:** what gets approved automatically, what goes to your staff, and the review screen.
+- **What's under the hood, in plain words:** nothing to install, and what really gets in the way.
+- **Budget, and where the money goes.**
+- **How a pilot works:** one workflow, fixed price, 2 to 4 weeks, and a clear before-and-after number.
+
+### Typical budget
+- **Pilot: one workflow, 2 to 4 weeks**: Typical range: S$3,000–9,000.
+- **Full workflow linked to your systems**: Typical range: S$12,000–37,500.
+- **Support and tweaks, every month**: Typical range: S$450–2,250.
+- **Running costs: AI usage, automation platform, hosting, every month**: Typical range: S$50–500.
+
+Typical ranges for Singapore small businesses, not a quote. The price depends on your documents, your volumes and the systems involved.
+
+### Related
+- [The AI audit: logistics](https://www.connectedcommons.co/resources/ai-audit-logistics)
+
 ## Where AI fits in your company
 
 - Page: https://www.connectedcommons.co/resources/where-ai-fits-in-your-company

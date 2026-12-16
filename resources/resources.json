@@ -36,6 +36,37 @@
       "body": "## The one rule\n- **Hand it to AI:** repeated, rule-based work.\n- **AI drafts, a person checks:** work that needs a second look.\n- **Keep it human:** judgement, trust and accountability.\n\n## Department by department\n| Department | Hand it to AI | AI drafts, a person checks | Keep it human |\n| Marketing | Resizing one post for every platform; weekly reports from ad and social data | Captions, emails and blog drafts; headline and campaign ideas | Brand voice and positioning; final approval on anything public |\n| Sales | Lead research before a call; CRM updates and call notes | Outreach emails, personalised by you; proposals and quotes, prices checked | Discovery calls and client needs; negotiating price and terms |\n| Customer service | Answering common questions, day and night; sorting and routing tickets | Complaint replies, tone checked; refunds within policy | Upset and angry customers; escalations and complex cases |\n| Finance | Matching invoices to purchase orders; sorting expenses and receipts | Month-end reconciliations, signed off; cash flow forecasts | Big spending and pricing decisions; investigating errors and possible fraud |\n| Operations | Building shift rosters from staff availability; daily status reports | Step-by-step procedures, checked by the team; comparing supplier quotes | Changing how the team works; supplier negotiations |\n| Logistics | Shipment status updates to customers; stock alerts and reorder flags | Delivery routes, checked by dispatch; comparing carrier rates | Lost and damaged shipment claims; delays that need a decision on the spot |\n| HR | Answering policy and leave questions; scheduling interviews | Job descriptions and job ads; shortlisting CVs, checked by you | Interviews and hiring decisions; performance and pay conversations |\n| Tech | Password resets and access requests; sorting IT helpdesk tickets | New code, reviewed by a developer; technical documentation | Responding to security breaches; choosing systems and vendors |\n\n## Each department in depth\nOne carousel per department, with a real example and a survey figure.\n- [The AI audit: marketing](/resources/ai-audit-marketing)\n- [The AI audit: sales](/resources/ai-audit-sales)\n- [The AI audit: customer service](/resources/ai-audit-customer-service)\n- [The AI audit: finance](/resources/ai-audit-finance)\n- [The AI audit: operations](/resources/ai-audit-operations)\n- [The AI audit: logistics](/resources/ai-audit-logistics)\n- [The AI audit: HR](/resources/ai-audit-hr)\n- [The AI audit: tech](/resources/ai-audit-tech)\n\n## Run your own audit this week\n1. Pick one department and list its weekly tasks.\n2. Sort each task: AI, AI drafts, or human.\n3. Hand one AI task over this month, and see what you get back.\n\nStart with the task your team complains about most. That's usually the repeated one."
     },
     {
+      "slug": "one-documents-journey",
+      "title": "One document's journey",
+      "label": "Free PDF",
+      "description": "For freight forwarders: how AI takes the retyping off your team's desk, from inbox to system, with your staff still checking the odd ones. A free 6-page guide with typical budgets.",
+      "datePosted": "2026-12-16",
+      "topics": [
+        "AI",
+        "Logistics",
+        "Operations"
+      ],
+      "cover": "one-documents-journey-carousel",
+      "coverAlt": "Carousel cover: How many times a week does your team retype the same bill of lading?",
+      "download": {
+        "file": "one-documents-journey.pdf",
+        "name": "One document's journey - Connected Commons.pdf",
+        "what": "6-page guide, A4",
+        "cover": "one-documents-journey-guide"
+      },
+      "slides": {
+        "dir": "one-documents-journey",
+        "count": 10,
+        "title": "The carousel",
+        "pdf": "one-documents-journey-slides.pdf"
+      },
+      "intro": [
+        "Documents come in by email, WhatsApp and paper. Someone opens each one and types it into the system. It's slow, and one wrong digit costs money.",
+        "This free guide follows one document from your inbox to your system. AI reads it and checks it against the booking. Clean ones go straight in; the odd ones go to your staff, with the original alongside."
+      ],
+      "body": "## One document's journey\n1. Arrives by email or WhatsApp.\n2. AI reads it.\n3. It checks against the booking.\n4. Your staff check the odd ones.\n5. It's in your system.\n\n## Inside the guide\n- **Where logistics teams lose time:** document entry, chasing shipment status, quotes and rate requests, driver and delivery admin, customs and compliance prep, billing and reconciliation, and a daily exception report.\n- **One document's journey, step by step:** what gets approved automatically, what goes to your staff, and the review screen.\n- **What's under the hood, in plain words:** nothing to install, and what really gets in the way.\n- **Budget, and where the money goes.**\n- **How a pilot works:** one workflow, fixed price, 2 to 4 weeks, and a clear before-and-after number.\n\n## Typical budget\n| What | Typical range |\n| Pilot: one workflow, 2 to 4 weeks | S$3,000–9,000 |\n| Full workflow linked to your systems | S$12,000–37,500 |\n| Support and tweaks, every month | S$450–2,250 |\n| Running costs: AI usage, automation platform, hosting, every month | S$50–500 |\n\nTypical ranges for Singapore small businesses, not a quote. The price depends on your documents, your volumes and the systems involved.\n\n## Related\n- [The AI audit: logistics](/resources/ai-audit-logistics)"
+    },
+    {
       "slug": "give-your-ai-a-job-interview",
       "title": "Give your AI a job interview",
       "label": "Free checklist",
