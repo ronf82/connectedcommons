@@ -1,5 +1,7 @@
 /**
  * Connected Commons: website form handler (Google Apps Script, bound to the email-list Google Sheet)
+ * Lives in: Google Sheet "CC Website Sign-ups created 161226" (hello@connectedcommons.co, My Drive > Leads),
+ * Apps Script project "CC Website leads" (Extensions > Apps Script in that Sheet). Set up 2026-12-16.
  *
  * Handles two kinds of submissions to the same web app URL:
  *   1. source=scorecard: GTM Readiness Scorecard (scorecard.html). Saves a row to the "Scorecard" tab
@@ -24,6 +26,11 @@ var NOTIFY_RON = 'hello@connectedcommons.co';   // gets a short note for each sc
 var SITE = 'https://www.connectedcommons.co';
 var CALENDAR = 'https://calendar.app.google/2oHBsRx1rrcdJVNP6';
 var WHATSAPP = 'https://wa.me/6580349668';
+
+// Safety limits (Ron, 2026-12-16): the web app is open to "Anyone" so website visitors can send entries,
+// so cap the emails it can send. Over a limit the row is still saved, but no email goes out.
+var MAX_REPORTS_PER_DAY = 50;   // scorecard report emails in one day (Singapore time), all visitors together
+                                // and never more than one per email address per day
 
 var SCORECARD_HEADERS = ['Timestamp', 'Name', 'Email', 'Company', 'Newsletter opt-in', 'Score', 'Band',
   'Market %', 'People %', 'Process %', 'AI & tools %', 'Weakest area', 'Suggested service',
@@ -75,6 +82,11 @@ function handleScorecard_(p) {
     num_(p.score), clean_(p.band), num_(p.market), num_(p.people), num_(p.process), num_(p.ai),
     clean_(p.weakest), clean_(p.service), clean_(String(p.gaps || '').replace(/ ## /g, '\n')),
     clean_(p.answers), clean_(p.stage), clean_(p.region), clean_(p.team), clean_(p.page)]);
+
+  if (!allowReport_(email)) {      // over a safety limit: keep the row, send nothing
+    console.warn('Report email skipped (limit reached) for ' + email);
+    return;
+  }
 
   MailApp.sendEmail({
     to: email,
@@ -156,6 +168,24 @@ function reportText_(p) {
 }
 
 /* helpers */
+function allowReport_(email) {   // one report per address per day, MAX_REPORTS_PER_DAY in total
+  var lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+  try {
+    var props = PropertiesService.getScriptProperties();
+    var today = Utilities.formatDate(new Date(), 'Asia/Singapore', 'yyyy-MM-dd');
+    var log = JSON.parse(props.getProperty('reportLog') || '{}');
+    if (log.day !== today) log = { day: today, count: 0, sent: {} };
+    var key = email.toLowerCase();
+    if (log.sent[key] || log.count >= MAX_REPORTS_PER_DAY) return false;
+    log.sent[key] = 1;
+    log.count++;
+    props.setProperty('reportLog', JSON.stringify(log));
+    return true;
+  } finally {
+    lock.releaseLock();
+  }
+}
 function sheet_(name, headers) {
   var ss = SHEET_ID ? SpreadsheetApp.openById(SHEET_ID) : SpreadsheetApp.getActiveSpreadsheet();
   var sh = ss.getSheetByName(name);

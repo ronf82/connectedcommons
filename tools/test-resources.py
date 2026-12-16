@@ -73,5 +73,14 @@ with sync_playwright() as p:
     # homepage still renders with the new link
     pg.goto(B+'/'); pg.wait_for_timeout(2500)
     ok(pg.locator('a[href="/resources"]').count()>=1,'homepage shows Resources link')
+    # the real form must exist: one post with only the spam-trap field, which the form ignores (saves and sends nothing).
+    # Added 2026-12-16 after the old form turned out to be gone while the intercepted tests still passed.
+    import json, urllib.request, urllib.parse
+    ep=json.load(open(os.path.join(os.path.dirname(__file__),'..','resources','resources.json'),encoding='utf-8'))['newsletterEndpoint']
+    try: r=urllib.request.urlopen(urllib.request.Request(ep,data=urllib.parse.urlencode({'website':'site-test'}).encode()),timeout=30); live=(r.status,r.read(50).decode(errors='replace').strip())
+    except Exception as e: live=(getattr(e,'code','error'),str(e)[:80])
+    ok(live==(200,'ok'),f'the real email form answers (got {live})')
+    sc=open(os.path.join(os.path.dirname(__file__),'..','scorecard.html'),encoding='utf-8').read()
+    ok(ep in sc,'scorecard uses the same email form as Resources')
     print('requests intercepted (never sent to the real Sheet):',len(real))
     br.close()
